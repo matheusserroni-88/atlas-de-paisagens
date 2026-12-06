@@ -173,6 +173,7 @@ img{max-width:100%}
 #mapa-el{height:min(62vh,540px);border-radius:16px;border:1px solid var(--linha);overflow:hidden;background:#0d1822}
 .legenda{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .leaflet-container{background:#0d1822;font-family:var(--corpo)}
+.mapa-escuro{filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.9) saturate(.35)}
 .leaflet-tooltip{background:var(--painel);color:var(--areia);border:1px solid var(--linha);box-shadow:none;font:500 13px/1.3 var(--corpo)}
 .leaflet-tooltip-top::before{border-top-color:var(--painel)}
 .leaflet-bar a,.leaflet-bar a:hover{background:var(--painel);color:var(--areia);border-bottom-color:var(--linha)}

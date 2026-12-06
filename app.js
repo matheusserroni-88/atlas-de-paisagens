@@ -497,9 +497,10 @@
     const el = $('#mapa-el');
     if (!window.L) { el.replaceChildren(h('p', { class: 'aviso' }, 'O mapa não carregou. Confira a conexão e recarregue a página.')); return; }
     const mapa = L.map(el, { scrollWheelZoom: false, worldCopyJump: true });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-      subdomains: 'abcd', maxZoom: 19
+    // Mapa base do OpenStreetMap, escurecido por CSS (.mapa-escuro). A CARTO passou a exigir chave.
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 19, className: 'mapa-escuro'
     }).addTo(mapa);
     const grupos = {};
     const todos = [];

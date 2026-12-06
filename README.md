@@ -33,6 +33,6 @@ GitHub Pages, branch `main`, pasta raiz. O arquivo `.nojekyll` evita o processam
 ## Créditos
 
 - Fotos: Wikimedia Commons, carregadas pela API da Wikipedia, com autor e licença em cada foto.
-- Mapa: Leaflet, com mapa base do OpenStreetMap e da CARTO.
+- Mapa: Leaflet, com mapa base do OpenStreetMap escurecido por CSS.
 - Player: Spotify Embed.
 - Trilhas montadas com as listas de faixas e artistas similares do Last.fm, Shazam, Chosic, Musicstax e Tunebat e com uma playlist do YouTube Music, consultadas em dezembro de 2026.
