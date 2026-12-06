@@ -9,18 +9,20 @@ window.ATLAS = {
    "prints": "Lesante Blu, em Zakynthos · o lounge de cortinas e lanterna à beira-mar",
    "listas": [
     "eternal"
-   ]
+   ],
+   "grupo": "seus"
   },
   {
    "id": "tropical",
-   "nome": "Resort tropical de dia",
+   "nome": "Tropical de dia",
    "cor": "#b9e36b",
-   "descricao": "Sol alto, água turquesa, palmeira e um lounge aberto tocando house.",
+   "descricao": "Sol alto, água turquesa, palmeira e um lounge aberto tocando house. Os lugares ficam de um lado e os resorts do outro.",
    "prints": "a Deep In Paris, que te lembra resort em Punta Cana · a Sherwood Forest, que te lembra algo tropical · as praias do Forza Horizon 3",
    "printsRot": "de onde veio",
    "listas": [
     "lounge"
-   ]
+   ],
+   "grupo": "seus"
   },
   {
    "id": "oceano",
@@ -30,7 +32,8 @@ window.ATLAS = {
    "prints": "a villa sobre o mar do vídeo “u & me” · Cafe Panorama, em Lefkada",
    "listas": [
     "paradise"
-   ]
+   ],
+   "grupo": "seus"
   },
   {
    "id": "gelo",
@@ -40,7 +43,9 @@ window.ATLAS = {
    "prints": "o chalé com a banheira na neve",
    "listas": [
     "apathy"
-   ]
+   ],
+   "grupo": "seus",
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
   },
   {
    "id": "jantar",
@@ -50,7 +55,8 @@ window.ATLAS = {
    "prints": "o restaurante do Nana Princess, em Creta",
    "listas": [
     "eternal"
-   ]
+   ],
+   "grupo": "seus"
   },
   {
    "id": "laranja",
@@ -58,7 +64,9 @@ window.ATLAS = {
    "cor": "#ff6f3c",
    "descricao": "O céu tinge tudo, faz calor e tem gente comendo em volta.",
    "prints": "o pôr do sol com hotpot em Chongqing",
-   "listas": []
+   "listas": [],
+   "grupo": "seus",
+   "playlist": "2XRZYqDetEOcRGVGpvhIez"
   },
   {
    "id": "cidade",
@@ -66,7 +74,9 @@ window.ATLAS = {
    "cor": "#d7a6ff",
    "descricao": "Um lugar inteiro iluminado contra o vale ou a mata, visto de fora.",
    "prints": "Furong Town · a villa acesa entre as palmeiras",
-   "listas": []
+   "listas": [],
+   "grupo": "seus",
+   "playlist": "2XRZYqDetEOcRGVGpvhIez"
   },
   {
    "id": "floresta",
@@ -75,7 +85,9 @@ window.ATLAS = {
    "descricao": "Onde você quer morar: coníferas verde-escuras, neblina e uma casa de vidro no meio das árvores.",
    "prints": "a casa midcentury que você apontou no primeiro lote de fotos",
    "printsRot": "sua referência",
-   "listas": []
+   "listas": [],
+   "grupo": "seus",
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
   },
   {
    "id": "parques",
@@ -83,7 +95,95 @@ window.ATLAS = {
    "cor": "#2fb7b0",
    "descricao": "Luz alta de dia, lago turquesa e escala enorme. É o único clima sem ponto de luz quente.",
    "prints": "Glacier · Grand Teton · o rio turquesa visto do trem",
-   "listas": []
+   "listas": [],
+   "grupo": "seus",
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "americano",
+   "nome": "Resort à americana",
+   "cor": "#ff8a65",
+   "grupo": "seus",
+   "descricao": "Tudo grande: parque aquático, marina, cassino e restaurante para todo lado. O Atlantis, onde você já ficou, é o modelo.",
+   "prints": "o Atlantis, nas Bahamas, onde você já ficou",
+   "printsRot": "de onde veio",
+   "listas": [
+    "lounge"
+   ]
+  },
+  {
+   "id": "oriente-natureza",
+   "nome": "Oriente, natureza",
+   "cor": "#f0a6c0",
+   "grupo": "seus",
+   "descricao": "Montanha com névoa, bambu, água parada e o Fuji no fundo.",
+   "prints": "Hakone e o Fuji, do Forza Horizon 6, que você quis numa categoria oriental",
+   "printsRot": "de onde veio",
+   "listas": [],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "oriente-templos",
+   "nome": "Oriente, templos",
+   "cor": "#e2533f",
+   "grupo": "seus",
+   "descricao": "Portal vermelho, madeira antiga, pedra com musgo e silêncio.",
+   "prints": "a sua ideia de separar o oriente em natureza e templos",
+   "printsRot": "de onde veio",
+   "listas": [],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "conto",
+   "nome": "Conto de fadas",
+   "cor": "#c3a6ef",
+   "grupo": "mega",
+   "descricao": "Castelo, vilarejo de livro infantil e ovelha no pasto.",
+   "prints": "o Mont-Saint-Michel do vídeo “a world far far away”",
+   "printsRot": "do Mega",
+   "listas": [
+    "mega"
+   ],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "planeta",
+   "nome": "Outro planeta",
+   "cor": "#e08a5b",
+   "grupo": "mega",
+   "descricao": "Chão que não parece da Terra: cânion branco, areia preta, sal até o horizonte.",
+   "prints": "Mangystau, no Cazaquistão, e a Islândia",
+   "printsRot": "do Mega",
+   "listas": [
+    "mega"
+   ],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "fiordes",
+   "nome": "Fiordes escuros",
+   "cor": "#7f9bb5",
+   "grupo": "mega",
+   "descricao": "Paredão de pedra caindo no mar, nuvem baixa e água escura.",
+   "prints": "Milford Sound, na Nova Zelândia",
+   "printsRot": "do Mega",
+   "listas": [
+    "mega"
+   ],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "transparente",
+   "nome": "Água transparente",
+   "cor": "#5fe0d0",
+   "grupo": "mega",
+   "descricao": "Água tão limpa que some: dá para ver cada pedra do fundo.",
+   "prints": "as pedras coloridas do lago McDonald, no Glacier",
+   "printsRot": "do Mega",
+   "listas": [
+    "mega"
+   ],
+   "playlist": "12HlvApURtwJcc0PO9W2G0"
   }
  ],
  "lugares": [
@@ -99,7 +199,10 @@ window.ATLAS = {
    "lat": 37.78,
    "lng": 20.9,
    "nota": "O Lesante Blu, do seu print, fica aqui.",
-   "agora": false
+   "busca": [
+    "Zakynthos harbour night",
+    "Navagio Zakynthos"
+   ]
   },
   {
    "id": "koh-samui",
@@ -113,7 +216,10 @@ window.ATLAS = {
    "lat": 9.51,
    "lng": 100.01,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Ko Samui beach sunset",
+    "Chaweng beach"
+   ]
   },
   {
    "id": "uluwatu",
@@ -128,7 +234,10 @@ window.ATLAS = {
    "lat": -8.829,
    "lng": 115.085,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Uluwatu cliff sunset",
+    "Uluwatu Temple"
+   ]
   },
   {
    "id": "milos",
@@ -142,7 +251,10 @@ window.ATLAS = {
    "lat": 36.69,
    "lng": 24.42,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Klima Milos",
+    "Sarakiniko Milos"
+   ]
   },
   {
    "id": "folegandros",
@@ -156,7 +268,10 @@ window.ATLAS = {
    "lat": 36.62,
    "lng": 24.92,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Folegandros Chora night",
+    "Folegandros"
+   ]
   },
   {
    "id": "lefkada",
@@ -170,22 +285,32 @@ window.ATLAS = {
    "lat": 38.71,
    "lng": 20.64,
    "nota": "O Cafe Panorama, do seu print, fica aqui.",
-   "agora": false
+   "busca": [
+    "Porto Katsiki",
+    "Egremni beach"
+   ]
   },
   {
    "id": "soneva-jani",
    "nome": "Soneva Jani",
    "onde": "Maldivas",
    "clima": "oceano",
-   "tipo": "procurar",
+   "tipo": "hotel",
    "wiki": [
     "Noonu Atoll",
     "Maldives"
    ],
    "lat": 5.85,
    "lng": 73.37,
-   "nota": null,
-   "agora": false
+   "nota": "Bangalôs sobre a água, com escorregador direto para o mar, num atol das Maldivas.",
+   "marca": "Soneva",
+   "curto": "Soneva Jani",
+   "busca": [
+    "Soneva Jani",
+    "Maldives water villas"
+   ],
+   "video": "P2eKSeWyfvE",
+   "videoDe": "The Luxury Travel Expert, tour em 4K"
   },
   {
    "id": "cabo-sao-vicente",
@@ -199,7 +324,10 @@ window.ATLAS = {
    "lat": 37.023,
    "lng": -8.996,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Cabo de São Vicente",
+    "Sagres cliffs"
+   ]
   },
   {
    "id": "alpe-di-siusi",
@@ -214,7 +342,10 @@ window.ATLAS = {
    "lat": 46.54,
    "lng": 11.62,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Alpe di Siusi",
+    "Seiser Alm"
+   ]
   },
   {
    "id": "grindelwald",
@@ -228,7 +359,10 @@ window.ATLAS = {
    "lat": 46.624,
    "lng": 8.041,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Grindelwald Eiger",
+    "Grindelwald"
+   ]
   },
   {
    "id": "burgenstock",
@@ -242,7 +376,10 @@ window.ATLAS = {
    "lat": 46.995,
    "lng": 8.38,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Bürgenstock Lake Lucerne",
+    "Bürgenstock"
+   ]
   },
   {
    "id": "hallstatt",
@@ -256,21 +393,10 @@ window.ATLAS = {
    "lat": 47.562,
    "lng": 13.649,
    "nota": null,
-   "agora": false
-  },
-  {
-   "id": "bariloche",
-   "nome": "Bariloche",
-   "onde": "Argentina",
-   "clima": "gelo",
-   "tipo": "procurar",
-   "wiki": [
-    "San Carlos de Bariloche"
-   ],
-   "lat": -41.133,
-   "lng": -71.31,
-   "nota": "O salto internacional mais barato.",
-   "agora": true
+   "busca": [
+    "Hallstatt winter",
+    "Hallstatt"
+   ]
   },
   {
    "id": "hersonissos",
@@ -284,7 +410,10 @@ window.ATLAS = {
    "lat": 35.31,
    "lng": 25.39,
    "nota": "O restaurante do seu print, com sushi no pôr do sol.",
-   "agora": false
+   "busca": [
+    "Hersonissos sunset",
+    "Crete sunset sea"
+   ]
   },
   {
    "id": "elounda",
@@ -298,7 +427,10 @@ window.ATLAS = {
    "lat": 35.26,
    "lng": 25.72,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Elounda sunset",
+    "Elounda"
+   ]
   },
   {
    "id": "amoudi",
@@ -313,7 +445,10 @@ window.ATLAS = {
    "lat": 36.461,
    "lng": 25.373,
    "nota": "Tavernas na beira da água, embaixo de Oia.",
-   "agora": false
+   "busca": [
+    "Ammoudi Bay sunset",
+    "Ammoudi Santorini"
+   ]
   },
   {
    "id": "positano",
@@ -326,8 +461,11 @@ window.ATLAS = {
    ],
    "lat": 40.628,
    "lng": 14.485,
-   "nota": null,
-   "agora": false
+   "nota": "O Da Adolfo é um restaurante de praia: só se chega de barco, saindo do porto de Positano.",
+   "busca": [
+    "Positano sunset",
+    "Positano"
+   ]
   },
   {
    "id": "heraklion",
@@ -341,7 +479,10 @@ window.ATLAS = {
    "lat": 35.339,
    "lng": 25.133,
    "nota": "Para a comida cretense de verdade.",
-   "agora": false
+   "busca": [
+    "Heraklion harbour sunset",
+    "Koules Heraklion"
+   ]
   },
   {
    "id": "chongqing",
@@ -355,7 +496,10 @@ window.ATLAS = {
    "lat": 29.56,
    "lng": 106.55,
    "nota": "O pôr do sol com hotpot do seu print.",
-   "agora": false
+   "busca": [
+    "Hongyadong night",
+    "Chongqing night"
+   ]
   },
   {
    "id": "jemaa",
@@ -369,21 +513,10 @@ window.ATLAS = {
    "lat": 31.626,
    "lng": -7.989,
    "nota": null,
-   "agora": false
-  },
-  {
-   "id": "arpoador",
-   "nome": "Arpoador",
-   "onde": "Rio de Janeiro",
-   "clima": "laranja",
-   "tipo": "aposta",
-   "wiki": [
-    "Arpoador"
-   ],
-   "lat": -22.989,
-   "lng": -43.193,
-   "nota": "Laranja com gente, de graça.",
-   "agora": true
+   "busca": [
+    "Jemaa el-Fnaa night",
+    "Jemaa el-Fnaa"
+   ]
   },
   {
    "id": "karakoy",
@@ -397,13 +530,16 @@ window.ATLAS = {
    "lat": 41.023,
    "lng": 28.976,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Karaköy night",
+    "Galata Bridge night"
+   ]
   },
   {
    "id": "forodhani",
    "nome": "Forodhani Gardens",
    "onde": "Zanzibar, Tanzânia",
-   "clima": "laranja",
+   "clima": "jantar",
    "tipo": "aposta",
    "wiki": [
     "Forodhani Gardens",
@@ -411,8 +547,11 @@ window.ATLAS = {
    ],
    "lat": -6.161,
    "lng": 39.188,
-   "nota": null,
-   "agora": false
+   "nota": "Toda tarde, na beira do mar de Stone Town, montam uma feira de comida que vai até a noite.",
+   "busca": [
+    "Forodhani Gardens",
+    "Stone Town sunset"
+   ]
   },
   {
    "id": "furong",
@@ -428,7 +567,10 @@ window.ATLAS = {
    "lat": 28.8,
    "lng": 109.9,
    "nota": "A cidade sobre a cachoeira do seu print.",
-   "agora": false
+   "busca": [
+    "Furong Town waterfall",
+    "Furong Yongshun"
+   ]
   },
   {
    "id": "fenghuang",
@@ -443,7 +585,10 @@ window.ATLAS = {
    "lat": 27.95,
    "lng": 109.6,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Fenghuang Ancient Town night",
+    "Tuojiang Fenghuang night"
+   ]
   },
   {
    "id": "hoi-an",
@@ -457,7 +602,10 @@ window.ATLAS = {
    "lat": 15.88,
    "lng": 108.33,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Hoi An lanterns night",
+    "Hội An night"
+   ]
   },
   {
    "id": "ubud",
@@ -471,7 +619,10 @@ window.ATLAS = {
    "lat": -8.506,
    "lng": 115.262,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Ubud night",
+    "Ubud"
+   ]
   },
   {
    "id": "yangshuo",
@@ -485,7 +636,10 @@ window.ATLAS = {
    "lat": 24.78,
    "lng": 110.49,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Yangshuo night",
+    "Yangshuo West Street"
+   ]
   },
   {
    "id": "bainbridge",
@@ -499,7 +653,10 @@ window.ATLAS = {
    "lat": 47.63,
    "lng": -122.52,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Bainbridge Island forest",
+    "Bainbridge Island"
+   ]
   },
   {
    "id": "mercer",
@@ -513,7 +670,10 @@ window.ATLAS = {
    "lat": 47.57,
    "lng": -122.22,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Mercer Island",
+    "Lake Washington Mercer Island"
+   ]
   },
   {
    "id": "north-bend",
@@ -527,7 +687,10 @@ window.ATLAS = {
    "lat": 47.495,
    "lng": -121.786,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Mount Si North Bend",
+    "Snoqualmie Falls"
+   ]
   },
   {
    "id": "forest-park",
@@ -541,7 +704,10 @@ window.ATLAS = {
    "lat": 45.57,
    "lng": -122.75,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Forest Park Portland trail",
+    "Forest Park Portland"
+   ]
   },
   {
    "id": "hoh",
@@ -555,7 +721,10 @@ window.ATLAS = {
    "lat": 47.86,
    "lng": -123.93,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Hoh Rainforest",
+    "Hall of Mosses"
+   ]
   },
   {
    "id": "vancouver",
@@ -570,7 +739,10 @@ window.ATLAS = {
    "lat": 49.3,
    "lng": -123.14,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Stanley Park forest",
+    "Vancouver skyline"
+   ]
   },
   {
    "id": "sonora",
@@ -585,7 +757,10 @@ window.ATLAS = {
    "lat": 50.37,
    "lng": -125.23,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Sonora Resort",
+    "Discovery Islands British Columbia"
+   ]
   },
   {
    "id": "glacier",
@@ -598,8 +773,11 @@ window.ATLAS = {
    ],
    "lat": 48.7,
    "lng": -113.72,
-   "nota": null,
-   "agora": false
+   "nota": "Te lembrou o Mega. As pedras coloridas dos vídeos dele são do lago McDonald, aqui dentro.",
+   "busca": [
+    "Glacier National Park Montana lake",
+    "Going-to-the-Sun Road"
+   ]
   },
   {
    "id": "grand-teton",
@@ -613,7 +791,10 @@ window.ATLAS = {
    "lat": 43.79,
    "lng": -110.68,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Grand Teton Schwabacher",
+    "Grand Teton"
+   ]
   },
   {
    "id": "lake-louise",
@@ -628,7 +809,10 @@ window.ATLAS = {
    "lat": 51.417,
    "lng": -116.217,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Moraine Lake",
+    "Lake Louise"
+   ]
   },
   {
    "id": "north-cascades",
@@ -642,7 +826,10 @@ window.ATLAS = {
    "lat": 48.7,
    "lng": -121.2,
    "nota": null,
-   "agora": false
+   "busca": [
+    "Diablo Lake",
+    "North Cascades National Park"
+   ]
   },
   {
    "id": "torres-del-paine",
@@ -656,94 +843,10 @@ window.ATLAS = {
    "lat": -50.94,
    "lng": -73.41,
    "nota": null,
-   "agora": false
-  },
-  {
-   "id": "monte-verde",
-   "nome": "Monte Verde",
-   "onde": "Minas Gerais",
-   "clima": "gelo",
-   "tipo": "procurar",
-   "wiki": [
-    "Monte Verde, Minas Gerais",
-    "Camanducaia"
-   ],
-   "lat": -22.86,
-   "lng": -46.04,
-   "nota": "Montanha e frio, perto de São Paulo.",
-   "agora": true
-  },
-  {
-   "id": "goncalves",
-   "nome": "Gonçalves",
-   "onde": "Minas Gerais",
-   "clima": "gelo",
-   "tipo": "procurar",
-   "wiki": [
-    "Gonçalves, Minas Gerais"
-   ],
-   "lat": -22.66,
-   "lng": -45.85,
-   "nota": "Montanha e frio, perto de São Paulo.",
-   "agora": true
-  },
-  {
-   "id": "trancoso",
-   "nome": "Trancoso",
-   "onde": "Bahia",
-   "clima": "jantar",
-   "tipo": "procurar",
-   "wiki": [
-    "Trancoso, Bahia",
-    "Porto Seguro"
-   ],
-   "lat": -16.59,
-   "lng": -39.1,
-   "nota": "Jantar com luz quente e mar.",
-   "agora": true
-  },
-  {
-   "id": "itacare",
-   "nome": "Itacaré",
-   "onde": "Bahia",
-   "clima": "floresta",
-   "tipo": "procurar",
-   "wiki": [
-    "Itacaré"
-   ],
-   "lat": -14.28,
-   "lng": -38.99,
-   "nota": "Mata fechada encostada no mar.",
-   "agora": true
-  },
-  {
-   "id": "paraty",
-   "nome": "Paraty",
-   "onde": "Rio de Janeiro",
-   "clima": "floresta",
-   "tipo": "procurar",
-   "wiki": [
-    "Paraty"
-   ],
-   "lat": -23.22,
-   "lng": -44.71,
-   "nota": "Mata fechada encostada no mar.",
-   "agora": true
-  },
-  {
-   "id": "chapada",
-   "nome": "Chapada dos Veadeiros",
-   "onde": "Goiás",
-   "clima": "parques",
-   "tipo": "procurar",
-   "wiki": [
-    "Chapada dos Veadeiros National Park",
-    "Chapada dos Veadeiros"
-   ],
-   "lat": -14.13,
-   "lng": -47.52,
-   "nota": "Escala e luz alta.",
-   "agora": true
+   "busca": [
+    "Torres del Paine",
+    "Cuernos del Paine"
+   ]
   },
   {
    "id": "punta-cana",
@@ -756,8 +859,12 @@ window.ATLAS = {
    ],
    "lat": 18.58,
    "lng": -68.4,
-   "nota": "Onde você imagina a Deep In Paris tocando.",
-   "agora": false
+   "nota": "Você já foi: um resort com uns sete restaurantes, buggies, um restaurante redondo perto da praia e suítes em blocos de três no meio da natureza, com aquário dentro. Ainda vou descobrir qual era.",
+   "fui": true,
+   "busca": [
+    "Punta Cana beach palms",
+    "Bávaro beach"
+   ]
   },
   {
    "id": "maroon-bells",
@@ -771,8 +878,11 @@ window.ATLAS = {
    "lat": 39.07,
    "lng": -106.99,
    "nota": "O Forza Horizon 1 se passa num Colorado fictício. Este é um cartão-postal do Colorado real.",
-   "agora": false,
-   "forza": "FH1"
+   "forza": "FH1",
+   "busca": [
+    "Maroon Bells",
+    "Maroon Lake"
+   ]
   },
   {
    "id": "nice",
@@ -786,8 +896,11 @@ window.ATLAS = {
    "lat": 43.7,
    "lng": 7.27,
    "nota": "O Forza Horizon 2 se passa no sul da França e no norte da Itália.",
-   "agora": false,
-   "forza": "FH2"
+   "forza": "FH2",
+   "busca": [
+    "Nice sunset Promenade des Anglais",
+    "Villefranche-sur-Mer sunset"
+   ]
   },
   {
    "id": "byron-bay",
@@ -801,23 +914,29 @@ window.ATLAS = {
    "lat": -28.64,
    "lng": 153.61,
    "nota": "A praia do Forza Horizon 3.",
-   "agora": false,
-   "forza": "FH3"
+   "forza": "FH3",
+   "busca": [
+    "Byron Bay beach",
+    "Cape Byron"
+   ]
   },
   {
    "id": "surfers-paradise",
    "nome": "Surfers Paradise",
    "onde": "Queensland, Austrália",
-   "clima": "laranja",
+   "clima": "tropical",
    "tipo": "forza",
    "wiki": [
     "Surfers Paradise, Queensland"
    ],
-   "lat": -28.0,
+   "lat": -28,
    "lng": 153.43,
    "nota": "A cidade do Forza Horizon 3.",
-   "agora": false,
-   "forza": "FH3"
+   "forza": "FH3",
+   "busca": [
+    "Surfers Paradise beach",
+    "Gold Coast skyline"
+   ]
   },
   {
    "id": "twelve-apostles",
@@ -832,8 +951,11 @@ window.ATLAS = {
    "lat": -38.66,
    "lng": 143.1,
    "nota": "As pedras do Forza Horizon 3. O primeiro passeio do jogo passa por aqui.",
-   "agora": false,
-   "forza": "FH3"
+   "forza": "FH3",
+   "busca": [
+    "Twelve Apostles Victoria",
+    "Great Ocean Road sunset"
+   ]
   },
   {
    "id": "maroondah",
@@ -848,8 +970,11 @@ window.ATLAS = {
    "lat": -37.64,
    "lng": 145.55,
    "nota": "A floresta do Forza Horizon 3 leva o nome de Maroondah, uma represa real desta região de árvores gigantes.",
-   "agora": false,
-   "forza": "FH3"
+   "forza": "FH3",
+   "busca": [
+    "Yarra Ranges forest",
+    "Maroondah"
+   ]
   },
   {
    "id": "glass-house",
@@ -863,8 +988,11 @@ window.ATLAS = {
    "lat": -26.9,
    "lng": 152.92,
    "nota": "Um dos mirantes do Forza Horizon 3.",
-   "agora": false,
-   "forza": "FH3"
+   "forza": "FH3",
+   "busca": [
+    "Glass House Mountains",
+    "Glass House Mountains sunset"
+   ]
   },
   {
    "id": "edinburgh",
@@ -878,8 +1006,11 @@ window.ATLAS = {
    "lat": 55.95,
    "lng": -3.19,
    "nota": "A cidade do Forza Horizon 4.",
-   "agora": false,
-   "forza": "FH4"
+   "forza": "FH4",
+   "busca": [
+    "Edinburgh night",
+    "Edinburgh Old Town night"
+   ]
   },
   {
    "id": "lake-district",
@@ -894,8 +1025,11 @@ window.ATLAS = {
    "lat": 54.58,
    "lng": -3.14,
    "nota": "A região de lagos do Forza Horizon 4.",
-   "agora": false,
-   "forza": "FH4"
+   "forza": "FH4",
+   "busca": [
+    "Derwentwater",
+    "Lake District"
+   ]
   },
   {
    "id": "rannoch",
@@ -910,23 +1044,11 @@ window.ATLAS = {
    "lat": 56.65,
    "lng": -4.8,
    "nota": "As Highlands que dão nome ao Glen Rannoch do Forza Horizon 4.",
-   "agora": false,
-   "forza": "FH4"
-  },
-  {
-   "id": "guanajuato",
-   "nome": "Guanajuato",
-   "onde": "México",
-   "clima": "laranja",
-   "tipo": "forza",
-   "wiki": [
-    "Guanajuato City"
-   ],
-   "lat": 21.02,
-   "lng": -101.26,
-   "nota": "A cidade colorida do Forza Horizon 5.",
-   "agora": false,
-   "forza": "FH5"
+   "forza": "FH4",
+   "busca": [
+    "Glen Coe",
+    "Rannoch Moor"
+   ]
   },
   {
    "id": "tulum",
@@ -939,9 +1061,13 @@ window.ATLAS = {
    ],
    "lat": 20.21,
    "lng": -87.47,
-   "nota": "A selva e o mar do Forza Horizon 5.",
-   "agora": false,
-   "forza": "FH5"
+   "nota": "Você ficou numa cabaninha de frente para o mar, com o restaurante entre as mesas e a praia, e foi às pirâmides. Muita alga, mas uma vibe muito boa. É também a selva e o mar do Forza Horizon 5.",
+   "forza": "FH5",
+   "fui": true,
+   "busca": [
+    "Tulum ruins beach",
+    "Tulum beach"
+   ]
   },
   {
    "id": "toquio",
@@ -956,14 +1082,17 @@ window.ATLAS = {
    "lat": 35.69,
    "lng": 139.7,
    "nota": "O Forza Horizon 6 se passa no Japão.",
-   "agora": false,
-   "forza": "FH6"
+   "forza": "FH6",
+   "busca": [
+    "Shinjuku night",
+    "Tokyo night skyline"
+   ]
   },
   {
    "id": "hakone",
    "nome": "Hakone e o Monte Fuji",
    "onde": "Japão",
-   "clima": "gelo",
+   "clima": "oriente-natureza",
    "tipo": "forza",
    "wiki": [
     "Hakone",
@@ -972,8 +1101,11 @@ window.ATLAS = {
    "lat": 35.23,
    "lng": 139.02,
    "nota": "Onsen com o Fuji ao fundo, no país do Forza Horizon 6.",
-   "agora": false,
-   "forza": "FH6"
+   "forza": "FH6",
+   "busca": [
+    "Lake Ashi Mount Fuji",
+    "Mount Fuji Hakone"
+   ]
   },
   {
    "id": "h-dorado",
@@ -987,9 +1119,14 @@ window.ATLAS = {
    "lat": 18.476,
    "lng": -66.3,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Dorado Beach"
+   "curto": "Dorado Beach",
+   "busca": [
+    "Dorado Beach Ritz-Carlton",
+    "Dorado Puerto Rico beach"
+   ],
+   "video": "WMmbg73rHEM",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50"
   },
   {
    "id": "h-mandapa",
@@ -1004,9 +1141,14 @@ window.ATLAS = {
    "lat": -8.48,
    "lng": 115.245,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Mandapa"
+   "curto": "Mandapa",
+   "busca": [
+    "Mandapa Ritz-Carlton",
+    "Ayung River"
+   ],
+   "video": "TBISNcZIlL0",
+   "videoDe": "tour no YouTube"
   },
   {
    "id": "h-phulay",
@@ -1021,9 +1163,14 @@ window.ATLAS = {
    "lat": 8.13,
    "lng": 98.75,
    "nota": "Piscina de frente para o mar de Andamão.",
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Phulay Bay"
+   "curto": "Phulay Bay",
+   "busca": [
+    "Phulay Bay",
+    "Krabi Andaman sea sunset"
+   ],
+   "video": "_EN61jKGv60",
+   "videoDe": "review no YouTube"
   },
   {
    "id": "h-zadun",
@@ -1037,9 +1184,14 @@ window.ATLAS = {
    "lat": 23.03,
    "lng": -109.68,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Zadún"
+   "curto": "Zadún",
+   "busca": [
+    "Zadún Ritz-Carlton",
+    "San José del Cabo beach"
+   ],
+   "video": "8lRH0o0ubX8",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50"
   },
   {
    "id": "h-niseko",
@@ -1054,9 +1206,14 @@ window.ATLAS = {
    "lat": 42.86,
    "lng": 140.7,
    "nota": "Na base do monte Niseko-Annupuri, região conhecida pelo esqui.",
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Higashiyama Niseko"
+   "curto": "Higashiyama Niseko",
+   "busca": [
+    "Niseko Yotei winter",
+    "Niseko"
+   ],
+   "video": "219sLCGw5FQ",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50"
   },
   {
    "id": "h-nujuma",
@@ -1071,9 +1228,14 @@ window.ATLAS = {
    "lat": 25.6,
    "lng": 36.6,
    "nota": "Villas sobre a água no Mar Vermelho.",
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Nujuma"
+   "curto": "Nujuma",
+   "busca": [
+    "Nujuma Ritz-Carlton",
+    "Red Sea Global"
+   ],
+   "video": "TPVKKFub03A",
+   "videoDe": "tour em 4K no YouTube"
   },
   {
    "id": "h-siari",
@@ -1088,9 +1250,12 @@ window.ATLAS = {
    "lat": 21.04,
    "lng": -105.24,
    "nota": "Um dos Reserve mais novos.",
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Siari"
+   "curto": "Siari",
+   "busca": [
+    "Riviera Nayarit beach",
+    "La Peñita de Jaltemba"
+   ]
   },
   {
    "id": "h-nekajui",
@@ -1105,9 +1270,14 @@ window.ATLAS = {
    "lat": 10.65,
    "lng": -85.7,
    "nota": "Um dos Reserve mais novos.",
-   "agora": false,
    "marca": "Ritz-Carlton Reserve",
-   "curto": "Nekajui"
+   "curto": "Nekajui",
+   "busca": [
+    "Peninsula Papagayo",
+    "Guanacaste beach"
+   ],
+   "video": "gjdlIXd1P8g",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50"
   },
   {
    "id": "h-samui",
@@ -1121,9 +1291,12 @@ window.ATLAS = {
    "lat": 9.57,
    "lng": 100.07,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Koh Samui"
+   "curto": "Ritz-Carlton Koh Samui",
+   "busca": [
+    "Ritz-Carlton Koh Samui",
+    "Choeng Mon beach"
+   ]
   },
   {
    "id": "h-langkawi",
@@ -1137,9 +1310,19 @@ window.ATLAS = {
    "lat": 6.28,
    "lng": 99.73,
    "nota": "Na beira do mar de Andamão.",
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Langkawi"
+   "curto": "Ritz-Carlton Langkawi",
+   "busca": [
+    "Ritz-Carlton Langkawi",
+    "Langkawi beach"
+   ],
+   "video": "u3aF5qZGq8E",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "veredito": {
+    "sim": "A estética do hotel: modernismo, vidro, as vistas para o mar.",
+    "nao": "A praia. Parece uma praia qualquer da Bahia.",
+    "de": "vídeo do Ryan Walker, 06/12/2026"
+   }
   },
   {
    "id": "h-maldivas",
@@ -1154,9 +1337,14 @@ window.ATLAS = {
    "lat": 4.52,
    "lng": 73.53,
    "nota": "Villas redondas sobre a água.",
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Maldives"
+   "curto": "Ritz-Carlton Maldives",
+   "busca": [
+    "Ritz-Carlton Maldives Fari Islands",
+    "North Malé Atoll"
+   ],
+   "video": "Bf7WOfZ4l5A",
+   "videoDe": "tour completo no YouTube"
   },
   {
    "id": "h-nikko",
@@ -1171,15 +1359,18 @@ window.ATLAS = {
    "lat": 36.74,
    "lng": 139.49,
    "nota": "Nikko tem santuários e templos que são Patrimônio Mundial da UNESCO.",
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Nikko"
+   "curto": "Ritz-Carlton Nikko",
+   "busca": [
+    "Lake Chuzenji autumn",
+    "Ritz-Carlton Nikko"
+   ]
   },
   {
    "id": "h-kyoto",
    "nome": "The Ritz-Carlton, Kyoto",
    "onde": "Japão",
-   "clima": "cidade",
+   "clima": "oriente-templos",
    "tipo": "hotel",
    "wiki": [
     "Kamo River",
@@ -1188,9 +1379,12 @@ window.ATLAS = {
    "lat": 35.01,
    "lng": 135.77,
    "nota": "Na beira do rio Kamogawa, de frente para as montanhas Higashiyama.",
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Kyoto"
+   "curto": "Ritz-Carlton Kyoto",
+   "busca": [
+    "Ritz-Carlton Kyoto",
+    "Kamo River Kyoto night"
+   ]
   },
   {
    "id": "h-okinawa",
@@ -1205,9 +1399,12 @@ window.ATLAS = {
    "lat": 26.62,
    "lng": 127.98,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Okinawa"
+   "curto": "Ritz-Carlton Okinawa",
+   "busca": [
+    "Ritz-Carlton Okinawa",
+    "Okinawa beach"
+   ]
   },
   {
    "id": "h-bali",
@@ -1221,9 +1418,12 @@ window.ATLAS = {
    "lat": -8.83,
    "lng": 115.21,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Bali"
+   "curto": "Ritz-Carlton Bali",
+   "busca": [
+    "Ritz-Carlton Bali",
+    "Nusa Dua beach"
+   ]
   },
   {
    "id": "h-maui",
@@ -1235,12 +1435,15 @@ window.ATLAS = {
     "Kapalua, Hawaii",
     "Maui"
    ],
-   "lat": 21.0,
+   "lat": 21,
    "lng": -156.65,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Maui"
+   "curto": "Ritz-Carlton Maui",
+   "busca": [
+    "Ritz-Carlton Kapalua",
+    "Kapalua Bay"
+   ]
   },
   {
    "id": "h-laguna",
@@ -1254,9 +1457,12 @@ window.ATLAS = {
    "lat": 33.48,
    "lng": -117.71,
    "nota": "No alto de uma falésia sobre o Pacífico.",
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Laguna Niguel"
+   "curto": "Ritz-Carlton Laguna Niguel",
+   "busca": [
+    "Ritz-Carlton Laguna Niguel",
+    "Dana Point sunset"
+   ]
   },
   {
    "id": "h-bacara",
@@ -1270,9 +1476,12 @@ window.ATLAS = {
    "lat": 34.44,
    "lng": -119.92,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Bacara"
+   "curto": "Ritz-Carlton Bacara",
+   "busca": [
+    "Bacara Resort",
+    "Santa Barbara coast sunset"
+   ]
   },
   {
    "id": "h-cayman",
@@ -1287,9 +1496,697 @@ window.ATLAS = {
    "lat": 19.34,
    "lng": -81.39,
    "nota": null,
-   "agora": false,
    "marca": "Ritz-Carlton",
-   "curto": "Ritz-Carlton Grand Cayman"
+   "curto": "Ritz-Carlton Grand Cayman",
+   "busca": [
+    "Ritz-Carlton Grand Cayman",
+    "Seven Mile Beach Grand Cayman"
+   ]
+  },
+  {
+   "id": "seattle",
+   "nome": "Seattle",
+   "onde": "Washington, EUA",
+   "clima": "floresta",
+   "tipo": "voce",
+   "wiki": [
+    "Seattle"
+   ],
+   "lat": 47.6062,
+   "lng": -122.3321,
+   "nota": "A cidade no meio das coníferas, com o Rainier no fundo. Você sentiu falta dela aqui.",
+   "busca": [
+    "Seattle skyline Mount Rainier",
+    "Seattle skyline"
+   ]
+  },
+  {
+   "id": "atlantis",
+   "nome": "Atlantis Paradise Island",
+   "onde": "Nassau, Bahamas",
+   "clima": "americano",
+   "tipo": "hotel",
+   "wiki": [
+    "Atlantis Paradise Island"
+   ],
+   "lat": 25.0866,
+   "lng": -77.3217,
+   "nota": "Você já ficou aqui. Gostou bastante, mas sentiu uma estética mais americana que a dos resorts de Punta Cana.",
+   "marca": "Atlantis",
+   "curto": "Atlantis",
+   "fui": true,
+   "busca": [
+    "Atlantis Paradise Island",
+    "Paradise Island Bahamas"
+   ],
+   "video": "wfWUwUhpd1c",
+   "videoDe": "tour a pé em 4K no YouTube"
+  },
+  {
+   "id": "baha-mar",
+   "nome": "Baha Mar",
+   "onde": "Nassau, Bahamas",
+   "clima": "americano",
+   "tipo": "hotel",
+   "wiki": [
+    "Baha Mar"
+   ],
+   "lat": 25.0723,
+   "lng": -77.4072,
+   "nota": "Vizinho do Atlantis, no mesmo estilo: três hotéis, parque aquático e cassino.",
+   "marca": "Baha Mar",
+   "curto": "Baha Mar",
+   "busca": [
+    "Baha Mar",
+    "Cable Beach Nassau"
+   ]
+  },
+  {
+   "id": "grand-wailea",
+   "nome": "Grand Wailea",
+   "onde": "Maui, Havaí",
+   "clima": "americano",
+   "tipo": "hotel",
+   "wiki": [
+    "Grand Wailea"
+   ],
+   "lat": 20.688,
+   "lng": -156.443,
+   "nota": "Um resort enorme com um rio de piscinas e toboáguas descendo até o mar.",
+   "marca": "Waldorf Astoria",
+   "curto": "Grand Wailea",
+   "busca": [
+    "Grand Wailea",
+    "Wailea Maui"
+   ]
+  },
+  {
+   "id": "arashiyama",
+   "nome": "Arashiyama",
+   "onde": "Kyoto, Japão",
+   "clima": "oriente-natureza",
+   "tipo": "procurar",
+   "wiki": [
+    "Arashiyama"
+   ],
+   "lat": 35.0094,
+   "lng": 135.6668,
+   "nota": "O bosque de bambu e o rio com as montanhas de Kyoto.",
+   "busca": [
+    "Arashiyama bamboo grove",
+    "Arashiyama"
+   ]
+  },
+  {
+   "id": "zhangjiajie",
+   "nome": "Zhangjiajie",
+   "onde": "Hunan, China",
+   "clima": "oriente-natureza",
+   "tipo": "procurar",
+   "wiki": [
+    "Zhangjiajie National Forest Park"
+   ],
+   "lat": 29.3249,
+   "lng": 110.4343,
+   "nota": "Pilares de pedra saindo da névoa. Fica na mesma província de Furong e Fenghuang.",
+   "busca": [
+    "Zhangjiajie National Forest Park",
+    "Tianzi Mountain"
+   ]
+  },
+  {
+   "id": "ha-long",
+   "nome": "Baía de Ha Long",
+   "onde": "Vietnã",
+   "clima": "oriente-natureza",
+   "tipo": "procurar",
+   "wiki": [
+    "Hạ Long Bay"
+   ],
+   "lat": 20.9101,
+   "lng": 107.1839,
+   "nota": "Milhares de ilhas de pedra calcária saindo do mar verde.",
+   "busca": [
+    "Ha Long Bay",
+    "Halong Bay"
+   ]
+  },
+  {
+   "id": "kyoto-templos",
+   "nome": "Fushimi Inari e Kiyomizu-dera",
+   "onde": "Kyoto, Japão",
+   "clima": "oriente-templos",
+   "tipo": "procurar",
+   "wiki": [
+    "Fushimi Inari-taisha",
+    "Kiyomizu-dera"
+   ],
+   "lat": 34.9671,
+   "lng": 135.7727,
+   "nota": "Os milhares de portais vermelhos subindo o morro e o templo de madeira sobre a encosta.",
+   "curto": "Templos de Kyoto",
+   "busca": [
+    "Fushimi Inari-taisha torii",
+    "Kiyomizu-dera"
+   ]
+  },
+  {
+   "id": "nikko-toshogu",
+   "nome": "Nikko Tosho-gu",
+   "onde": "Nikko, Japão",
+   "clima": "oriente-templos",
+   "tipo": "procurar",
+   "wiki": [
+    "Nikkō Tōshō-gū"
+   ],
+   "lat": 36.7581,
+   "lng": 139.5988,
+   "nota": "Santuário de madeira dourada no meio dos cedros. O Ritz-Carlton Nikko fica a meia hora, no lago Chuzenji.",
+   "curto": "Nikko",
+   "busca": [
+    "Nikko Tosho-gu",
+    "Shinkyo Nikko"
+   ]
+  },
+  {
+   "id": "angkor",
+   "nome": "Angkor Wat",
+   "onde": "Siem Reap, Camboja",
+   "clima": "oriente-templos",
+   "tipo": "procurar",
+   "wiki": [
+    "Angkor Wat"
+   ],
+   "lat": 13.4125,
+   "lng": 103.867,
+   "nota": "O maior templo do mundo, com o nascer do sol refletido no lago da frente.",
+   "busca": [
+    "Angkor Wat sunrise",
+    "Angkor Wat"
+   ]
+  },
+  {
+   "id": "mont-saint-michel",
+   "nome": "Mont-Saint-Michel",
+   "onde": "Normandia, França",
+   "clima": "conto",
+   "tipo": "mega",
+   "wiki": [
+    "Mont-Saint-Michel"
+   ],
+   "lat": 48.6361,
+   "lng": -1.5115,
+   "nota": "O “a world far far away” do Mega: a abadia na ilha, com ovelhas pastando na frente.",
+   "busca": [
+    "Mont-Saint-Michel",
+    "Mont-Saint-Michel sheep"
+   ]
+  },
+  {
+   "id": "colmar",
+   "nome": "Colmar",
+   "onde": "Alsácia, França",
+   "clima": "conto",
+   "tipo": "procurar",
+   "wiki": [
+    "Colmar"
+   ],
+   "lat": 48.0794,
+   "lng": 7.3585,
+   "nota": "Casas de enxaimel coloridas na beira dos canais.",
+   "busca": [
+    "Colmar Petite Venise",
+    "Colmar"
+   ]
+  },
+  {
+   "id": "neuschwanstein",
+   "nome": "Neuschwanstein",
+   "onde": "Baviera, Alemanha",
+   "clima": "conto",
+   "tipo": "procurar",
+   "wiki": [
+    "Neuschwanstein Castle"
+   ],
+   "lat": 47.5576,
+   "lng": 10.7498,
+   "nota": "O castelo que inspirou o da Disney, no alto da floresta.",
+   "busca": [
+    "Neuschwanstein Castle",
+    "Neuschwanstein"
+   ]
+  },
+  {
+   "id": "cesky-krumlov",
+   "nome": "Český Krumlov",
+   "onde": "Tchéquia",
+   "clima": "conto",
+   "tipo": "procurar",
+   "wiki": [
+    "Český Krumlov"
+   ],
+   "lat": 48.8127,
+   "lng": 14.3175,
+   "nota": "Cidade medieval inteira dentro da curva de um rio.",
+   "busca": [
+    "Český Krumlov",
+    "Cesky Krumlov"
+   ]
+  },
+  {
+   "id": "mangystau",
+   "nome": "Mangystau",
+   "onde": "Cazaquistão",
+   "clima": "planeta",
+   "tipo": "mega",
+   "wiki": [
+    "Bozzhira",
+    "Mangystau Region"
+   ],
+   "lat": 43.402,
+   "lng": 54.07,
+   "nota": "Do Mega: cânions brancos e mesas de pedra no meio do deserto, perto do mar Cáspio.",
+   "busca": [
+    "Bozzhira",
+    "Mangystau"
+   ]
+  },
+  {
+   "id": "reynisfjara",
+   "nome": "Reynisfjara",
+   "onde": "Islândia",
+   "clima": "planeta",
+   "tipo": "mega",
+   "wiki": [
+    "Reynisfjara"
+   ],
+   "lat": 63.4044,
+   "lng": -19.045,
+   "nota": "Areia preta, colunas de basalto e pedras saindo do mar. O Mega gravou na Islândia.",
+   "busca": [
+    "Reynisfjara",
+    "Reynisdrangar"
+   ]
+  },
+  {
+   "id": "wadi-rum",
+   "nome": "Wadi Rum",
+   "onde": "Jordânia",
+   "clima": "planeta",
+   "tipo": "procurar",
+   "wiki": [
+    "Wadi Rum"
+   ],
+   "lat": 29.573,
+   "lng": 35.42,
+   "nota": "Deserto vermelho onde filmaram várias cenas de Marte no cinema.",
+   "busca": [
+    "Wadi Rum",
+    "Wadi Rum desert"
+   ]
+  },
+  {
+   "id": "uyuni",
+   "nome": "Salar de Uyuni",
+   "onde": "Bolívia",
+   "clima": "planeta",
+   "tipo": "procurar",
+   "wiki": [
+    "Salar de Uyuni"
+   ],
+   "lat": -20.1338,
+   "lng": -67.4891,
+   "nota": "Sal até o horizonte. Na época da chuva, vira um espelho do céu.",
+   "busca": [
+    "Salar de Uyuni reflection",
+    "Salar de Uyuni"
+   ]
+  },
+  {
+   "id": "milford-sound",
+   "nome": "Milford Sound",
+   "onde": "Nova Zelândia",
+   "clima": "fiordes",
+   "tipo": "mega",
+   "wiki": [
+    "Milford Sound"
+   ],
+   "lat": -44.6414,
+   "lng": 167.8974,
+   "nota": "Do Mega: o fiorde com o Mitre Peak saindo da água.",
+   "busca": [
+    "Milford Sound Mitre Peak",
+    "Milford Sound"
+   ]
+  },
+  {
+   "id": "lofoten",
+   "nome": "Lofoten",
+   "onde": "Noruega",
+   "clima": "fiordes",
+   "tipo": "procurar",
+   "wiki": [
+    "Reine",
+    "Lofoten"
+   ],
+   "lat": 67.9327,
+   "lng": 13.0887,
+   "nota": "Casinhas vermelhas de pescador embaixo de montanhas pretas.",
+   "busca": [
+    "Reine Lofoten",
+    "Lofoten"
+   ]
+  },
+  {
+   "id": "faroe",
+   "nome": "Ilhas Faroé",
+   "onde": "Atlântico Norte",
+   "clima": "fiordes",
+   "tipo": "procurar",
+   "wiki": [
+    "Gásadalur",
+    "Faroe Islands"
+   ],
+   "lat": 62.1106,
+   "lng": -7.4339,
+   "nota": "Cachoeira caindo do penhasco direto no oceano, em Gásadalur.",
+   "busca": [
+    "Gásadalur",
+    "Faroe Islands cliffs"
+   ]
+  },
+  {
+   "id": "geiranger",
+   "nome": "Geirangerfjord",
+   "onde": "Noruega",
+   "clima": "fiordes",
+   "tipo": "procurar",
+   "wiki": [
+    "Geirangerfjord"
+   ],
+   "lat": 62.1015,
+   "lng": 7.094,
+   "nota": "Fiorde estreito com cachoeiras dos dois lados.",
+   "busca": [
+    "Geirangerfjord",
+    "Geiranger"
+   ]
+  },
+  {
+   "id": "lake-mcdonald",
+   "nome": "Lago McDonald",
+   "onde": "Glacier, Montana, EUA",
+   "clima": "transparente",
+   "tipo": "mega",
+   "wiki": [
+    "Lake McDonald"
+   ],
+   "lat": 48.5303,
+   "lng": -113.994,
+   "nota": "As pedras coloridas no fundo da água transparente dos vídeos do Mega.",
+   "busca": [
+    "Lake McDonald rocks",
+    "Lake McDonald"
+   ]
+  },
+  {
+   "id": "blue-lake-nz",
+   "nome": "Blue Lake",
+   "onde": "Nelson Lakes, Nova Zelândia",
+   "clima": "transparente",
+   "tipo": "procurar",
+   "wiki": [
+    "Blue Lake (Nelson Lakes)"
+   ],
+   "lat": -42.0853,
+   "lng": 172.6631,
+   "nota": "Considerado o lago de água mais transparente já medido.",
+   "busca": [
+    "Blue Lake Nelson Lakes",
+    "Rotomairewhenua"
+   ]
+  },
+  {
+   "id": "verzasca",
+   "nome": "Vale do Verzasca",
+   "onde": "Ticino, Suíça",
+   "clima": "transparente",
+   "tipo": "procurar",
+   "wiki": [
+    "Verzasca",
+    "Lavertezzo"
+   ],
+   "lat": 46.258,
+   "lng": 8.838,
+   "nota": "Rio verde-esmeralda sobre pedra lisa, com uma ponte de pedra antiga.",
+   "busca": [
+    "Verzasca Lavertezzo",
+    "Verzasca"
+   ]
+  },
+  {
+   "id": "soca",
+   "nome": "Rio Soča",
+   "onde": "Eslovênia",
+   "clima": "transparente",
+   "tipo": "procurar",
+   "wiki": [
+    "Soča"
+   ],
+   "lat": 46.3383,
+   "lng": 13.552,
+   "nota": "Rio azul-turquesa entre os Alpes Julianos.",
+   "busca": [
+    "Soča river",
+    "Soča"
+   ]
+  },
+  {
+   "id": "fs-papagayo",
+   "nome": "Four Seasons Resort Costa Rica at Peninsula Papagayo",
+   "curto": "Four Seasons Papagayo",
+   "onde": "Guanacaste, Costa Rica",
+   "clima": "tropical",
+   "tipo": "hotel",
+   "marca": "Four Seasons",
+   "wiki": [],
+   "lat": 10.6346,
+   "lng": -85.6789,
+   "nota": "Na mesma península do Nekajui.",
+   "video": "DrArY_Tv4k0",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "busca": [
+    "Four Seasons Peninsula Papagayo",
+    "Peninsula Papagayo"
+   ],
+   "veredito": {
+    "sim": "Muito sólido e muito bonito.",
+    "nao": "Visto de cima é mais bonito do que estar lá de verdade.",
+    "de": "vídeo do Ryan Walker, 06/12/2026"
+   }
+  },
+  {
+   "id": "h-hongkong",
+   "nome": "The Ritz-Carlton, Hong Kong",
+   "curto": "Ritz-Carlton Hong Kong",
+   "onde": "Hong Kong",
+   "clima": "cidade",
+   "tipo": "hotel",
+   "marca": "Ritz-Carlton",
+   "wiki": [],
+   "lat": 22.3033,
+   "lng": 114.1602,
+   "nota": "O hotel mais alto do mundo, do 102º ao 118º andar.",
+   "video": "M6zUmF18B6g",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "busca": [
+    "International Commerce Centre Hong Kong night",
+    "Victoria Harbour night"
+   ],
+   "veredito": {
+    "sim": "A vista. É um plus.",
+    "nao": "A estética de dentro. Você achou horrível.",
+    "de": "vídeo do Ryan Walker, 06/12/2026"
+   }
+  },
+  {
+   "id": "rosewood-mayakoba",
+   "nome": "Rosewood Mayakoba",
+   "curto": "Rosewood Mayakoba",
+   "onde": "Riviera Maya, México",
+   "clima": "tropical",
+   "tipo": "hotel",
+   "marca": "Rosewood",
+   "wiki": [],
+   "lat": 20.683,
+   "lng": -87.027,
+   "nota": "Suítes em volta de lagoas e canais, entre Playa del Carmen e Tulum, onde você já foi.",
+   "video": "CtnI9dVEqgg",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Mayakoba",
+    "Riviera Maya beach"
+   ]
+  },
+  {
+   "id": "fs-anguilla",
+   "nome": "Four Seasons Resort and Residences Anguilla",
+   "curto": "Four Seasons Anguilla",
+   "onde": "Anguilla, Caribe",
+   "clima": "tropical",
+   "tipo": "hotel",
+   "marca": "Four Seasons",
+   "wiki": [],
+   "lat": 18.166,
+   "lng": -63.167,
+   "nota": "Arquitetura moderna e branca, de frente para um mar azul-claro.",
+   "video": "GNrrcVBGV7k",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Four Seasons Anguilla",
+    "Meads Bay Anguilla"
+   ]
+  },
+  {
+   "id": "fs-lanai",
+   "nome": "Four Seasons Resort Lana'i",
+   "curto": "Four Seasons Lana'i",
+   "onde": "Lana'i, Havaí",
+   "clima": "tropical",
+   "tipo": "hotel",
+   "marca": "Four Seasons",
+   "wiki": [],
+   "lat": 20.7445,
+   "lng": -156.8878,
+   "nota": "O hotel favorito do Ryan Walker nos Estados Unidos.",
+   "video": "K6uhrj-kSJI",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Hulopoe Bay",
+    "Manele Bay Lana'i"
+   ]
+  },
+  {
+   "id": "wa-pedregal",
+   "nome": "Waldorf Astoria Los Cabos Pedregal",
+   "curto": "Waldorf Pedregal",
+   "onde": "Cabo San Lucas, México",
+   "clima": "oceano",
+   "tipo": "hotel",
+   "marca": "Waldorf Astoria",
+   "wiki": [],
+   "lat": 22.873,
+   "lng": -109.923,
+   "nota": "Escondido atrás de um túnel na rocha, com cada quarto virado para o Pacífico.",
+   "video": "mdwNfkGWW9Y",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Pedregal Cabo San Lucas",
+    "Cabo San Lucas Pacific"
+   ]
+  },
+  {
+   "id": "oo-moonlight",
+   "nome": "One&Only Moonlight Basin",
+   "curto": "One&Only Moonlight Basin",
+   "onde": "Big Sky, Montana, EUA",
+   "clima": "gelo",
+   "tipo": "hotel",
+   "marca": "One&Only",
+   "wiki": [],
+   "lat": 45.286,
+   "lng": -111.43,
+   "nota": "Hotel alpino de madeira e vidro, na neve, de frente para o Lone Peak.",
+   "video": "hL1LLZ2Z-as",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Lone Peak Big Sky winter",
+    "Big Sky Montana"
+   ]
+  },
+  {
+   "id": "aman-tokyo",
+   "nome": "Aman Tokyo",
+   "curto": "Aman Tokyo",
+   "onde": "Tóquio, Japão",
+   "clima": "cidade",
+   "tipo": "hotel",
+   "marca": "Aman",
+   "wiki": [],
+   "lat": 35.687,
+   "lng": 139.765,
+   "nota": "Lobby de pé-direito altíssimo, com a cidade acesa em volta, no alto de um prédio em Otemachi.",
+   "video": "7gFf_X0xGuc",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Otemachi night",
+    "Tokyo Imperial Palace night"
+   ]
+  },
+  {
+   "id": "aulani",
+   "nome": "Aulani, a Disney Resort",
+   "curto": "Aulani",
+   "onde": "O'ahu, Havaí",
+   "clima": "americano",
+   "tipo": "hotel",
+   "marca": "Disney",
+   "wiki": [],
+   "lat": 21.34,
+   "lng": -158.122,
+   "nota": "Resort à americana no Havaí, com rio lento e piscinas, no estilo do Atlantis.",
+   "video": "rqQfglUDqqI",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "sugerido": true,
+   "busca": [
+    "Aulani",
+    "Ko Olina"
+   ]
+  },
+  {
+   "id": "fs-yacht",
+   "nome": "Four Seasons Yachts, o Four Seasons I",
+   "curto": "Four Seasons I",
+   "onde": "Caribe e Mediterrâneo",
+   "clima": "oceano",
+   "tipo": "hotel",
+   "marca": "Four Seasons Yachts",
+   "wiki": [],
+   "lat": 0,
+   "lng": 0,
+   "nota": "A marca de barcos que aparece toda hora na sua propaganda. O Ryan Walker fez um review bem honesto da primeira viagem.",
+   "video": "7yRwznmw3Qc",
+   "videoDe": "Ryan Walker, review com nota de 0 a 50",
+   "barco": true,
+   "busca": [
+    "superyacht Mediterranean",
+    "yacht Caribbean sea"
+   ]
+  },
+  {
+   "id": "rc-yacht",
+   "nome": "The Ritz-Carlton Yacht Collection",
+   "curto": "Ritz-Carlton Yacht Collection",
+   "onde": "Caribe, Mediterrâneo e norte da Europa",
+   "clima": "oceano",
+   "tipo": "hotel",
+   "marca": "Ritz-Carlton",
+   "wiki": [],
+   "lat": 0,
+   "lng": 0,
+   "nota": "Três iates da Ritz-Carlton: Evrima, Ilma e Luminara.",
+   "barco": true,
+   "site": "https://www.ritzcarltonyachtcollection.com/",
+   "busca": [
+    "Evrima yacht",
+    "superyacht Mediterranean"
+   ]
   }
  ],
  "listas": [
@@ -1947,12 +2844,80 @@ window.ATLAS = {
      "sp": null
     }
    ]
+  },
+  {
+   "id": "mega",
+   "rot": "do perfil do Mega",
+   "titulo": "O que toca nos vídeos do Mega",
+   "simples": true,
+   "ancora": null,
+   "climas": [
+    "conto",
+    "planeta",
+    "fiordes",
+    "transparente"
+   ],
+   "nota": "Só as faixas que aparecem com nome nos vídeos dele. A maioria dos sons é “som original” de outros perfis, sem o nome da música: dê Shazam nos que você curtir e me mande.",
+   "faixas": [
+    {
+     "id": "mega-could-be-the-one",
+     "t": "i could be the one (Ambient)",
+     "a": "Inan, pandora.",
+     "sp": null,
+     "de": "Mega"
+    },
+    {
+     "id": "mega-time",
+     "t": "Time",
+     "a": "Hans Zimmer",
+     "sp": null,
+     "de": "Mega"
+    },
+    {
+     "id": "mega-clench",
+     "t": "do i clench my fists? (slowed + reverb)",
+     "a": "ridgeclub",
+     "sp": null,
+     "de": "Mega"
+    },
+    {
+     "id": "mega-hide",
+     "t": "Hide (cover)",
+     "a": "Moon in Virgo",
+     "sp": null,
+     "de": "Mega"
+    }
+   ]
   }
  ],
  "assistir": [
   {
    "grupo": "hotéis de luxo",
    "itens": [
+    {
+     "onde": "YouTube",
+     "nome": "Ryan Walker",
+     "url": "https://www.youtube.com/@ryanwalkerT5",
+     "texto": "Reviews longos e honestos de hotel de luxo, com nota de 0 a 50 em quarto, ambiente, comida, serviço e “it-factor”. Ele narra, então foge da regra do sem apresentador, mas é o melhor canal para decidir onde ficar.",
+     "comece": [
+      [
+       "Ritz-Carlton Langkawi",
+       "https://www.youtube.com/watch?v=u3aF5qZGq8E"
+      ],
+      [
+       "Zadún",
+       "https://www.youtube.com/watch?v=8lRH0o0ubX8"
+      ],
+      [
+       "Higashiyama Niseko",
+       "https://www.youtube.com/watch?v=219sLCGw5FQ"
+      ],
+      [
+       "Four Seasons I",
+       "https://www.youtube.com/watch?v=7yRwznmw3Qc"
+      ]
+     ]
+    },
     {
      "onde": "YouTube",
      "nome": "Luxury Travel Expert",
@@ -2073,6 +3038,23 @@ window.ATLAS = {
      "texto": "Sets de DJ filmados em lugares de paisagem forte, muitos no pôr do sol. É o palpite para o clima laranja com gente."
     }
    ]
+  },
+  {
+   "grupo": "paisagem em primeira pessoa",
+   "itens": [
+    {
+     "onde": "TikTok",
+     "nome": "Mega (@megaamerican)",
+     "url": "https://www.tiktok.com/@megaamerican",
+     "texto": "Vídeos em primeira pessoa encostando na natureza: água transparente, gelo, areia. Filmagem real, ele aparece nos bastidores.",
+     "comece": [
+      [
+       "USA Sunset Tour",
+       "https://www.tiktok.com/@megaamerican/playlist/USA%20Sunset%20Tour-7560395616489097997"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "playlists": {},
@@ -2152,5 +3134,64 @@ window.ATLAS = {
    "ano": 2026,
    "onde": "Japão"
   }
- ]
+ ],
+ "gosto": {
+  "sim": [
+   {
+    "t": "Arquitetura moderna, com vidro e vista para o mar.",
+    "de": "Ritz-Carlton Langkawi",
+    "lugar": "h-langkawi"
+   },
+   {
+    "t": "Vista alta, de cima da cidade.",
+    "de": "Ritz-Carlton Hong Kong",
+    "lugar": "h-hongkong"
+   },
+   {
+    "t": "Resort sólido, bonito por inteiro.",
+    "de": "Four Seasons Papagayo",
+    "lugar": "fs-papagayo"
+   },
+   {
+    "t": "Casa midcentury moderna no meio das coníferas, não cabana rústica.",
+    "de": "a casa do primeiro lote de fotos",
+    "clima": "floresta"
+   },
+   {
+    "t": "Estar dentro de um lugar, com o pôr do sol e a comida.",
+    "de": "o Jantar no pôr do sol",
+    "clima": "jantar"
+   },
+   {
+    "t": "Um lugar inteiro aceso, visto de fora, à noite.",
+    "de": "Furong e Fenghuang",
+    "clima": "cidade"
+   },
+   {
+    "t": "Montanha, neve e água quente fumegando.",
+    "de": "o clima que eu mais acertei",
+    "clima": "gelo"
+   }
+  ],
+  "nao": [
+   {
+    "t": "Interior que não combina com a vista. A estética de dentro do Ritz-Carlton Hong Kong, você achou horrível.",
+    "de": "Ritz-Carlton Hong Kong",
+    "lugar": "h-hongkong"
+   },
+   {
+    "t": "Praia comum, que parece uma praia qualquer da Bahia.",
+    "de": "Ritz-Carlton Langkawi",
+    "lugar": "h-langkawi"
+   },
+   {
+    "t": "Lugares no Brasil.",
+    "de": "a revisão do atlas"
+   },
+   {
+    "t": "Guanajuato. Uma das poucas coisas que você não curtiu no Forza Horizon 5.",
+    "de": "a revisão do atlas"
+   }
+  ]
+ }
 };
