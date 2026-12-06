@@ -1,0 +1,243 @@
+/* Atlas de Paisagens
+   Plano: um mundo só, o anoitecer. Coluna única no celular, grade de duas colunas a partir de 760px.
+   Cada clima tem uma luz (gradiente) que aparece enquanto as fotos carregam e no modo cena. */
+:root{
+  --noite:#0a141d; --painel:#101e29; --painel-2:#15283a; --linha:rgba(236,225,207,.13);
+  --areia:#ece1cf; --nevoa:rgba(236,225,207,.68); --brasa:#f2a65e; --musgo:#93b6a0; --rosa:#e2938a;
+  --display:"Fraunces","Iowan Old Style",Georgia,serif;
+  --corpo:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --player-h:0px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noite);color:var(--areia);font:400 16px/1.6 var(--corpo);-webkit-font-smoothing:antialiased;padding-bottom:var(--player-h)}
+body.em-cena{overflow:hidden}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;color:inherit}
+img{max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--brasa);outline-offset:3px;border-radius:6px}
+.col{max-width:760px;margin:0 auto;padding:0 20px}
+.col.larga{max-width:1080px}
+.rot{font:500 11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--musgo)}
+.sec{padding:60px 0 12px;scroll-margin-top:52px}
+.sec>.col>h2{font-size:clamp(32px,8.4vw,46px);line-height:1.06;letter-spacing:-.01em;margin-bottom:12px}
+.sec>.col>.abre{color:var(--nevoa);max-width:60ch;margin-bottom:28px}
+.aviso{color:var(--nevoa);font-size:14px;padding:14px}
+
+/* luzes dos climas */
+.luz-amarela{background:radial-gradient(circle at 78% 80%,rgba(255,206,128,.98) 0 3px,rgba(255,172,84,.42) 4px,transparent 40px),linear-gradient(180deg,#22345a 0%,#5b5a86 46%,#d98b52 70%,#1b2130 71%,#141a24 100%)}
+.luz-oceano{background:linear-gradient(180deg,#8f93b8 0%,#d9b9a8 46%,#ecd2b4 58%,#4f6c78 59%,#2c4853 100%)}
+.luz-gelo{background:radial-gradient(ellipse at 50% 108%,rgba(126,218,224,.85),transparent 58%),linear-gradient(180deg,#96a3ae 0%,#55687a 50%,#22313c 100%)}
+.luz-jantar{background:radial-gradient(circle at 28% 84%,rgba(255,206,128,.98) 0 3px,rgba(255,176,92,.4) 4px,transparent 36px),linear-gradient(180deg,#31457a 0%,#b8717f 50%,#f0a060 62%,#27394e 63%,#3a2a22 100%)}
+.luz-laranja{background:linear-gradient(180deg,#7d3a78 0%,#d4486a 30%,#f58a3c 62%,#ffc463 74%,#5a3a4a 75%,#2a2030 100%)}
+.luz-cidade{background:radial-gradient(circle at 18% 58%,#ffc978 0 2px,rgba(255,180,90,.32) 3px,transparent 15px),radial-gradient(circle at 34% 44%,#ffc978 0 2px,rgba(255,180,90,.32) 3px,transparent 13px),radial-gradient(circle at 49% 60%,#ffc978 0 2px,rgba(255,180,90,.32) 3px,transparent 16px),radial-gradient(circle at 63% 40%,#ffc978 0 2px,rgba(255,180,90,.32) 3px,transparent 12px),radial-gradient(circle at 79% 54%,#ffc978 0 2px,rgba(255,180,90,.32) 3px,transparent 15px),linear-gradient(180deg,#3d4d6a 0%,#1c2c3a 45%,#0f1d22 100%)}
+.luz-floresta{background:radial-gradient(circle at 62% 72%,rgba(255,210,138,.95) 0 3px,rgba(255,180,90,.3) 4px,transparent 28px),linear-gradient(180deg,#68797a 0%,#2f4a3e 38%,#17302a 70%,#0c1a17 100%)}
+.luz-tropical{background:radial-gradient(circle at 76% 24%,#fff6cf 0 9px,rgba(255,240,170,.55) 11px,transparent 56px),linear-gradient(180deg,#3f9ad8 0%,#8ccff0 44%,#3fcfc6 45%,#1fa9a6 62%,#efd7a2 63%,#e3c48a 100%)}
+.luz-parques{background:linear-gradient(180deg,#5c8fd0 0%,#a9c8e6 40%,#6b8a84 41%,#3d6b62 56%,#2a9a9c 57%,#7fd6cf 100%)}
+
+/* topo e índice */
+.topo{padding:64px 0 34px;background:radial-gradient(130% 80% at 50% -20%,rgba(226,132,74,.28),transparent 62%)}
+.topo h1{font-size:clamp(50px,14vw,92px);font-weight:300;line-height:.98;letter-spacing:-.025em;margin:14px 0 20px}
+.topo h1 em{color:var(--brasa)}
+.lede{font-size:17px;color:var(--nevoa);max-width:52ch}
+.resumo{margin-top:16px;font:500 12px/1.5 var(--mono);letter-spacing:.08em;color:var(--areia)}
+.indice{position:sticky;top:0;z-index:20;background:rgba(10,20,29,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.indice .col{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;max-width:1080px}
+.indice .col::-webkit-scrollbar{display:none}
+.indice a{flex:none;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--nevoa);padding:18px 0}
+.indice a:hover{color:var(--brasa)}
+
+/* botões e chips */
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--corpo);text-decoration:none;color:var(--areia);background:transparent;border:1px solid var(--linha);border-radius:999px;padding:11px 15px;cursor:pointer}
+.btn:hover{border-color:rgba(236,225,207,.35)}
+.btn.primario{background:var(--brasa);border-color:var(--brasa);color:var(--noite)}
+.btn[aria-pressed="true"]{background:var(--areia);border-color:var(--areia);color:var(--noite)}
+.btn:disabled{opacity:.4;cursor:default}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;font:500 13.5px/1.2 var(--corpo);color:var(--areia);text-decoration:none;background:rgba(236,225,207,.05);border:1px solid var(--linha);border-radius:999px;padding:8px 12px;cursor:pointer}
+.chip:hover{border-color:rgba(236,225,207,.35)}
+.chip .ponto{width:9px;height:9px;border-radius:50%;background:var(--cor,var(--brasa));flex:none}
+[data-lugar][data-st="quero"]::after{content:"★";color:var(--brasa);font-size:12px}
+[data-lugar][data-st="fui"]::after{content:"✓";color:var(--musgo);font-size:12px}
+.chip.hotel::before{content:"";width:8px;height:8px;transform:rotate(45deg);border:1.5px solid var(--brasa);flex:none}
+.chip.hotel.reserve::before{background:var(--brasa)}
+.chip.forza::before{content:"";width:9px;height:9px;border-radius:50%;border:2px solid #fff;flex:none}
+.sem{font-size:14px;color:var(--nevoa);padding:0 4px}
+
+/* carrossel */
+.carrossel{position:absolute;inset:0}
+.trilho{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.trilho::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;margin:0;position:relative;scroll-snap-align:start}
+.slide img{display:block;width:100%;height:100%;object-fit:cover}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:34px 12px 10px;background:linear-gradient(180deg,transparent,rgba(5,10,15,.82))}
+.slide .onde{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.slide figcaption a{font-size:11px;color:var(--nevoa);text-decoration:none;max-width:58%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slide figcaption a:hover{color:var(--areia);text-decoration:underline}
+.carrossel .nav{position:absolute;top:calc(50% - 20px);width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(236,225,207,.25);background:rgba(10,20,29,.55);color:var(--areia);cursor:pointer;padding:0}
+.carrossel .nav:disabled{opacity:0;pointer-events:none}
+.carrossel .ant{left:10px}
+.carrossel .prox{right:10px}
+.carrossel.unica .nav,.carrossel.unica .pontos{display:none}
+.pontos{position:absolute;top:12px;right:12px;display:flex;gap:5px}
+.pontos span{width:6px;height:6px;border-radius:50%;background:rgba(236,225,207,.4)}
+.pontos span.on{background:var(--areia)}
+@media (hover:none){.carrossel .nav{display:none}}
+
+/* climas */
+.climas{display:grid;gap:18px}
+.clima{display:flex;flex-direction:column;background:var(--painel);border:1px solid var(--linha);border-radius:16px;overflow:hidden;scroll-margin-top:64px}
+.midia{position:relative;aspect-ratio:16/10;border-bottom:3px solid var(--cor)}
+.clima .cx{display:grid;gap:14px;padding:18px 18px 20px}
+.clima h3{font-size:27px;line-height:1.12}
+.clima .d{color:var(--nevoa)}
+.clima dl{margin:0;display:grid;gap:12px}
+.clima dd{margin:5px 0 0}
+.clima dd a{text-underline-offset:3px;text-decoration-color:rgba(242,166,94,.55)}
+.agora{margin-top:26px;border:1px solid rgba(242,166,94,.45);border-radius:16px;padding:20px 18px;background:linear-gradient(180deg,rgba(242,166,94,.08),transparent)}
+.agora h3{font-size:25px;margin:6px 0 14px}
+@media (min-width:760px){.climas{grid-template-columns:1fr 1fr}}
+
+/* trilhas */
+.filtro{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.filtro .rot{margin-right:4px}
+.filtro button{font:500 13px/1 var(--corpo);color:var(--nevoa);background:transparent;border:1px solid var(--linha);border-radius:999px;padding:10px 14px;cursor:pointer}
+.filtro button[aria-pressed="true"]{background:var(--areia);border-color:var(--areia);color:var(--noite)}
+.bloco{padding:30px 0 12px;border-top:1px solid var(--linha);scroll-margin-top:56px;display:grid;gap:10px;margin-top:18px}
+.bloco h3{font-size:32px;line-height:1.1}
+.bloco h3 i{color:var(--brasa);font-weight:300}
+.quem{display:flex;align-items:center;gap:10px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;color:var(--musgo)}
+.bloco .n{color:var(--nevoa);font-size:15px;max-width:60ch}
+.bloco .msg-vazio{display:none;color:var(--nevoa);font-size:14px}
+.bloco.vazio .faixas{display:none}
+.bloco.vazio .msg-vazio{display:block}
+.faixas li{display:grid;grid-template-columns:40px minmax(0,1fr) 40px 40px 32px;align-items:center;gap:6px;padding:8px 0;border-bottom:1px solid var(--linha)}
+.faixas li:last-child{border-bottom:0}
+.play{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(242,166,94,.55);background:transparent;color:var(--brasa);cursor:pointer;text-decoration:none;padding:0}
+.play:hover{background:rgba(242,166,94,.12)}
+.info{display:grid;gap:1px;min-width:0;text-align:left;text-decoration:none;background:none;border:0;padding:4px 2px;cursor:pointer}
+.info .t{font-size:16px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.info .a{font-size:13.5px;color:var(--nevoa)}
+.info .de{font:400 10.5px/1.5 var(--mono);letter-spacing:.04em;color:var(--musgo)}
+.info:hover .t{color:var(--brasa)}
+.v{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--linha);background:transparent;color:var(--nevoa);cursor:pointer;padding:0}
+.v.s[aria-pressed="true"]{background:var(--brasa);border-color:var(--brasa);color:var(--noite)}
+.v.n[aria-pressed="true"]{background:var(--rosa);border-color:var(--rosa);color:var(--noite)}
+.ext{width:32px;height:40px;display:grid;place-items:center;color:var(--nevoa);text-decoration:none}
+.ext:hover{color:var(--areia)}
+.faixas li.fora .info{opacity:.45}
+.faixas li.fora .t{text-decoration:line-through}
+
+/* playlists para tocar direto */
+.sub-h{font-size:25px;line-height:1.15;margin:6px 0 6px}
+.abre-menor{color:var(--nevoa);font-size:15px;max-width:60ch;margin-bottom:8px}
+.explorar{margin:0 0 30px}
+.explorar li{display:grid;grid-template-columns:minmax(0,1fr) auto 32px;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.pl-info{display:grid;gap:1px;min-width:0}
+.pl-info .t{font-weight:500;line-height:1.35;overflow-wrap:anywhere}
+.pl-info .a{font-size:13.5px;color:var(--nevoa)}
+.pl-info .de{font:400 10.5px/1.5 var(--mono);letter-spacing:.04em;color:var(--nevoa)}
+.pl-info .de.ok{color:var(--brasa)}
+.explorar .btn{padding:9px 13px}
+
+/* hotéis */
+.grupo-hotel{margin-bottom:30px}
+.grupo-hotel .sub{color:var(--nevoa);font-size:15px;margin:4px 0 12px}
+.hoteis{display:grid;gap:10px}
+.cartao-hotel{position:relative;width:100%;display:grid;gap:2px;text-align:left;background:var(--painel);border:1px solid var(--linha);border-left:3px solid var(--cor);border-radius:12px;padding:12px 40px 12px 14px;cursor:pointer}
+.cartao-hotel:hover{border-color:rgba(236,225,207,.3);border-left-color:var(--cor)}
+.cartao-hotel .t{font-family:var(--display);font-size:20px;line-height:1.2}
+.cartao-hotel .a{font-size:13.5px;color:var(--nevoa)}
+.cartao-hotel::after{position:absolute;top:12px;right:14px}
+.clima-mini{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--musgo)}
+.clima-mini .ponto{width:8px;height:8px;border-radius:50%;background:var(--cor)}
+@media (min-width:760px){.hoteis{grid-template-columns:1fr 1fr}}
+
+/* forza */
+.jogos{display:grid;gap:14px}
+.jogo{background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:16px}
+.jogo.destaque{border-color:rgba(242,166,94,.6);background:linear-gradient(180deg,rgba(242,166,94,.08),var(--painel))}
+.jogo h3{font-size:24px;margin:4px 0 2px}
+.jogo .onde{color:var(--nevoa);font-size:15px;margin-bottom:12px}
+@media (min-width:760px){.jogos{grid-template-columns:repeat(3,1fr)}}
+
+/* mapa */
+.pin-hotel span{display:block;width:12px;height:12px;margin:3px;transform:rotate(45deg);border:2px solid #0a141d;border-radius:2px;box-shadow:0 0 0 1px rgba(236,225,207,.6)}
+#mapa-el{height:min(62vh,540px);border-radius:16px;border:1px solid var(--linha);overflow:hidden;background:#0d1822}
+.legenda{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.leaflet-container{background:#0d1822;font-family:var(--corpo)}
+.leaflet-tooltip{background:var(--painel);color:var(--areia);border:1px solid var(--linha);box-shadow:none;font:500 13px/1.3 var(--corpo)}
+.leaflet-tooltip-top::before{border-top-color:var(--painel)}
+.leaflet-bar a,.leaflet-bar a:hover{background:var(--painel);color:var(--areia);border-bottom-color:var(--linha)}
+.leaflet-control-attribution{background:rgba(10,20,29,.75)!important;color:var(--nevoa)!important}
+.leaflet-control-attribution a{color:var(--areia)!important}
+
+/* assistir */
+.grupo{margin:34px 0 4px}
+.ver li{padding:18px 0;border-top:1px solid var(--linha)}
+.ver h3{font-size:25px;line-height:1.15;margin:4px 0 6px}
+.ver h3 a{text-decoration:none;border-bottom:1px solid rgba(242,166,94,.45)}
+.ver li>p:not(.rot){color:var(--nevoa);font-size:15.5px;max-width:60ch}
+.ver li>p.por{margin-top:10px;font-size:14.5px}
+.ver .por a{color:var(--areia);text-underline-offset:3px;text-decoration-color:rgba(242,166,94,.55)}
+
+/* veredito */
+.painel-veredito{display:grid;gap:16px;background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:20px 18px}
+.contagem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}
+.contagem dd{margin:2px 0 0;font:300 34px/1 var(--display);font-variant-numeric:tabular-nums}
+#v-estado{font-size:14px;color:var(--musgo);min-height:1.4em}
+#v-texto{width:100%;font:400 14px/1.5 var(--corpo);background:var(--noite);color:var(--areia);border:1px solid var(--linha);border-radius:10px;padding:12px;resize:vertical}
+
+/* sobre e rodapé */
+.ideias{display:grid;gap:20px}
+.ideias h3{font-size:23px}
+.ideias p{color:var(--nevoa);font-size:15.5px;margin-top:4px;max-width:60ch}
+@media (min-width:760px){.ideias{grid-template-columns:repeat(3,1fr)}}
+footer{padding:56px 0 80px}
+footer p{font-size:13px;color:var(--nevoa);max-width:64ch}
+footer p+p{margin-top:8px}
+
+/* player */
+.player{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(10,20,29,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--linha);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.player .col{display:grid;gap:8px}
+.player-top{display:flex;align-items:center;gap:10px;min-width:0}
+.player-top .tit{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:500}
+.player-top button{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--linha);background:transparent;cursor:pointer;padding:0;flex:none}
+.player iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;background:#121212}
+.player .dica{font-size:12px;color:var(--nevoa)}
+
+/* lugar */
+dialog.lugar{width:min(760px,calc(100% - 20px));max-height:calc(100% - 20px);padding:0;border:1px solid var(--linha);border-radius:18px;background:var(--painel);color:var(--areia);overflow:auto}
+dialog.lugar::backdrop{background:rgba(3,8,12,.74);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.lugar-midia{position:relative;aspect-ratio:16/10}
+.lugar-midia .aviso{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,transparent,rgba(5,10,15,.8));color:var(--areia)}
+.fechar{position:absolute;top:10px;right:10px;z-index:3;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(236,225,207,.3);background:rgba(10,20,29,.65);color:var(--areia);cursor:pointer;padding:0}
+.lugar-cx{display:grid;gap:14px;padding:18px 18px 22px}
+.lugar-cx h2{font-size:clamp(30px,7vw,40px);line-height:1.08;margin-top:4px}
+.lugar-cx .nota{color:var(--nevoa)}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14.5px}
+.links a{text-underline-offset:3px;text-decoration-color:rgba(242,166,94,.55)}
+
+/* modo cena */
+.cena{position:fixed;inset:0;z-index:50;overflow:hidden;color:#fff}
+.cena-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.8s ease}
+.cena-fotos img.on{opacity:1;animation:kenburns 18s ease-out both}
+@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.cena::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 22%,transparent 55%,rgba(0,0,0,.6) 100%);pointer-events:none}
+.cena-hora{position:absolute;z-index:2;top:calc(16px + env(safe-area-inset-top));left:20px;font:400 15px/1 var(--mono);letter-spacing:.12em}
+.cena-texto{position:absolute;z-index:2;left:0;right:0;bottom:calc(var(--player-h) + 24px);padding:0 22px;display:grid;gap:8px;max-width:900px}
+.cena-texto h2{font:300 italic clamp(42px,9vw,96px)/1 var(--display);letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.cena-texto p{font-size:13px;color:rgba(255,255,255,.8)}
+.cena-ctrl{position:absolute;z-index:2;top:calc(10px + env(safe-area-inset-top));right:12px;display:flex;gap:8px;transition:opacity .4s}
+.cena-ctrl button{height:42px;min-width:42px;display:grid;place-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);color:#fff;cursor:pointer;padding:0 14px;font:600 14px/1 var(--corpo)}
+.cena.quieto{cursor:none}
+.cena.quieto .cena-ctrl{opacity:0}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas de Paisagens</title>
+<meta name="description" content="Oito climas de paisagem, as músicas de cada um e os lugares onde eles existem de verdade.">
+<meta name="theme-color" content="#0a141d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a141d'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23f2a65e'/%3E%3Crect x='6' y='38' width='52' height='20' fill='%230a141d'/%3E%3Crect x='12' y='41' width='40' height='2' rx='1' fill='%23ece1cf' opacity='.55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo"><div class="col larga">
+<p class="rot">atlas pessoal</p>
+<h1>Atlas de <em>Paisagens</em></h1>
+<p class="lede">Nove climas, as músicas de cada um e os lugares e hotéis onde eles existem de verdade, inclusive os do Forza. Toque numa faixa para ouvir, marque o que bate e abra um lugar para ver as fotos.</p>
+<p class="resumo" id="resumo"></p>
+</div></header>
+
+<nav class="indice" aria-label="Partes do atlas"><div class="col">
+<a href="#climas">Climas</a><a href="#trilhas">Trilhas</a><a href="#hoteis">Hotéis</a><a href="#forza">Forza</a><a href="#mapa">Mapa</a><a href="#assistir">Assistir</a><a href="#veredito">Veredito</a>
+</div></nav>
+
+<main>
+<section class="sec" id="climas"><div class="col larga">
+<h2>Nove climas</h2>
+<p class="abre">Cada clima junta os seus prints, os lugares e os hotéis onde ele existe e, quando já tem, a trilha. Toque num lugar para ver as fotos e marcar se quer ir. O modo cena põe as fotos em tela cheia com a música.</p>
+<div class="climas" id="grade-climas"></div>
+<div class="agora">
+<p class="rot">com orçamento de estagiário</p>
+<h3>Dá para ver este ano</h3>
+<div class="chips" id="agora-chips"></div>
+</div>
+</div></section>
+
+<section class="sec" id="trilhas"><div class="col">
+<h2>Trilhas</h2>
+<p class="abre">Cada lista parte de uma faixa sua e traz o que aparece ao lado dela para quem ouve, nas listas de similares do Last.fm, Shazam, Chosic e Musicstax e em playlists. Toque numa faixa para carregar no player e aperte o play do Spotify. A prioridade é música sem voz: marque com o coração o que bate e com o xis o que não bate, inclusive o que tiver vocal.</p>
+<h3 class="sub-h">Playlists para tocar direto</h3>
+<p class="abre-menor">Tocam inteiras no player. Vieram da busca do Spotify: as duas primeiras você aprovou, as outras são para testar.</p>
+<ul class="explorar" id="explorar-el"></ul>
+<h3 class="sub-h">Faixa por faixa</h3>
+<div class="filtro" role="group" aria-label="Filtrar faixas">
+<span class="rot">mostrar</span>
+<button type="button" data-f="todas" aria-pressed="true">Todas</button>
+<button type="button" data-f="curtidas" aria-pressed="false">Curtidas</button>
+<button type="button" data-f="sem" aria-pressed="false">Sem voto</button>
+<button type="button" data-f="fora" aria-pressed="false">Fora</button>
+</div>
+<div id="listas"></div>
+</div></section>
+
+<section class="sec" id="hoteis"><div class="col larga">
+<h2>Hotéis</h2>
+<p class="abre">Os Ritz-Carlton Reserve abertos hoje e os Ritz-Carlton que combinam com os seus climas. A cor de cada hotel é a do clima dele. Toque num hotel para ver as fotos do lugar e marcar se quer ir.</p>
+<div id="hoteis-el"></div>
+</div></section>
+
+<section class="sec" id="forza"><div class="col larga">
+<h2>Paisagens do Forza</h2>
+<p class="abre">Cada Forza Horizon se passa num lugar de verdade. Aqui estão os lugares reais por trás dos mapas, ou parecidos com eles, já encaixados nos seus climas.</p>
+<div class="jogos" id="forza-el"></div>
+</div></section>
+
+<section class="sec" id="mapa"><div class="col larga">
+<h2>Mapa</h2>
+<p class="abre">Cada ponto é um lugar do atlas, na cor do clima dele. Os losangos são hotéis e os pontos com borda branca vêm do Forza. Toque num ponto para ver as fotos, ou na legenda para aproximar.</p>
+<div id="mapa-el" role="region" aria-label="Mapa dos lugares do atlas"></div>
+<div class="legenda" id="legenda"></div>
+</div></section>
+
+<section class="sec" id="assistir"><div class="col">
+<h2>Para assistir</h2>
+<p class="abre">Nenhum destes tem apresentador na tela. Onde aparece texto, é legenda.</p>
+<div id="assistir-el"></div>
+</div></section>
+
+<section class="sec" id="veredito"><div class="col">
+<h2>Seu veredito</h2>
+<p class="abre">Os votos e os lugares marcados ficam salvos neste aparelho. Copie o resumo para mandar no chat do Claude, ou baixe um backup para levar a outro aparelho.</p>
+<div class="painel-veredito">
+<dl class="contagem" id="contagem"></dl>
+<div class="acoes">
+<button type="button" class="btn primario" id="v-copiar" disabled>Copiar o resumo</button>
+<button type="button" class="btn" id="v-baixar">Baixar backup</button>
+<button type="button" class="btn" id="v-importar">Importar backup</button>
+</div>
+<p id="v-estado" role="status"></p>
+<textarea id="v-texto" rows="6" readonly hidden aria-label="Resumo do seu veredito"></textarea>
+<input type="file" id="v-arquivo" accept="application/json,.json" hidden>
+</div>
+</div></section>
+
+<section class="sec" id="sobre"><div class="col larga">
+<h2>Por que isso te pega</h2>
+<div class="ideias">
+<div><h3>Sehnsucht</h3><p>O nome alemão para o anseio que uma vista ou uma melodia desperta. É saudade de um lugar onde você nunca esteve.</p></div>
+<div><h3>Prospect-refuge</h3><p>Cenas que juntam vista ampla e abrigo seguro atraem gente desde sempre. Explica os climas com um ponto aceso no escuro. O laranja com gente funciona de outro jeito, pela luz que cobre tudo.</p></div>
+<div><h3>Faceta estética</h3><p>Arrepio com música e paisagem é um traço estável da abertura à experiência. Não é fase.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="col larga">
+<p>Fotos do Wikimedia Commons, com autor e licença em cada uma. Nos hotéis, as fotos são do lugar, não do hotel. Mapa: OpenStreetMap e CARTO. Player e links: Spotify.</p>
+<p>Trilhas montadas com as listas de faixas e artistas similares do Last.fm, Shazam, Chosic, Musicstax e Tunebat, com uma playlist do YouTube Music e com o catálogo da Nora En Pure, consultados em dezembro de 2026. Hotéis conferidos nas listas da American Express Fine Hotels + Resorts e da Ritz-Carlton.</p>
+</div></footer>
+
+<div class="player" id="player" hidden>
+<div class="col">
+<div class="player-top">
+<span class="rot" id="player-rot">tocando</span>
+<span class="tit" id="player-titulo"></span>
+<button type="button" id="player-fechar" aria-label="Fechar o player"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+<iframe id="player-frame" title="Player do Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<p class="dica">Aperte o play do Spotify. Se tocar só uma prévia, entre no Spotify neste navegador ou abra a faixa no app.</p>
+</div>
+</div>
+
+<dialog class="lugar" id="lugar" aria-labelledby="lugar-nome">
+<div class="lugar-midia" id="lugar-midia"></div>
+<button type="button" class="fechar" id="lugar-fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<div class="lugar-cx">
+<div><p class="rot" id="lugar-onde"></p><h2 id="lugar-nome"></h2></div>
+<p class="nota" id="lugar-nota"></p>
+<div class="acoes"><button type="button" class="chip" id="lugar-clima"></button><span class="rot" id="lugar-tipo"></span></div>
+<div class="acoes" role="group" aria-label="Marcar este lugar">
+<button type="button" class="btn" id="st-quero" aria-pressed="false">Quero ir</button>
+<button type="button" class="btn" id="st-fui" aria-pressed="false">Já fui</button>
+</div>
+<p class="links"><a id="lk-mapa" href="#" target="_blank" rel="noopener">Google Maps</a><a id="lk-img" href="#" target="_blank" rel="noopener">Mais fotos</a><a id="lk-wiki" href="#" target="_blank" rel="noopener">Wikipedia</a></p>
+</div>
+</dialog>
+
+<div class="cena" id="cena" hidden role="dialog" aria-modal="true" aria-labelledby="cena-nome">
+<div class="cena-fotos"><img alt=""><img alt=""></div>
+<p class="cena-hora" id="cena-hora"></p>
+<div class="cena-ctrl">
+<button type="button" id="cena-ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button type="button" id="cena-prox" aria-label="Próxima foto"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button type="button" id="cena-sair">Sair</button>
+</div>
+<div class="cena-texto">
+<p class="rot" id="cena-trilha"></p>
+<h2 id="cena-nome"></h2>
+<p id="cena-lugar"></p>
+</div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
