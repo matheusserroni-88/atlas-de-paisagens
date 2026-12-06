@@ -149,6 +149,8 @@ img{max-width:100%}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .legenda-video{font-size:12.5px;color:var(--nevoa);margin-bottom:18px}
 .galeria-rot{margin:18px 0 10px}
+.fotos-regiao{margin-top:14px}
+.fotos-regiao summary{cursor:pointer;padding:8px 0;margin-bottom:8px}
 .galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media (min-width:760px){.galeria{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}}
 .quadro{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--painel-2);cursor:zoom-in}

@@ -444,8 +444,9 @@
         selos(p)),
       p.video ? h('div', { class: 'video' }, h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + p.video + '?rel=0', title: 'Vídeo de ' + p.nome, loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin' })) : null,
       p.video && p.videoDe ? h('p', { class: 'legenda-video' }, 'Vídeo: ' + p.videoDe) : null,
-      p.tipo === 'hotel' ? h('p', { class: 'rot galeria-rot' }, 'fotos livres do hotel e da região') : null,
-      alvoFotos,
+      p.tipo === 'hotel' && p.video
+        ? h('details', { class: 'fotos-regiao' }, h('summary', { class: 'rot' }, 'fotos livres da região, não do hotel'), alvoFotos)
+        : [p.tipo === 'hotel' ? h('p', { class: 'rot galeria-rot' }, 'fotos livres da região, não do hotel') : null, alvoFotos],
       h('div', { class: 'lugar-corpo' },
         h('div', { class: 'lugar-texto' },
           p.veredito ? h('section', { class: 'veredito' },
