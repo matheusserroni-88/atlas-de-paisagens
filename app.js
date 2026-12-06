@@ -43,7 +43,7 @@
     ler(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     gravar(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* armazenamento cheio ou bloqueado */ } }
   };
-  const K = { votos: 'atlas.votos.v1', lugares: 'atlas.lugares.v1', fotos: 'atlas.fotos.v3', fora: 'atlas.fotosfora.v1', capas: 'atlas.capas.v1' };
+  const K = { votos: 'atlas.votos.v1', lugares: 'atlas.lugares.v1', fotos: 'atlas.fotos.v4', fora: 'atlas.fotosfora.v1', capas: 'atlas.capas.v1' };
   let votos = ls.ler(K.votos, {}) || {};
   let marcados = ls.ler(K.lugares, {}) || {};
   let foraUser = ls.ler(K.fora, {}) || {};
@@ -125,8 +125,9 @@
     return (d.body.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 70);
   }
   const RUIM = /\b(map|maps|mapa|karte|carte|plan|plano|logo|flag|seal|icon|chart|symbol|emblem|stamp|sign|signs|poster|menu|ticket|banner|screenshot|diagram|drawing|painting|engraving|postcard|scan)\b|locator|location|coat of arms|wappen|signature|collage|montage|\.svg/i;
+  const NAO_FOTO = /painting|ukiyo|woodblock|engraving|lithograph|etching|drawings|illustrations|maps of|postcards|posters/i;
   const LIVRE = /cc|creative commons|public domain|pd|gfdl|attribution|no restrictions/i;
-  const ARGS_INFO = { prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600', iiextmetadatafilter: 'Artist|LicenseShortName' };
+  const ARGS_INFO = { prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600', iiextmetadatafilter: 'Artist|LicenseShortName|Categories' };
   function foto(pg, fixa) {
     const ii = pg.imageinfo && pg.imageinfo[0];
     if (!ii || !/jpe?g|webp|png/i.test(ii.mime || '')) return null;
@@ -137,6 +138,8 @@
       if (r < 1.2 || r > 2.4 || RUIM.test(pg.title)) return null;
     }
     const em = ii.extmetadata || {};
+    // quadro, gravura e mapa escaneados também são JPEG: as categorias da foto entregam
+    if (!fixa && NAO_FOTO.test((em.Categories && em.Categories.value) || '')) return null;
     const licenca = (em.LicenseShortName && em.LicenseShortName.value) || '';
     if (licenca && !LIVRE.test(licenca)) return null;
     return { arquivo: pg.title, src: ii.thumburl || ii.url, autor: textoPuro(em.Artist && em.Artist.value), licenca, pagina: ii.descriptionurl };

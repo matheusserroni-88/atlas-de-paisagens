@@ -76,7 +76,8 @@ window.ATLAS = {
    "prints": "Furong Town · a villa acesa entre as palmeiras",
    "listas": [],
    "grupo": "seus",
-   "playlist": "2XRZYqDetEOcRGVGpvhIez"
+   "playlist": "2XRZYqDetEOcRGVGpvhIez",
+   "capa": "fenghuang"
   },
   {
    "id": "floresta",
@@ -428,8 +429,8 @@ window.ATLAS = {
    "lng": 25.72,
    "nota": null,
    "busca": [
-    "Elounda sunset",
-    "Elounda"
+    "Elounda",
+    "Mirabello Bay sunset"
    ]
   },
   {
@@ -446,7 +447,7 @@ window.ATLAS = {
    "lng": 25.373,
    "nota": "Tavernas na beira da água, embaixo de Oia.",
    "busca": [
-    "Ammoudi Bay sunset",
+    "Oia sunset",
     "Ammoudi Santorini"
    ]
   },
@@ -620,8 +621,8 @@ window.ATLAS = {
    "lng": 115.262,
    "nota": null,
    "busca": [
-    "Ubud night",
-    "Ubud"
+    "Ubud Water Palace",
+    "Saraswati Temple Ubud"
    ]
   },
   {
@@ -671,8 +672,8 @@ window.ATLAS = {
    "lng": -122.22,
    "nota": null,
    "busca": [
-    "Mercer Island",
-    "Lake Washington Mercer Island"
+    "Mercer Island Lake Washington",
+    "Pioneer Park Mercer Island"
    ]
   },
   {
@@ -758,7 +759,7 @@ window.ATLAS = {
    "lng": -125.23,
    "nota": null,
    "busca": [
-    "Sonora Resort",
+    "Sonora Island British Columbia",
     "Discovery Islands British Columbia"
    ]
   },
@@ -899,7 +900,7 @@ window.ATLAS = {
    "forza": "FH2",
    "busca": [
     "Nice sunset Promenade des Anglais",
-    "Villefranche-sur-Mer sunset"
+    "Baie des Anges Nice"
    ]
   },
   {
@@ -1888,8 +1889,8 @@ window.ATLAS = {
    "lng": 7.094,
    "nota": "Fiorde estreito com cachoeiras dos dois lados.",
    "busca": [
-    "Geirangerfjord",
-    "Geiranger"
+    "Geirangerfjord from Ørnesvingen",
+    "Seven Sisters waterfall Norway"
    ]
   },
   {
@@ -1922,8 +1923,8 @@ window.ATLAS = {
    "lng": 172.6631,
    "nota": "Considerado o lago de água mais transparente já medido.",
    "busca": [
-    "Blue Lake Nelson Lakes",
-    "Rotomairewhenua"
+    "Rotomairewhenua",
+    "Blue Lake Nelson Lakes National Park"
    ]
   },
   {
