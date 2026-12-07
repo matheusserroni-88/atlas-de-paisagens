@@ -3335,6 +3335,14 @@ window.ATLAS = {
       "t": "Resort sólido, bonito por inteiro.",
       "de": "Four Seasons Papagayo",
       "lugar": "fs-papagayo"
+     },
+     {
+      "t": "Interior japonês minimalista: madeira clara, linhas retas, pouca coisa.",
+      "de": "sua resposta, 06/12/2026"
+     },
+     {
+      "t": "Interior tropical moderno: pedra, madeira escura, tudo aberto para o verde.",
+      "de": "sua resposta, 06/12/2026"
      }
     ],
     "perde": [
@@ -3348,9 +3356,7 @@ window.ATLAS = {
       "lugar": "h-hongkong"
      }
     ],
-    "lacunas": [
-     "Que interior te ganha: japonês minimalista, tropical moderno com pedra e madeira, escandinavo, midcentury?"
-    ]
+    "lacunas": []
    },
    {
     "nome": "Vista",
@@ -3396,13 +3402,19 @@ window.ATLAS = {
       "t": "Cabaninha de frente para o mar, com o restaurante entre as mesas e a praia.",
       "de": "Tulum",
       "lugar": "tulum"
+     },
+     {
+      "t": "Quarto especial de todo tipo: villa com piscina privada, quarto alto com vista da cidade, bangalô sobre a água e chalé na neve.",
+      "de": "sua resposta, 06/12/2026"
+     },
+     {
+      "t": "Festa e beach club com DJ: depende da viagem.",
+      "de": "sua resposta, 06/12/2026"
      }
     ],
     "perde": [],
     "lacunas": [
-     "O que é a “estética mais americana” do Atlantis, que o separa dos resorts de Punta Cana?",
-     "Festa e agito, tipo beach club com DJ: ganha ou perde?",
-     "Quarto: villa com piscina privada, quarto alto com vista ou bangalô sobre a água?"
+     "O que é a “estética mais americana” do Atlantis, que o separa dos resorts de Punta Cana?"
     ]
    },
    {
@@ -3430,13 +3442,18 @@ window.ATLAS = {
      {
       "t": "Coreano e japonês contemporâneo: frito, agridoce e levemente picante.",
       "de": "você"
+     },
+     {
+      "t": "Menu degustação.",
+      "de": "sua resposta, 06/12/2026"
+     },
+     {
+      "t": "Lugar casual com vista: o pôr do sol ou o mar na frente.",
+      "de": "sua resposta, 06/12/2026"
      }
     ],
     "perde": [],
-    "lacunas": [
-     "Menu degustação ou lugar casual com vista?",
-     "Comida de rua e feira, como Jemaa el-Fnaa e Forodhani?"
-    ]
+    "lacunas": []
    },
    {
     "nome": "Música",

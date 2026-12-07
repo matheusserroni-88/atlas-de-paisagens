@@ -1,0 +1,20 @@
+// Atlas: respostas da rodada 2 do mapa de gosto (06/12/2026).
+const fs = require('fs');
+const arq = process.argv[2];
+global.window = {};
+require(arq);
+const A = window.ATLAS;
+const R = 'sua resposta, 06/12/2026';
+const dim = (n) => A.gosto.dimensoes.find((d) => d.nome === n);
+const tira = (d, trecho) => { d.lacunas = d.lacunas.filter((t) => !t.includes(trecho)); };
+const arq_ = dim('Arquitetura e interior');
+arq_.ganha.push({ t: 'Interior japonês minimalista: madeira clara, linhas retas, pouca coisa.', de: R }, { t: 'Interior tropical moderno: pedra, madeira escura, tudo aberto para o verde.', de: R });
+tira(arq_, 'Que interior');
+const en = dim('Energia do hotel');
+en.ganha.push({ t: 'Quarto especial de todo tipo: villa com piscina privada, quarto alto com vista da cidade, bangalô sobre a água e chalé na neve.', de: R }, { t: 'Festa e beach club com DJ: depende da viagem.', de: R });
+tira(en, 'Festa'); tira(en, 'Quarto');
+const co = dim('Comida');
+co.ganha.push({ t: 'Menu degustação.', de: R }, { t: 'Lugar casual com vista: o pôr do sol ou o mar na frente.', de: R });
+co.lacunas = [];
+fs.writeFileSync(arq, '/* Dados do Atlas de Paisagens. Para acrescentar um lugar, um hotel ou uma faixa, edite este arquivo. */\nwindow.ATLAS = ' + JSON.stringify(A, null, 1) + ';\n');
+console.log('lacunas abertas:', A.gosto.dimensoes.flatMap((d) => d.lacunas).length);
