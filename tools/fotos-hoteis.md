@@ -10,7 +10,7 @@ Tudo sai de `node tools/v3f.js ./data.js` (e depois `node tools/v3g.js ./data.js
 - Cópias do Commons de fotos do Flickr já escolhidas são descartadas (lista `copias` no v3f).
 - Máximo de 12 fotos por hotel. A galeria estica as últimas fotos para a grade não terminar com buraco.
 
-Situação: 47 hotéis, todos com foto (403 no total: 212 quadros de vídeo, 137 do Flickr, 54 do Commons).
+Situação: 47 hotéis, todos com foto (403 no total: 219 quadros de vídeo, 137 do Flickr, 47 do Commons; 86 com licença NC).
 
 Notas:
 - A API do Openverse começou a recusar (limite de uso) depois de umas 60 buscas no mesmo dia. A busca do Commons
