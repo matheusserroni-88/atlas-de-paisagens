@@ -10,6 +10,7 @@ const T = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8'));
 const V = T('videos-hotel.json');
 const V2 = T('videos-hotel-extra.json');
 const P = T('fotos-picks.json');
+const OV = T('fotos-ov.json'); // resultados do Openverse escolhidos, exportados do navegador: [tipo, url ou título, autor, licença, página]
 const por = Object.fromEntries(A.lugares.map((p) => [p.id, p]));
 const avisos = [];
 
@@ -109,9 +110,19 @@ Object.entries(P.principal).forEach(([id, ns]) => {
   const vs = V[id];
   if (!vs) { avisos.push('sem vídeos: ' + id); return; }
   const nyt = vs.length * 3;
-  const ov = (P.ov || {})[id] || {};
+  const ov = OV[id] || {};
   montar[id] = ns.map((n) => {
-    if (n > nyt) return ov[String(n)] ? { cm: ov[String(n)] } : null; // os do Flickr esperam o navegador do PC
+    if (n > nyt) {
+      const r = ov[String(n)];
+      if (!r) { avisos.push('sem dado do Openverse: ' + id + ' ' + n); return null; }
+      const [tipo, alvo, autor0, lic, pagina] = r;
+      const autor = autor0.replace(/^Original uploader was user:(.+?) at (.+)$/, '$1 ($2)').split(' / ')[0].replace(/\s*\([^)]*views?\)\s*$/i, '').trim();
+      if (tipo === 'cm') return { cm: alvo, autor, lic };
+      if (/_m\.jpg$/.test(alvo)) return null; // o original só tem 310 px
+      // sem sufixo de tamanho = 500 px; o _c traz 800 px
+      const src = /_[a-z]\.jpg$/.test(alvo) ? alvo : alvo.replace(/\.jpg$/, '_c.jpg');
+      return { src, autor, lic, pagina };
+    }
     const [vid, de] = vs[Math.floor((n - 1) / 3)].split('~');
     return { yt: vid + '/maxres' + (((n - 1) % 3) + 1), de: de.trim() };
   }).filter(Boolean);
@@ -124,6 +135,9 @@ Object.entries(P.extra).forEach(([id, ns]) => {
     (montar[id] = montar[id] || []).push({ yt: vid + '/' + q, de: de.trim() });
   });
 });
+Object.entries(P.diretos || {}).forEach(([id, l]) => {
+  l.forEach((x) => (montar[id] = montar[id] || []).push(Object.assign({}, x)));
+});
 Object.entries(P.commons || {}).forEach(([id, l]) => {
   l.forEach(([cm, autor, lic]) => (montar[id] = montar[id] || []).push(Object.assign({ cm }, autor ? { autor } : {}, lic ? { lic } : {})));
 });
@@ -131,8 +145,10 @@ let total = 0;
 Object.entries(montar).forEach(([id, l]) => {
   const p = por[id];
   if (!p) { avisos.push('sem lugar p/ fotos: ' + id); return; }
+  // arquivos do Commons que são cópia de uma foto do Flickr já escolhida para o mesmo hotel
+  const copias = new Set(["File:Ritz-Carlton Laguna Niguel (4381430278).jpg", "File:Chateau de la Chevre d'Or, Eze-Village.jpg", 'File:Amangiri Resort, Utah.jpg', 'File:Amangiri Pool.jpg']);
   const vistos = new Set();
-  p.fotosHotel = l.filter((x) => { const k = x.yt || x.cm; if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 12);
+  p.fotosHotel = l.filter((x) => { const k = x.yt || x.cm || x.src; if (vistos.has(k) || copias.has(x.cm)) return false; vistos.add(k); return true; }).slice(0, 12);
   total += p.fotosHotel.length;
 });
 

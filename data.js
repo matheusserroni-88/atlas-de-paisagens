@@ -835,7 +835,49 @@ window.ATLAS = {
    "sugerido": true,
    "video": "xgEZ_TrQTQs",
    "videoDe": "tour completo em 4K",
-   "site": "https://www.sonoraresort.com"
+   "site": "https://www.sonoraresort.com",
+   "fotosHotel": [
+    {
+     "yt": "xgEZ_TrQTQs/maxresdefault",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "cm": "File:Sonora Island Lodge.jpg",
+     "autor": "Hugo Chisholm",
+     "lic": "CC BY-SA 2.0"
+    },
+    {
+     "yt": "TXbBzZw8oTk/maxres2",
+     "de": "Celestielle"
+    },
+    {
+     "yt": "xgEZ_TrQTQs/maxres2",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "cm": "File:Sonora Island forest.jpg",
+     "autor": "Hugo Chisholm",
+     "lic": "CC BY-SA 2.0"
+    },
+    {
+     "cm": "File:Tully Island, off Sonora Island.jpg",
+     "autor": "David Stanley",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "cm": "File:Tully Island.jpg",
+     "autor": "David Stanley",
+     "lic": "CC BY 2.0"
+    },
+    {
+     "yt": "K-RVhIfIqxw/maxres3",
+     "de": "Kate & Gav Harrison"
+    },
+    {
+     "yt": "LvB4sxgQ9hQ/maxres1",
+     "de": "Christian Wellness Support & Coaching"
+    }
+   ]
   },
   {
    "id": "glacier",
@@ -1215,8 +1257,50 @@ window.ATLAS = {
      "de": "Travelbinger"
     },
     {
+     "src": "https://live.staticflickr.com/3873/14853223224_2406260d63_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14853223224"
+    },
+    {
+     "src": "https://live.staticflickr.com/5572/14832678656_f56faf1b83_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14832678656"
+    },
+    {
+     "src": "https://live.staticflickr.com/3893/14853199804_075afe4759_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14853199804"
+    },
+    {
      "yt": "hjwVG852_cY/maxres2",
      "de": "ABM Travel Group"
+    },
+    {
+     "src": "https://live.staticflickr.com/3882/14669154077_03422e0f6b_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14669154077"
+    },
+    {
+     "src": "https://live.staticflickr.com/3858/14852610311_1f9a8ed147_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14852610311"
+    },
+    {
+     "src": "https://live.staticflickr.com/3909/14855316332_2307ef5fa1_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14855316332"
+    },
+    {
+     "src": "https://live.staticflickr.com/3838/14855657465_109b9a9ee1_b.jpg",
+     "autor": "renjie.pan",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/126692652@N07/14855657465"
     }
    ]
   },
@@ -1243,8 +1327,62 @@ window.ATLAS = {
    "videoDe": "tour no YouTube",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/5718/23280906439_d7ae2c4896_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/23280906439"
+    },
+    {
+     "src": "https://live.staticflickr.com/8054/28700731780_fd0738f29d_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/28700731780"
+    },
+    {
+     "src": "https://live.staticflickr.com/4469/37946828861_ab90b2316b_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/37946828861"
+    },
+    {
      "yt": "QSkz2AwdmNo/maxres2",
      "de": "Luxury Travel Expert"
+    },
+    {
+     "src": "https://live.staticflickr.com/5748/23714426100_a6b4d14e8f_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/23714426100"
+    },
+    {
+     "src": "https://live.staticflickr.com/1518/25193271933_f4e4aebf65_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/25193271933"
+    },
+    {
+     "src": "https://live.staticflickr.com/1656/24054449162_7be5a147c1_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/24054449162"
+    },
+    {
+     "src": "https://live.staticflickr.com/1507/25127935236_2c00cc897d_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/25127935236"
+    },
+    {
+     "src": "https://live.staticflickr.com/688/23453042305_8764e16de3_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/23453042305"
+    },
+    {
+     "src": "https://live.staticflickr.com/4187/34533143251_1a41e55752_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/34533143251"
     }
    ]
   },
@@ -1274,12 +1412,60 @@ window.ATLAS = {
    "capaYT": "cs2XSKnXNcc/maxresdefault",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/7419/28035312466_07716b4710_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/28035312466"
+    },
+    {
      "yt": "jV-kJFYLl78/maxres1",
      "de": "Travel with Nicola & Isabella"
     },
     {
+     "src": "https://live.staticflickr.com/4811/44357871960_9a1eb377e9_b.jpg",
+     "autor": "uemu",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/23959464@N00/44357871960"
+    },
+    {
      "yt": "h3bIKRK-jGM/maxres1",
      "de": "Hotels Catalogue"
+    },
+    {
+     "src": "https://live.staticflickr.com/6148/5969703450_8f783a149d_c.jpg",
+     "autor": "thenamelessbear",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/46807170@N00/5969703450"
+    },
+    {
+     "src": "https://live.staticflickr.com/920/43098289152_a766cb1bb7_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/43098289152"
+    },
+    {
+     "src": "https://live.staticflickr.com/4913/46123938202_7c3fdf2156_b.jpg",
+     "autor": "uemu",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/23959464@N00/46123938202"
+    },
+    {
+     "src": "https://live.staticflickr.com/4828/46123934862_c8da99b300_b.jpg",
+     "autor": "uemu",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/23959464@N00/46123934862"
+    },
+    {
+     "src": "https://live.staticflickr.com/1653/25750405252_fc1d54ec8d_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/25750405252"
+    },
+    {
+     "src": "https://live.staticflickr.com/5226/29828085930_75e94b8c6a_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/29828085930"
     }
    ]
   },
@@ -1738,6 +1924,12 @@ window.ATLAS = {
    "videoDe": "Luxury Travel Expert, tour completo",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/1752/40716899340_7da5e983fc_b.jpg",
+     "autor": "Kanesue",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/36749444@N06/40716899340"
+    },
+    {
      "yt": "vAUvVVEyvnU/maxres2",
      "de": "Hotels Catalogue"
     },
@@ -1748,6 +1940,30 @@ window.ATLAS = {
     {
      "yt": "vAUvVVEyvnU/maxres3",
      "de": "Hotels Catalogue"
+    },
+    {
+     "src": "https://live.staticflickr.com/1755/40716899160_3168ae6bcf_b.jpg",
+     "autor": "Kanesue",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/36749444@N06/40716899160"
+    },
+    {
+     "src": "https://live.staticflickr.com/1724/42473365992_a5657ab7e4_b.jpg",
+     "autor": "Kanesue",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/36749444@N06/42473365992"
+    },
+    {
+     "src": "https://live.staticflickr.com/7455/11300982015_8a5e1084e0_b.jpg",
+     "autor": "saton66610",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/97183849@N03/11300982015"
+    },
+    {
+     "src": "https://live.staticflickr.com/3929/15228657657_0f36e31d74_b.jpg",
+     "autor": "cesarharada.com",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/27703797@N06/15228657657"
     },
     {
      "cm": "File:The Ritz-Carton Kyoto.jpg"
@@ -1780,8 +1996,56 @@ window.ATLAS = {
    "videoDe": "Need For Break, tour completo",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/4437/36357685072_052f7ec873_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/36357685072"
+    },
+    {
+     "src": "https://live.staticflickr.com/4387/36118368940_6b6f10303c_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/36118368940"
+    },
+    {
+     "src": "https://live.staticflickr.com/4577/24643129768_067a5b0c9e_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/24643129768"
+    },
+    {
+     "src": "https://live.staticflickr.com/4517/24923861318_75ff59dfd2_b.jpg",
+     "autor": "Curtis Simmons",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/68617469@N00/24923861318"
+    },
+    {
+     "src": "https://live.staticflickr.com/911/40938167565_444c16b419_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/40938167565"
+    },
+    {
+     "src": "https://live.staticflickr.com/4572/37632179635_3b49c97bfb_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/37632179635"
+    },
+    {
+     "src": "https://live.staticflickr.com/4325/35436078403_92f8060ded_b.jpg",
+     "autor": "Trey Ratcliff",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/95572727@N00/35436078403"
+    },
+    {
      "yt": "EOUfKhLW_MI/maxres3",
      "de": "Oli’s Venture"
+    },
+    {
+     "src": "https://live.staticflickr.com/2916/14677735845_78f9096ffd_b.jpg",
+     "autor": "Dickson@flickr",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/89011706@N00/14677735845"
     }
    ]
   },
@@ -1875,6 +2139,18 @@ window.ATLAS = {
    "videoDe": "The Tranquil Traveller, tour em 4K",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/105/295644816_4ef8f13144_c.jpg",
+     "autor": "extravigator",
+     "lic": "CC BY-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/16011771@N00/295644816"
+    },
+    {
+     "src": "https://live.staticflickr.com/2460/3992114112_82543858de_b.jpg",
+     "autor": "*lynne*",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/89202021@N00/3992114112"
+    },
+    {
      "yt": "2vDftYkQzxY/maxres2",
      "de": "The Tranquil Traveller"
     },
@@ -1893,6 +2169,24 @@ window.ATLAS = {
     {
      "yt": "yxVQK83jKmo/maxres3",
      "de": "Journey With Ris"
+    },
+    {
+     "src": "https://live.staticflickr.com/3480/3991265355_9907ea672c_b.jpg",
+     "autor": "*lynne*",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/89202021@N00/3991265355"
+    },
+    {
+     "src": "https://live.staticflickr.com/5223/5689852654_0c3c0cc0ec_b.jpg",
+     "autor": "marada",
+     "lic": "CC BY-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/60054626@N00/5689852654"
+    },
+    {
+     "src": "https://live.staticflickr.com/2478/3992107052_9564a229b3_b.jpg",
+     "autor": "*lynne*",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/89202021@N00/3992107052"
     }
    ]
   },
@@ -1918,10 +2212,49 @@ window.ATLAS = {
    "videoDe": "JICKS TV, tour",
    "fotosHotel": [
     {
-     "cm": "File:Ritz Carlton Laguna Niguel by Don Ramey Logan.jpg"
+     "src": "https://live.staticflickr.com/4028/4381430278_de3b85338a_b.jpg",
+     "autor": "AngryJulieMonday",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/33731571@N07/4381430278"
     },
     {
-     "cm": "File:Ritz-Carlton Laguna Niguel (4381430278).jpg"
+     "src": "https://live.staticflickr.com/2815/11271376304_d1e59709bd_b.jpg",
+     "autor": "Tim Washer",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/25658257@N02/11271376304"
+    },
+    {
+     "src": "https://live.staticflickr.com/2748/4380676621_05ee8b3b6b_b.jpg",
+     "autor": "AngryJulieMonday",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/33731571@N07/4380676621"
+    },
+    {
+     "src": "https://live.staticflickr.com/7180/6901221699_2a4c02fe83_b.jpg",
+     "autor": "Prayitno",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/34128007@N04/6901221699"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/51646543922_5ea115d60c_b.jpg",
+     "autor": "romanlily",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/44124376668@N01/51646543922"
+    },
+    {
+     "src": "https://live.staticflickr.com/7056/6909853877_a1387567ec_b.jpg",
+     "autor": "Prayitno",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/34128007@N04/6909853877"
+    },
+    {
+     "src": "https://live.staticflickr.com/4637/24489635377_1cc85b9caf_b.jpg",
+     "autor": "inkknife_2000",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/23155134@N06/24489635377"
+    },
+    {
+     "cm": "File:Ritz Carlton Laguna Niguel by Don Ramey Logan.jpg"
     },
     {
      "cm": "File:Ritz-Carlton from Salt Creek Beach Park.JPG"
@@ -1950,13 +2283,70 @@ window.ATLAS = {
    "videoDe": "Mandy Roams, tour",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/392/18289053813_601e5ebc97_b.jpg",
+     "autor": "Harold Litwiler, Poppy",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/116337886@N07/18289053813"
+    },
+    {
+     "src": "https://live.staticflickr.com/5807/21615488629_98d84ec6fc_b.jpg",
+     "autor": "Rob.Bertholf",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/35297772@N00/21615488629"
+    },
+    {
+     "src": "https://live.staticflickr.com/7275/6873856102_2658893ff9_b.jpg",
+     "autor": "theMaykazine",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/19379344@N00/6873856102"
+    },
+    {
+     "src": "https://live.staticflickr.com/765/21179673904_8b02846b14_b.jpg",
+     "autor": "Rob.Bertholf",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/35297772@N00/21179673904"
+    },
+    {
+     "src": "https://live.staticflickr.com/7135/7496650622_af71f03058_b.jpg",
+     "autor": "Yeti-legs",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/38365796@N08/7496650622"
+    },
+    {
+     "src": "https://live.staticflickr.com/346/18883390276_0bea0da7f1_b.jpg",
+     "autor": "Harold Litwiler, Poppy",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/116337886@N07/18883390276"
+    },
+    {
+     "src": "https://live.staticflickr.com/5741/21614522608_4b923b4a99_b.jpg",
+     "autor": "Rob.Bertholf",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/35297772@N00/21614522608"
+    },
+    {
+     "src": "https://live.staticflickr.com/5789/21790625422_96b9c25fc3_b.jpg",
+     "autor": "Rob.Bertholf",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/35297772@N00/21790625422"
+    },
+    {
+     "src": "https://live.staticflickr.com/663/21181319553_90e418b68e_b.jpg",
+     "autor": "Rob.Bertholf",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/35297772@N00/21181319553"
+    },
+    {
+     "src": "https://live.staticflickr.com/7084/7019958165_0037ae5e14_b.jpg",
+     "autor": "theMaykazine",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/19379344@N00/7019958165"
+    },
+    {
      "cm": "File:Beach and cliffside at the Bacara Resort - Sarah Stierch.jpg"
     },
     {
      "cm": "File:Santa Barbara Bacara Resort Pier.jpg"
-    },
-    {
-     "cm": "File:Santa Barbara Bacara Resort Sunrise.jpg"
     }
    ]
   },
@@ -1983,8 +2373,50 @@ window.ATLAS = {
    "videoDe": "Ben Hedges, tour",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/791/41399208312_45d6f439c3_b.jpg",
+     "autor": "Thomas Hawk",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/51035555243@N01/41399208312"
+    },
+    {
+     "src": "https://live.staticflickr.com/1428/1022215386_72f40253c8_b.jpg",
+     "autor": "neepster",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38722562@N00/1022215386"
+    },
+    {
+     "src": "https://live.staticflickr.com/1141/1021344225_63eeed701e_b.jpg",
+     "autor": "neepster",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38722562@N00/1021344225"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/53652964296_26b9474ea2_b.jpg",
+     "autor": "Thomas Hawk",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/51035555243@N01/53652964296"
+    },
+    {
+     "src": "https://live.staticflickr.com/1328/957145967_3d0e4ced6a_b.jpg",
+     "autor": "neepster",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38722562@N00/957145967"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/52076638934_c0304b3c15_b.jpg",
+     "autor": "Thomas Hawk",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/51035555243@N01/52076638934"
+    },
+    {
      "yt": "xCWsZGXaDQ0/maxres3",
      "de": "Vacationsgram"
+    },
+    {
+     "src": "https://live.staticflickr.com/1270/1021908652_d396805f4e_b.jpg",
+     "autor": "neepster",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38722562@N00/1021908652"
     },
     {
      "yt": "_gaPzABqR0Q/maxres3",
@@ -2041,13 +2473,31 @@ window.ATLAS = {
    "capaYT": "xg25AtmRO7A/maxresdefault",
    "fotosHotel": [
     {
-     "cm": "File:Atlantis Paradise Island Hotel edit.jpg"
+     "cm": "File:Atlantis Paradise Island Hotel edit.jpg",
+     "autor": "Drumguy8800 (en.wikipedia)",
+     "lic": "CC BY-SA 3.0"
     },
     {
-     "cm": "File:Atlantis Paradise Island Royal Towers by D Ramey Logan.jpg"
+     "cm": "File:Atlantis Paradise Island Royal Towers by D Ramey Logan.jpg",
+     "autor": "Don Ramey Logan",
+     "lic": "CC BY-SA 3.0"
     },
     {
-     "cm": "File:Atlantis Paradise Island.jpg"
+     "src": "https://live.staticflickr.com/3622/3364036981_abe4f65f40_b.jpg",
+     "autor": "dameetch",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/64772693@N00/3364036981"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/51383265718_f3f9a082d5_b.jpg",
+     "autor": "Robert.Pittman",
+     "lic": "CC BY-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/50144889@N08/51383265718"
+    },
+    {
+     "cm": "File:Atlantis Paradise Island.jpg",
+     "autor": "Casey Fleser from Nashville, TN",
+     "lic": "CC BY 2.0"
     },
     {
      "yt": "0KYwEYo9Hs0/maxres1",
@@ -2058,7 +2508,9 @@ window.ATLAS = {
      "de": "Jet Set DNA"
     },
     {
-     "cm": "File:Mayan Leap of Faith & Shark Tank Atlantis Paradise Island Photo D Ramey Logan.jpg"
+     "cm": "File:Mayan Leap of Faith & Shark Tank Atlantis Paradise Island Photo D Ramey Logan.jpg",
+     "autor": "Don Ramey Logan",
+     "lic": "CC BY-SA 3.0"
     },
     {
      "yt": "xg25AtmRO7A/maxres2",
@@ -2114,11 +2566,31 @@ window.ATLAS = {
      "de": "TimeFlies Travel Videos"
     },
     {
-     "cm": "File:Baha Mar Resort located in Nassau, Bahamas.jpg"
+     "cm": "File:Baha Mar Resort located in Nassau, Bahamas.jpg",
+     "autor": "Adog104",
+     "lic": "CC BY-SA 4.0"
+    },
+    {
+     "src": "https://live.staticflickr.com/7873/47280368491_25d91b8af3_b.jpg",
+     "autor": "Jagrap",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/22925214@N04/47280368491"
+    },
+    {
+     "src": "https://live.staticflickr.com/4568/37538044134_eee3201710_b.jpg",
+     "autor": "Daniel Piraino",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/34457549@N08/37538044134"
     },
     {
      "yt": "dHg2n7OlhfA/maxres2",
      "de": "Golden Dusk Photography"
+    },
+    {
+     "src": "https://live.staticflickr.com/7880/46717520061_168be60690_b.jpg",
+     "autor": "Daniel Piraino",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/34457549@N08/46717520061"
     },
     {
      "yt": "BqobwyAZ8y4/maxres2",
@@ -2152,6 +2624,30 @@ window.ATLAS = {
      "de": "Grand Wailea"
     },
     {
+     "src": "https://live.staticflickr.com/8387/8528532630_3ec462bbaf_b.jpg",
+     "autor": "Dave Dugdale",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/37387065@N05/8528532630"
+    },
+    {
+     "src": "https://live.staticflickr.com/4087/5036997655_04d6720122_b.jpg",
+     "autor": "slack12",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/84923476@N00/5036997655"
+    },
+    {
+     "src": "https://live.staticflickr.com/4112/5058319800_d5c5fe15fc_b.jpg",
+     "autor": "slack12",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/84923476@N00/5058319800"
+    },
+    {
+     "src": "https://live.staticflickr.com/8401/8691917805_63c3436de1_b.jpg",
+     "autor": "Jim_Nix",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/34825346@N02/8691917805"
+    },
+    {
      "yt": "aIxoHcs15dk/maxres1",
      "de": "Journey With Ris"
     },
@@ -2160,8 +2656,20 @@ window.ATLAS = {
      "de": "Grand Wailea"
     },
     {
+     "src": "https://live.staticflickr.com/2907/14306129003_f481d00fa7_b.jpg",
+     "autor": "Jim_Nix",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/34825346@N02/14306129003"
+    },
+    {
      "yt": "vNCSrqgo-Ds/maxres2",
      "de": "Travel Eaz"
+    },
+    {
+     "src": "https://live.staticflickr.com/4083/5064551591_cfd6cca6cc_b.jpg",
+     "autor": "slack12",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/84923476@N00/5064551591"
     }
    ]
   },
@@ -2647,17 +3155,47 @@ window.ATLAS = {
      "de": "Luxury Travel Experiences"
     },
     {
+     "src": "https://live.staticflickr.com/8381/8524593216_316389eb75_b.jpg",
+     "autor": "See-ming Lee (SML)",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/48973657@N00/8524593216"
+    },
+    {
+     "src": "https://live.staticflickr.com/2231/5743282020_1de7c44eea_b.jpg",
+     "autor": "Vinko HK",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/98782544@N00/5743282020"
+    },
+    {
      "yt": "Vv8uGmTbPD8/maxres2",
      "de": "Luxury Travel Experiences"
     },
     {
-     "cm": "File:The Ritz-Carlton Hong Kong Level 103 Lobby.jpg"
+     "cm": "File:The Ritz-Carlton Hong Kong Level 103 Lobby.jpg",
+     "autor": "WiNG",
+     "lic": "CC BY-SA 3.0"
     },
     {
-     "cm": "File:The Ritz-Carlton Hong Kong Tosca.jpg"
+     "cm": "File:The Ritz-Carlton Hong Kong Tosca.jpg",
+     "autor": "WiNG",
+     "lic": "CC BY 3.0"
     },
     {
-     "cm": "File:The Ritz-Carlton Hong Kong Level 9 Lobby.jpg"
+     "cm": "File:The Ritz-Carlton Hong Kong Level 9 Lobby.jpg",
+     "autor": "WiNG",
+     "lic": "CC BY 3.0"
+    },
+    {
+     "src": "https://live.staticflickr.com/7142/6759152017_3df8e75fff_b.jpg",
+     "autor": "s.yume",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/24503701@N02/6759152017"
+    },
+    {
+     "src": "https://live.staticflickr.com/7009/6608560419_80a7a878d8_b.jpg",
+     "autor": "s.yume",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/24503701@N02/6608560419"
     },
     {
      "cm": "File:The Ritz-Carlton Hong Kong.jpg"
@@ -2728,8 +3266,62 @@ window.ATLAS = {
    "capaYT": "y5qOhS193aY/maxresdefault",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/4213/35286961360_90e1cdfaa7_b.jpg",
+     "autor": "Jim_Nix",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/34825346@N02/35286961360"
+    },
+    {
+     "src": "https://live.staticflickr.com/4464/23957366078_60e3711e33_b.jpg",
+     "autor": "Jim_Nix",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/34825346@N02/23957366078"
+    },
+    {
+     "src": "https://live.staticflickr.com/4333/36517176182_acbeb17922_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/36517176182"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/32847607527_af31e541ac_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/32847607527"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/46874659305_beb997df9b_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/46874659305"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/47738800452_e81a5e4ff7_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/47738800452"
+    },
+    {
+     "src": "https://live.staticflickr.com/4365/36517171522_1a87496cb8_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/36517171522"
+    },
+    {
      "yt": "hyiXX4D9xGw/maxres2",
      "de": "The Leading Traveler"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/32847608267_a999043ed8_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/32847608267"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/47738800102_b04f4ca4e0_b.jpg",
+     "autor": "David Jones",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/45457437@N00/47738800102"
     }
    ]
   },
@@ -2757,8 +3349,50 @@ window.ATLAS = {
    "videoDe": "Luxury Travel Expert, tour",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/8302/7779821860_9d42582e6d_b.jpg",
+     "autor": "@andrewghayes",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/39214918@N03/7779821860"
+    },
+    {
+     "src": "https://live.staticflickr.com/5215/5387067359_b76a7c6e33_b.jpg",
+     "autor": "Shannon Hurst Lane",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/55615886@N07/5387067359"
+    },
+    {
+     "src": "https://live.staticflickr.com/8301/7779822634_c092e21ef7_b.jpg",
+     "autor": "@andrewghayes",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/39214918@N03/7779822634"
+    },
+    {
+     "src": "https://live.staticflickr.com/5531/11345797903_e6c9d8307e_b.jpg",
+     "autor": "Josh Friedman Luxury Travel",
+     "lic": "CC BY-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/34842043@N02/11345797903"
+    },
+    {
+     "src": "https://live.staticflickr.com/8428/7779822438_e9bb512b88_b.jpg",
+     "autor": "@andrewghayes",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/39214918@N03/7779822438"
+    },
+    {
      "yt": "OgJAwnzElqY/maxres2",
      "de": "360 Productions"
+    },
+    {
+     "src": "https://live.staticflickr.com/2467/3827896130_14b7830515_b.jpg",
+     "autor": "LittleKenny",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/94308368@N00/3827896130"
+    },
+    {
+     "src": "https://live.staticflickr.com/8433/7779824554_c2fcba8c68_b.jpg",
+     "autor": "@andrewghayes",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/39214918@N03/7779824554"
     },
     {
      "yt": "dwFEVkFOrV4/maxres2",
@@ -2816,6 +3450,24 @@ window.ATLAS = {
     {
      "yt": "jZ_A3EPB5no/maxres3",
      "de": "Jared Guynes"
+    },
+    {
+     "src": "https://live.staticflickr.com/7198/6933792951_6422485d5b_b.jpg",
+     "autor": "tmac2272",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38693195@N00/6933792951"
+    },
+    {
+     "src": "https://live.staticflickr.com/7202/6795976310_35ef3f6fc2_b.jpg",
+     "autor": "tmac2272",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38693195@N00/6795976310"
+    },
+    {
+     "src": "https://live.staticflickr.com/7048/6941894807_7c16cb048a_b.jpg",
+     "autor": "tmac2272",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/38693195@N00/6941894807"
     }
    ]
   },
@@ -2888,6 +3540,12 @@ window.ATLAS = {
    "videoDe": "Luxefarer, tour em 4K",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/8732/16313801504_80fb4f75f2_b.jpg",
+     "autor": "Bopuc",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/32373689382@N01/16313801504"
+    },
+    {
      "yt": "Tkk1wopTqN8/maxresdefault",
      "de": "Luxury POV"
     },
@@ -2933,7 +3591,10 @@ window.ATLAS = {
    "capaYT": "qS9Ajl3PHhQ/maxres2",
    "fotosHotel": [
     {
-     "cm": "File:Aerial view of Disney's Aulani resort and Kohola Lagoon.jpg"
+     "src": "https://live.staticflickr.com/5473/9449661767_03e668dfec_b.jpg",
+     "autor": "D Coetzee",
+     "lic": "CC0",
+     "pagina": "https://www.flickr.com/photos/29507259@N02/9449661767"
     },
     {
      "yt": "2ZNKxLyzb1Q/maxres1",
@@ -2946,6 +3607,30 @@ window.ATLAS = {
     {
      "yt": "lkzuCa3Sj6s/maxres3",
      "de": "Wind Walk Travel Videos ʬ"
+    },
+    {
+     "src": "https://live.staticflickr.com/6174/6173089052_e2e1714323_c.jpg",
+     "autor": "glennia",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/51265486@N00/6173089052"
+    },
+    {
+     "src": "https://live.staticflickr.com/6157/6172560581_e607365882_c.jpg",
+     "autor": "glennia",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/51265486@N00/6172560581"
+    },
+    {
+     "src": "https://live.staticflickr.com/7206/6942816949_38606a1698_b.jpg",
+     "autor": "Peter E. Lee",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/76151808@N00/6942816949"
+    },
+    {
+     "src": "https://live.staticflickr.com/7200/6796703998_8e98b9ee64_b.jpg",
+     "autor": "Peter E. Lee",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/76151808@N00/6796703998"
     },
     {
      "yt": "qS9Ajl3PHhQ/maxres2",
@@ -2991,7 +3676,9 @@ window.ATLAS = {
      "de": "Mali Sokol"
     },
     {
-     "cm": "File:Four Seasons I Yacht.jpg"
+     "cm": "File:Four Seasons I Yacht.jpg",
+     "autor": "Hurk87",
+     "lic": "CC BY 4.0"
     },
     {
      "yt": "cFhSnspSfhs/maxres2",
@@ -3033,10 +3720,14 @@ window.ATLAS = {
    "videoDe": "The Maxwells Travel, tour completo do Evrima",
    "fotosHotel": [
     {
-     "cm": "File:Evrima Yacht 2.jpg"
+     "cm": "File:Evrima Yacht 2.jpg",
+     "autor": "New York-air",
+     "lic": "CC BY-SA 4.0"
     },
     {
-     "cm": "File:Evrima Yacht 1.jpg"
+     "cm": "File:Evrima Yacht 1.jpg",
+     "autor": "New York-air",
+     "lic": "CC BY-SA 4.0"
     },
     {
      "yt": "jgCS8F_cft0/maxres1",
@@ -3047,10 +3738,14 @@ window.ATLAS = {
      "de": "The Maxwells Travel"
     },
     {
-     "cm": "File:Evrima Yacht 3.jpg"
+     "cm": "File:Evrima Yacht 3.jpg",
+     "autor": "New York-air",
+     "lic": "CC BY-SA 4.0"
     },
     {
-     "cm": "File:Evrima at Katajanokka Terminal, Helsinki, 2026-07-20.jpg"
+     "cm": "File:Evrima at Katajanokka Terminal, Helsinki, 2026-07-20.jpg",
+     "autor": "KFP",
+     "lic": "CC BY 4.0"
     }
    ]
   },
@@ -3075,15 +3770,45 @@ window.ATLAS = {
    "site": "https://www.chevredor.com",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/7537/26601759614_e0a89be63f_b.jpg",
+     "autor": "miketnorton",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/49665685@N06/26601759614"
+    },
+    {
      "yt": "qdK_N0YRO2g/maxres3",
      "de": "Wildluxe Luxury Travel Show"
+    },
+    {
+     "cm": "File:Chateau de la Chevre d'Or (Golden Goat) at Eze on the Mediterranean - panoramio (4).jpg",
+     "autor": "David Broad",
+     "lic": "CC BY 3.0"
+    },
+    {
+     "src": "https://live.staticflickr.com/4558/27027740339_058dc925ea_b.jpg",
+     "autor": "kitmasterbloke",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/58415659@N00/27027740339"
     },
     {
      "yt": "lilwSMRnsf4/maxres3",
      "de": "Andrew's Adventures"
     },
     {
-     "cm": "File:Chateau de la Chevre d'Or - Eze - panoramio.jpg"
+     "cm": "File:Chateau de la Chevre d'Or - Eze - panoramio.jpg",
+     "autor": "kajikawa",
+     "lic": "CC BY 3.0"
+    },
+    {
+     "src": "https://live.staticflickr.com/5509/14517127632_34bf05e0d3_b.jpg",
+     "autor": "Chris Winters",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/62037332@N00/14517127632"
+    },
+    {
+     "cm": "File:Chateau de la Chevre d'Or (Golden Goat) at Eze on the Mediterranean - panoramio (1).jpg",
+     "autor": "David Broad",
+     "lic": "CC BY 3.0"
     },
     {
      "yt": "ORm1l5Bd4Ls/maxres2",
@@ -3114,7 +3839,39 @@ window.ATLAS = {
    "site": "https://ashfordcastle.com",
    "fotosHotel": [
     {
-     "cm": "File:Ashford Castle in County Mayo.jpg"
+     "cm": "File:Ashford Castle in County Mayo.jpg",
+     "autor": "Ericci8996",
+     "lic": "CC BY-SA 3.0"
+    },
+    {
+     "src": "https://live.staticflickr.com/5596/14819065676_6005ac4ba1_b.jpg",
+     "autor": "janmennens",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/51480429@N05/14819065676"
+    },
+    {
+     "src": "https://live.staticflickr.com/2767/4427585007_344cce6499_b.jpg",
+     "autor": "HangtownGal",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/44491765@N06/4427585007"
+    },
+    {
+     "src": "https://live.staticflickr.com/191/493750001_5d1d41719e_b.jpg",
+     "autor": "jmenard48",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/19966030@N00/493750001"
+    },
+    {
+     "src": "https://live.staticflickr.com/212/509945001_3ee0af7cb4_b.jpg",
+     "autor": "jmenard48",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/19966030@N00/509945001"
+    },
+    {
+     "src": "https://live.staticflickr.com/210/509996944_2caad54534_b.jpg",
+     "autor": "jmenard48",
+     "lic": "CC BY-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/19966030@N00/509996944"
     },
     {
      "yt": "EHnZwErefeQ/maxres1",
@@ -3162,6 +3919,12 @@ window.ATLAS = {
      "de": "Blue Lagoon Iceland"
     },
     {
+     "src": "https://live.staticflickr.com/65535/48561135316_6b55631361_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/48561135316"
+    },
+    {
      "yt": "n0KgMrF7-Wg/maxres1",
      "de": "TravelSort"
     },
@@ -3199,8 +3962,32 @@ window.ATLAS = {
      "de": "Luxury Travel Expert"
     },
     {
+     "src": "https://live.staticflickr.com/3908/14758407790_044f661728_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/14758407790"
+    },
+    {
      "yt": "CwqFGjAi3sU/maxres2",
      "de": "Aman - Resorts, Hotels & Residences"
+    },
+    {
+     "src": "https://live.staticflickr.com/3844/14758442978_3eb7f428ef_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/14758442978"
+    },
+    {
+     "src": "https://live.staticflickr.com/3903/14922092226_1a51f092bd_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/14922092226"
+    },
+    {
+     "src": "https://live.staticflickr.com/5591/14941975751_b0ae7f8d26_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/14941975751"
     },
     {
      "yt": "bW8Kx3aEHAw/maxres2",
@@ -3211,7 +3998,10 @@ window.ATLAS = {
      "de": "PrivateUpgrades"
     },
     {
-     "cm": "File:Amangiri Pool.jpg"
+     "src": "https://live.staticflickr.com/3888/14945034015_91f25e67a5_b.jpg",
+     "autor": "jurvetson",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/44124348109@N01/14945034015"
     },
     {
      "cm": "File:Amangiri Resort Canyon Point Utah.jpg"
@@ -3238,8 +4028,38 @@ window.ATLAS = {
    "site": "https://juvet.com",
    "fotosHotel": [
     {
+     "src": "https://live.staticflickr.com/3849/15114662548_74f1ea7348_b.jpg",
+     "autor": "fibsen",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/91377439@N07/15114662548"
+    },
+    {
      "yt": "XTHe-2uXZ8k/maxres2",
      "de": "Find your stay"
+    },
+    {
+     "src": "https://live.staticflickr.com/3847/15114588730_be82dee8d5_b.jpg",
+     "autor": "fibsen",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/91377439@N07/15114588730"
+    },
+    {
+     "src": "https://live.staticflickr.com/3923/15167425628_d94e0f161c_b.jpg",
+     "autor": "fibsen",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/91377439@N07/15167425628"
+    },
+    {
+     "src": "https://live.staticflickr.com/5327/8879314431_4b13553895_b.jpg",
+     "autor": "Greener Scotland",
+     "lic": "CC BY 2.0",
+     "pagina": "https://www.flickr.com/photos/91362208@N02/8879314431"
+    },
+    {
+     "src": "https://live.staticflickr.com/8690/28319897934_ac43a207ae_b.jpg",
+     "autor": "platours_flickr",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/27795881@N02/28319897934"
     },
     {
      "yt": "XTHe-2uXZ8k/maxres1",
@@ -3248,6 +4068,18 @@ window.ATLAS = {
     {
      "yt": "Yy7euzTwug0/maxres1",
      "de": "Jim Rathmell"
+    },
+    {
+     "src": "https://live.staticflickr.com/3922/15301311625_f3f10d52f0_b.jpg",
+     "autor": "fibsen",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/91377439@N07/15301311625"
+    },
+    {
+     "src": "https://live.staticflickr.com/5595/15114634898_1a9a5e1af3_b.jpg",
+     "autor": "fibsen",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/91377439@N07/15114634898"
     }
    ]
   },
@@ -3274,6 +4106,12 @@ window.ATLAS = {
      "de": "Ousland Polar Explorations"
     },
     {
+     "src": "https://live.staticflickr.com/65535/54026954675_d6a80b7756_b.jpg",
+     "autor": "actionhero",
+     "lic": "CC BY-NC-SA 2.0",
+     "pagina": "https://www.flickr.com/photos/36330824413@N01/54026954675"
+    },
+    {
      "yt": "tseGnddcvBw/maxres1",
      "de": "Ousland Polar Explorations"
     },
@@ -3282,12 +4120,30 @@ window.ATLAS = {
      "de": "The Better Beyond"
     },
     {
+     "src": "https://live.staticflickr.com/65535/53018477736_88d8cb1d9b_b.jpg",
+     "autor": "J Marx",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/22587565@N06/53018477736"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/53022528444_70d899dd68_b.jpg",
+     "autor": "J Marx",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/22587565@N06/53022528444"
+    },
+    {
      "yt": "2HdFj-ZRwzw/maxres3",
      "de": "Øyvind Gulbrandsen"
     },
     {
      "yt": "2HdFj-ZRwzw/maxres2",
      "de": "Øyvind Gulbrandsen"
+    },
+    {
+     "src": "https://live.staticflickr.com/65535/53022528349_0d8dd31131_b.jpg",
+     "autor": "J Marx",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/22587565@N06/53022528349"
     }
    ]
   },
@@ -3309,6 +4165,42 @@ window.ATLAS = {
    "videoDe": "Feel Slovenia, a chef Ana Roš",
    "site": "https://hisafranko.com",
    "fotosHotel": [
+    {
+     "src": "https://live.staticflickr.com/84/257759152_47ce145c49_c.jpg",
+     "autor": "jmcnally",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/35034351393@N01/257759152"
+    },
+    {
+     "src": "https://live.staticflickr.com/115/257759209_3ea9a4ed28_c.jpg",
+     "autor": "jmcnally",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/35034351393@N01/257759209"
+    },
+    {
+     "src": "https://live.staticflickr.com/94/264253837_0f6397b8d8_c.jpg",
+     "autor": "jmcnally",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/35034351393@N01/264253837"
+    },
+    {
+     "src": "https://live.staticflickr.com/4820/45421604344_cd8a1814bc_b.jpg",
+     "autor": "stijn",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/44124363356@N01/45421604344"
+    },
+    {
+     "src": "https://live.staticflickr.com/4815/46145300661_d212453313_b.jpg",
+     "autor": "stijn",
+     "lic": "CC BY-NC-ND 2.0",
+     "pagina": "https://www.flickr.com/photos/44124363356@N01/46145300661"
+    },
+    {
+     "src": "https://live.staticflickr.com/96/257759809_d176d1c67d_c.jpg",
+     "autor": "jmcnally",
+     "lic": "CC BY-NC 2.0",
+     "pagina": "https://www.flickr.com/photos/35034351393@N01/257759809"
+    },
     {
      "cm": "File:Dinner at Hiša Franko, summer 2022 09.jpg"
     },
@@ -3341,7 +4233,9 @@ window.ATLAS = {
      "de": "Castello del Sole Beach Resort & SPA Ascona"
     },
     {
-     "cm": "File:Ascona, Castello del Sole Blick nach Orselina - panoramio.jpg"
+     "cm": "File:Ascona, Castello del Sole Blick nach Orselina - panoramio.jpg",
+     "autor": "Kurt Spalinger-Røes",
+     "lic": "CC BY 3.0"
     },
     {
      "yt": "_ep0wl0VmcU/maxres1",
@@ -3397,7 +4291,42 @@ window.ATLAS = {
    "site": "https://www.atlantis.com/atlantistheroyal",
    "fotosHotel": [
     {
-     "cm": "File:Atlantis The Royal, Dubai 1.jpg"
+     "yt": "Fs8i4-uxHHk/maxresdefault",
+     "de": "Luxury Travel Host"
+    },
+    {
+     "yt": "J5-IAhNms4Q/maxres3",
+     "de": "Anthony Allen"
+    },
+    {
+     "yt": "J5-IAhNms4Q/maxres1",
+     "de": "Anthony Allen"
+    },
+    {
+     "yt": "J5-IAhNms4Q/maxres2",
+     "de": "Anthony Allen"
+    },
+    {
+     "yt": "P_poRFvn6MA/maxres3",
+     "de": "ST Travel"
+    },
+    {
+     "yt": "A8p4t_YuZkU/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "A8p4t_YuZkU/maxres1",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "cm": "File:Dubai, Royal Atlantis Resort & Residences, 01.jpg",
+     "autor": "Francesco Bini",
+     "lic": "CC BY-SA 4.0"
+    },
+    {
+     "cm": "File:Atlantis The Royal, Dubai 1.jpg",
+     "autor": "EditQ",
+     "lic": "CC0"
     },
     {
      "cm": "File:Atlantis The Royal, Dubai 2.jpg"
@@ -3483,7 +4412,43 @@ window.ATLAS = {
    ],
    "video": "Ea10vZ_3YjM",
    "videoDe": "tour completo em 4K",
-   "site": "https://www.hotelhacienda-ibiza.com"
+   "site": "https://www.hotelhacienda-ibiza.com",
+   "fotosHotel": [
+    {
+     "yt": "Ea10vZ_3YjM/maxresdefault",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "IHUUYZqYpp4/maxres2",
+     "de": "HotelHaciendaIbiza"
+    },
+    {
+     "yt": "IHUUYZqYpp4/maxres3",
+     "de": "HotelHaciendaIbiza"
+    },
+    {
+     "cm": "File:Captura desde el alto, Monte Na Xamena, Ibiza.jpg",
+     "autor": "SilviaBo89",
+     "lic": "CC BY-SA 4.0"
+    },
+    {
+     "yt": "6YQVHARaJn4/maxres1",
+     "de": "Hacienda Na Xamena"
+    },
+    {
+     "yt": "IHUUYZqYpp4/maxres1",
+     "de": "HotelHaciendaIbiza"
+    },
+    {
+     "yt": "Ea10vZ_3YjM/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "cm": "File:EIVISSA Na Xamena (1296777187).jpg",
+     "autor": "Josep a.k.a xamonich",
+     "lic": "CC BY-SA 2.0"
+    }
+   ]
   },
   {
    "id": "imerovigli",
@@ -3520,7 +4485,58 @@ window.ATLAS = {
    ],
    "video": "-3BbH30pyTE",
    "videoDe": "tour completo",
-   "site": "https://www.canaves.com"
+   "site": "https://www.canaves.com",
+   "fotosHotel": [
+    {
+     "yt": "-3BbH30pyTE/maxresdefault",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "mgiaMlLtVRs/maxresdefault",
+     "de": "Canaves Collection"
+    },
+    {
+     "yt": "yFyDR6EsFQU/maxres1",
+     "de": "Unscripted Luxury"
+    },
+    {
+     "yt": "EI15SV1FxJg/maxres3",
+     "de": "LUXTRVL Travel Agency"
+    },
+    {
+     "yt": "yFyDR6EsFQU/maxres2",
+     "de": "Unscripted Luxury"
+    },
+    {
+     "yt": "zs7X0qgrVfk/maxres3",
+     "de": "LuxeTravelPro"
+    },
+    {
+     "yt": "zs7X0qgrVfk/maxres1",
+     "de": "LuxeTravelPro"
+    },
+    {
+     "yt": "uJ_WUOwUbX8/maxres3",
+     "de": "Sandy Wilkinson Myers"
+    },
+    {
+     "yt": "-3BbH30pyTE/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "mgiaMlLtVRs/maxres1",
+     "de": "Canaves Collection"
+    },
+    {
+     "yt": "EI15SV1FxJg/maxres2",
+     "de": "LUXTRVL Travel Agency"
+    },
+    {
+     "cm": "File:Canaves IA (1335733233).jpg",
+     "autor": "Wolfgang Staudt",
+     "lic": "CC BY 2.0"
+    }
+   ]
   },
   {
    "id": "little-venice",
@@ -3568,7 +4584,55 @@ window.ATLAS = {
    ],
    "video": "Efqw3D5SaKo",
    "videoDe": "tour pelo resort",
-   "site": "https://www.santa-marina.gr"
+   "site": "https://www.santa-marina.gr",
+   "fotosHotel": [
+    {
+     "yt": "OaG6HIfBQ1A/maxres2",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "KdMtXLAvgxM/maxres1",
+     "de": "Santa Marina"
+    },
+    {
+     "yt": "3BiaG91BJ3w/maxresdefault",
+     "de": "Antos"
+    },
+    {
+     "yt": "Efqw3D5SaKo/maxres2",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "OaG6HIfBQ1A/maxres1",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "KdMtXLAvgxM/maxres2",
+     "de": "Santa Marina"
+    },
+    {
+     "yt": "3BiaG91BJ3w/maxres2",
+     "de": "Antos"
+    },
+    {
+     "yt": "3BiaG91BJ3w/maxres1",
+     "de": "Antos"
+    },
+    {
+     "yt": "Efqw3D5SaKo/maxres3",
+     "de": "Jet Set DNA"
+    },
+    {
+     "cm": "File:Mykonos Ornos Luftbild 01.jpg",
+     "autor": "Olaf Tausch",
+     "lic": "CC BY 3.0"
+    },
+    {
+     "cm": "File:Mikonos Spiaggia di Ornos - panoramio.jpg",
+     "autor": "Marco Monelli",
+     "lic": "CC BY-SA 3.0"
+    }
+   ]
   }
  ],
  "listas": [

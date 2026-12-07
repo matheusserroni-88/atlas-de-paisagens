@@ -1,5 +1,5 @@
 {
- "_nota": "Escolhas feitas olhando as folhas de contato (07/12/2026). Números = posição na folha: vídeos em ordem, 3 quadros por vídeo (maxres1-3), depois os resultados do Openverse. 'extra' = segunda rodada, 4 por vídeo (maxres1-3 e maxresdefault). 'ov' fica pendente até reexportar do navegador.",
+ "_nota": "Escolhas feitas olhando as folhas de contato (07/12/2026). Números = posição na folha: vídeos em ordem, 3 quadros por vídeo (maxres1-3), depois os resultados do Openverse (os dados de cada um estão em fotos-ov.json). 'extra' = segunda rodada, 4 por vídeo (maxres1-3 e maxresdefault). 'diretos' = escolhas já resolvidas (quadro do vídeo ou arquivo do Commons).",
  "principal": {
   "h-dorado": [
    4,
@@ -587,41 +587,223 @@
    ]
   ]
  },
- "ov": {
-  "atlantis": {
-   "13": "File:Atlantis Paradise Island Hotel edit.jpg",
-   "22": "File:Atlantis Paradise Island.jpg",
-   "23": "File:Atlantis Paradise Island Royal Towers by D Ramey Logan.jpg",
-   "21": "File:Mayan Leap of Faith & Shark Tank Atlantis Paradise Island Photo D Ramey Logan.jpg"
-  },
-  "baha-mar": {
-   "17": "File:Baha Mar Resort located in Nassau, Bahamas.jpg"
-  },
-  "h-hongkong": {
-   "29": "File:The Ritz-Carlton Hong Kong Level 9 Lobby.jpg",
-   "18": "File:The Ritz-Carlton Hong Kong Level 103 Lobby.jpg",
-   "35": "File:The Ritz-Carlton Hong Kong Tosca.jpg"
-  },
-  "fs-yacht": {
-   "15": "File:Four Seasons I Yacht.jpg"
-  },
-  "rc-yacht": {
-   "13": "File:Evrima Yacht 2.jpg",
-   "14": "File:Evrima Yacht 1.jpg",
-   "15": "File:Evrima Yacht 3.jpg",
-   "16": "File:Evrima at Katajanokka Terminal, Helsinki, 2026-07-20.jpg"
-  },
-  "chevre-dor": {
-   "17": "File:Chateau de la Chevre d'Or - Eze - panoramio.jpg"
-  },
-  "castello-del-sole": {
-   "14": "File:Ascona, Castello del Sole Blick nach Orselina - panoramio.jpg"
-  },
-  "aulani": {
-   "21": "File:Aerial view of Disney's Aulani resort and Kohola Lagoon.jpg"
-  },
-  "ashford-castle": {
-   "20": "File:Ashford Castle in County Mayo.jpg"
-  }
+ "diretos": {
+  "sonora": [
+   {
+    "yt": "xgEZ_TrQTQs/maxresdefault",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "cm": "File:Sonora Island Lodge.jpg",
+    "autor": "Hugo Chisholm",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "yt": "TXbBzZw8oTk/maxres2",
+    "de": "Celestielle"
+   },
+   {
+    "yt": "xgEZ_TrQTQs/maxres2",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "cm": "File:Sonora Island forest.jpg",
+    "autor": "Hugo Chisholm",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "cm": "File:Tully Island, off Sonora Island.jpg",
+    "autor": "David Stanley",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "cm": "File:Tully Island.jpg",
+    "autor": "David Stanley",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "yt": "K-RVhIfIqxw/maxres3",
+    "de": "Kate & Gav Harrison"
+   },
+   {
+    "yt": "LvB4sxgQ9hQ/maxres1",
+    "de": "Christian Wellness Support & Coaching"
+   }
+  ],
+  "na-xamena": [
+   {
+    "yt": "Ea10vZ_3YjM/maxresdefault",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "yt": "IHUUYZqYpp4/maxres2",
+    "de": "HotelHaciendaIbiza"
+   },
+   {
+    "yt": "IHUUYZqYpp4/maxres3",
+    "de": "HotelHaciendaIbiza"
+   },
+   {
+    "cm": "File:Captura desde el alto, Monte Na Xamena, Ibiza.jpg",
+    "autor": "SilviaBo89",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "yt": "6YQVHARaJn4/maxres1",
+    "de": "Hacienda Na Xamena"
+   },
+   {
+    "yt": "IHUUYZqYpp4/maxres1",
+    "de": "HotelHaciendaIbiza"
+   },
+   {
+    "yt": "Ea10vZ_3YjM/maxres3",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "cm": "File:EIVISSA Na Xamena (1296777187).jpg",
+    "autor": "Josep a.k.a xamonich",
+    "lic": "CC BY-SA 2.0"
+   }
+  ],
+  "canaves-epitome": [
+   {
+    "yt": "-3BbH30pyTE/maxresdefault",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "yt": "mgiaMlLtVRs/maxresdefault",
+    "de": "Canaves Collection"
+   },
+   {
+    "yt": "yFyDR6EsFQU/maxres1",
+    "de": "Unscripted Luxury"
+   },
+   {
+    "yt": "EI15SV1FxJg/maxres3",
+    "de": "LUXTRVL Travel Agency"
+   },
+   {
+    "yt": "yFyDR6EsFQU/maxres2",
+    "de": "Unscripted Luxury"
+   },
+   {
+    "yt": "zs7X0qgrVfk/maxres3",
+    "de": "LuxeTravelPro"
+   },
+   {
+    "yt": "zs7X0qgrVfk/maxres1",
+    "de": "LuxeTravelPro"
+   },
+   {
+    "yt": "uJ_WUOwUbX8/maxres3",
+    "de": "Sandy Wilkinson Myers"
+   },
+   {
+    "yt": "-3BbH30pyTE/maxres3",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "yt": "mgiaMlLtVRs/maxres1",
+    "de": "Canaves Collection"
+   },
+   {
+    "yt": "EI15SV1FxJg/maxres2",
+    "de": "LUXTRVL Travel Agency"
+   },
+   {
+    "cm": "File:Canaves IA (1335733233).jpg",
+    "autor": "Wolfgang Staudt",
+    "lic": "CC BY 2.0"
+   }
+  ],
+  "santa-marina": [
+   {
+    "yt": "OaG6HIfBQ1A/maxres2",
+    "de": "PrivateUpgrades"
+   },
+   {
+    "yt": "KdMtXLAvgxM/maxres1",
+    "de": "Santa Marina"
+   },
+   {
+    "yt": "3BiaG91BJ3w/maxresdefault",
+    "de": "Antos"
+   },
+   {
+    "yt": "Efqw3D5SaKo/maxres2",
+    "de": "Jet Set DNA"
+   },
+   {
+    "yt": "OaG6HIfBQ1A/maxres1",
+    "de": "PrivateUpgrades"
+   },
+   {
+    "yt": "KdMtXLAvgxM/maxres2",
+    "de": "Santa Marina"
+   },
+   {
+    "yt": "3BiaG91BJ3w/maxres2",
+    "de": "Antos"
+   },
+   {
+    "yt": "3BiaG91BJ3w/maxres1",
+    "de": "Antos"
+   },
+   {
+    "yt": "Efqw3D5SaKo/maxres3",
+    "de": "Jet Set DNA"
+   },
+   {
+    "cm": "File:Mykonos Ornos Luftbild 01.jpg",
+    "autor": "Olaf Tausch",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "cm": "File:Mikonos Spiaggia di Ornos - panoramio.jpg",
+    "autor": "Marco Monelli",
+    "lic": "CC BY-SA 3.0"
+   }
+  ],
+  "atlantis-royal": [
+   {
+    "yt": "Fs8i4-uxHHk/maxresdefault",
+    "de": "Luxury Travel Host"
+   },
+   {
+    "yt": "J5-IAhNms4Q/maxres3",
+    "de": "Anthony Allen"
+   },
+   {
+    "yt": "J5-IAhNms4Q/maxres1",
+    "de": "Anthony Allen"
+   },
+   {
+    "yt": "J5-IAhNms4Q/maxres2",
+    "de": "Anthony Allen"
+   },
+   {
+    "yt": "P_poRFvn6MA/maxres3",
+    "de": "ST Travel"
+   },
+   {
+    "yt": "A8p4t_YuZkU/maxres3",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "yt": "A8p4t_YuZkU/maxres1",
+    "de": "Luxury Travel Expert"
+   },
+   {
+    "cm": "File:Dubai, Royal Atlantis Resort & Residences, 01.jpg",
+    "autor": "Francesco Bini",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "cm": "File:Atlantis The Royal, Dubai 1.jpg",
+    "autor": "EditQ",
+    "lic": "CC0"
+   }
+  ]
  }
 }
