@@ -42,7 +42,7 @@ const novos = [
     busca: ['Ascona Lago Maggiore', 'Lago Maggiore'], video: 'G-9ngaAB_78', videoDe: 'filme do hotel', site: 'https://www.castellodelsole.com' },
 
   // o que você mandou: Cloud 22, Ibiza, Santorini e Mykonos
-  { id: 'atlantis-royal', nome: 'Atlantis The Royal', onde: 'Palm Jumeirah, Dubai', clima: 'americano', tipo: 'hotel', marca: 'Atlantis', pediu: true, lat: 25.1386, lng: 55.1303,
+  { id: 'atlantis-royal', nome: 'Atlantis The Royal', onde: 'Palm Jumeirah, Dubai', clima: 'americano', tipo: 'hotel', marca: 'Atlantis', pediu: true, lat: 25.1381, lng: 55.1278,
     nota: 'O Cloud 22 fica aqui: a piscina de borda infinita no 22º andar, olhando a Palm e o mar. É o primo de Dubai do Atlantis onde você ficou, ainda maior.',
     busca: ['Atlantis The Royal', 'Palm Jumeirah'], video: 'A8p4t_YuZkU', videoDe: 'Luxury Travel Expert, tour completo (o Cloud 22 começa aos 19 min)', site: 'https://www.atlantis.com/atlantistheroyal' },
   { id: 'cala-dhort', nome: "Cala d'Hort e Es Vedrà", curto: "Cala d'Hort", onde: 'Ibiza, Espanha', clima: 'jantar', tipo: 'voce', lat: 38.8893, lng: 1.2228,
@@ -109,10 +109,12 @@ Object.entries(P.principal).forEach(([id, ns]) => {
   const vs = V[id];
   if (!vs) { avisos.push('sem vídeos: ' + id); return; }
   const nyt = vs.length * 3;
-  montar[id] = ns.filter((n) => n <= nyt).map((n) => {
+  const ov = (P.ov || {})[id] || {};
+  montar[id] = ns.map((n) => {
+    if (n > nyt) return ov[String(n)] ? { cm: ov[String(n)] } : null; // os do Flickr esperam o navegador do PC
     const [vid, de] = vs[Math.floor((n - 1) / 3)].split('~');
     return { yt: vid + '/maxres' + (((n - 1) % 3) + 1), de: de.trim() };
-  });
+  }).filter(Boolean);
 });
 Object.entries(P.extra).forEach(([id, ns]) => {
   const vs = V2[id];
@@ -123,7 +125,7 @@ Object.entries(P.extra).forEach(([id, ns]) => {
   });
 });
 Object.entries(P.commons || {}).forEach(([id, l]) => {
-  l.forEach(([cm, autor, lic]) => (montar[id] = montar[id] || []).push({ cm, autor, lic }));
+  l.forEach(([cm, autor, lic]) => (montar[id] = montar[id] || []).push(Object.assign({ cm }, autor ? { autor } : {}, lic ? { lic } : {})));
 });
 let total = 0;
 Object.entries(montar).forEach(([id, l]) => {

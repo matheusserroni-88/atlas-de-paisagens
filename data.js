@@ -1748,6 +1748,12 @@ window.ATLAS = {
     {
      "yt": "vAUvVVEyvnU/maxres3",
      "de": "Hotels Catalogue"
+    },
+    {
+     "cm": "File:The Ritz-Carton Kyoto.jpg"
+    },
+    {
+     "cm": "File:The Ritz-Carton Kyoto 2.jpg"
     }
    ]
   },
@@ -1910,7 +1916,17 @@ window.ATLAS = {
    ],
    "video": "cVV5w_TLWNs",
    "videoDe": "JICKS TV, tour",
-   "fotosHotel": []
+   "fotosHotel": [
+    {
+     "cm": "File:Ritz Carlton Laguna Niguel by Don Ramey Logan.jpg"
+    },
+    {
+     "cm": "File:Ritz-Carlton Laguna Niguel (4381430278).jpg"
+    },
+    {
+     "cm": "File:Ritz-Carlton from Salt Creek Beach Park.JPG"
+    }
+   ]
   },
   {
    "id": "h-bacara",
@@ -1932,7 +1948,17 @@ window.ATLAS = {
    ],
    "video": "l3J84PpxktM",
    "videoDe": "Mandy Roams, tour",
-   "fotosHotel": []
+   "fotosHotel": [
+    {
+     "cm": "File:Beach and cliffside at the Bacara Resort - Sarah Stierch.jpg"
+    },
+    {
+     "cm": "File:Santa Barbara Bacara Resort Pier.jpg"
+    },
+    {
+     "cm": "File:Santa Barbara Bacara Resort Sunrise.jpg"
+    }
+   ]
   },
   {
    "id": "h-cayman",
@@ -2015,6 +2041,15 @@ window.ATLAS = {
    "capaYT": "xg25AtmRO7A/maxresdefault",
    "fotosHotel": [
     {
+     "cm": "File:Atlantis Paradise Island Hotel edit.jpg"
+    },
+    {
+     "cm": "File:Atlantis Paradise Island Royal Towers by D Ramey Logan.jpg"
+    },
+    {
+     "cm": "File:Atlantis Paradise Island.jpg"
+    },
+    {
      "yt": "0KYwEYo9Hs0/maxres1",
      "de": "Jet Set DNA"
     },
@@ -2023,12 +2058,21 @@ window.ATLAS = {
      "de": "Jet Set DNA"
     },
     {
+     "cm": "File:Mayan Leap of Faith & Shark Tank Atlantis Paradise Island Photo D Ramey Logan.jpg"
+    },
+    {
      "yt": "xg25AtmRO7A/maxres2",
      "de": "ST Travel"
     },
     {
      "yt": "0KYwEYo9Hs0/maxres3",
      "de": "Jet Set DNA"
+    },
+    {
+     "cm": "File:The Royal Tower Atlantis Paradise Island photo Don Ramey Logan.jpg"
+    },
+    {
+     "cm": "File:Atlantis Paradise Island pool photo Don Ramey Logan.jpg"
     }
    ]
   },
@@ -2068,6 +2112,9 @@ window.ATLAS = {
     {
      "yt": "BqobwyAZ8y4/maxres1",
      "de": "TimeFlies Travel Videos"
+    },
+    {
+     "cm": "File:Baha Mar Resort located in Nassau, Bahamas.jpg"
     },
     {
      "yt": "dHg2n7OlhfA/maxres2",
@@ -2602,6 +2649,21 @@ window.ATLAS = {
     {
      "yt": "Vv8uGmTbPD8/maxres2",
      "de": "Luxury Travel Experiences"
+    },
+    {
+     "cm": "File:The Ritz-Carlton Hong Kong Level 103 Lobby.jpg"
+    },
+    {
+     "cm": "File:The Ritz-Carlton Hong Kong Tosca.jpg"
+    },
+    {
+     "cm": "File:The Ritz-Carlton Hong Kong Level 9 Lobby.jpg"
+    },
+    {
+     "cm": "File:The Ritz-Carlton Hong Kong.jpg"
+    },
+    {
+     "cm": "File:The Ritz-Carlton Hong Kong-night.jpg"
     }
    ]
   },
@@ -2871,6 +2933,9 @@ window.ATLAS = {
    "capaYT": "qS9Ajl3PHhQ/maxres2",
    "fotosHotel": [
     {
+     "cm": "File:Aerial view of Disney's Aulani resort and Kohola Lagoon.jpg"
+    },
+    {
      "yt": "2ZNKxLyzb1Q/maxres1",
      "de": "Jet Set DNA"
     },
@@ -2889,6 +2954,12 @@ window.ATLAS = {
     {
      "yt": "lkzuCa3Sj6s/maxres2",
      "de": "Wind Walk Travel Videos ʬ"
+    },
+    {
+     "cm": "File:Aulani, a Disney Resort & Spa by Anthony Quintano.jpg"
+    },
+    {
+     "cm": "File:Disney Aulani in 2022.jpg"
     }
    ]
   },
@@ -2918,6 +2989,9 @@ window.ATLAS = {
     {
      "yt": "cFhSnspSfhs/maxres1",
      "de": "Mali Sokol"
+    },
+    {
+     "cm": "File:Four Seasons I Yacht.jpg"
     },
     {
      "yt": "cFhSnspSfhs/maxres2",
@@ -2959,12 +3033,24 @@ window.ATLAS = {
    "videoDe": "The Maxwells Travel, tour completo do Evrima",
    "fotosHotel": [
     {
+     "cm": "File:Evrima Yacht 2.jpg"
+    },
+    {
+     "cm": "File:Evrima Yacht 1.jpg"
+    },
+    {
      "yt": "jgCS8F_cft0/maxres1",
      "de": "Jackson Jetsetting"
     },
     {
      "yt": "72TSot_3lKw/maxres3",
      "de": "The Maxwells Travel"
+    },
+    {
+     "cm": "File:Evrima Yacht 3.jpg"
+    },
+    {
+     "cm": "File:Evrima at Katajanokka Terminal, Helsinki, 2026-07-20.jpg"
     }
    ]
   },
@@ -2997,8 +3083,14 @@ window.ATLAS = {
      "de": "Andrew's Adventures"
     },
     {
+     "cm": "File:Chateau de la Chevre d'Or - Eze - panoramio.jpg"
+    },
+    {
      "yt": "ORm1l5Bd4Ls/maxres2",
      "de": "CHÂTEAU DE LA CHÈVRE D'OR"
+    },
+    {
+     "cm": "File:Château de la Chèvre d'Or, Èze, Provence-Alpes-Côte d'Azur, France - panoramio.jpg"
     }
    ]
   },
@@ -3021,6 +3113,9 @@ window.ATLAS = {
    "videoDe": "BBC, Amazing Hotels",
    "site": "https://ashfordcastle.com",
    "fotosHotel": [
+    {
+     "cm": "File:Ashford Castle in County Mayo.jpg"
+    },
     {
      "yt": "EHnZwErefeQ/maxres1",
      "de": "The Luxe Reviewer"
@@ -3114,6 +3209,12 @@ window.ATLAS = {
     {
      "yt": "LPl_7aB7CWs/maxres2",
      "de": "PrivateUpgrades"
+    },
+    {
+     "cm": "File:Amangiri Pool.jpg"
+    },
+    {
+     "cm": "File:Amangiri Resort Canyon Point Utah.jpg"
     }
    ]
   },
@@ -3207,7 +3308,14 @@ window.ATLAS = {
    "video": "Y1zAlju83vc",
    "videoDe": "Feel Slovenia, a chef Ana Roš",
    "site": "https://hisafranko.com",
-   "fotosHotel": []
+   "fotosHotel": [
+    {
+     "cm": "File:Dinner at Hiša Franko, summer 2022 09.jpg"
+    },
+    {
+     "cm": "File:Dinner at Hiša Franko, summer 2022 06.jpg"
+    }
+   ]
   },
   {
    "id": "castello-del-sole",
@@ -3231,6 +3339,9 @@ window.ATLAS = {
     {
      "yt": "vK3ZMKT5aL8/maxres1",
      "de": "Castello del Sole Beach Resort & SPA Ascona"
+    },
+    {
+     "cm": "File:Ascona, Castello del Sole Blick nach Orselina - panoramio.jpg"
     },
     {
      "yt": "_ep0wl0VmcU/maxres1",
@@ -3274,8 +3385,8 @@ window.ATLAS = {
    "tipo": "hotel",
    "marca": "Atlantis",
    "pediu": true,
-   "lat": 25.1386,
-   "lng": 55.1303,
+   "lat": 25.1381,
+   "lng": 55.1278,
    "nota": "O Cloud 22 fica aqui: a piscina de borda infinita no 22º andar, olhando a Palm e o mar. É o primo de Dubai do Atlantis onde você ficou, ainda maior.",
    "busca": [
     "Atlantis The Royal",
@@ -3283,7 +3394,15 @@ window.ATLAS = {
    ],
    "video": "A8p4t_YuZkU",
    "videoDe": "Luxury Travel Expert, tour completo (o Cloud 22 começa aos 19 min)",
-   "site": "https://www.atlantis.com/atlantistheroyal"
+   "site": "https://www.atlantis.com/atlantistheroyal",
+   "fotosHotel": [
+    {
+     "cm": "File:Atlantis The Royal, Dubai 1.jpg"
+    },
+    {
+     "cm": "File:Atlantis The Royal, Dubai 2.jpg"
+    }
+   ]
   },
   {
    "id": "cala-dhort",
