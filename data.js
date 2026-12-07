@@ -2239,84 +2239,141 @@ window.ATLAS = {
      "t": "memories",
      "a": "leadwave",
      "sp": null,
-     "de": "apathy · retire · hide"
+     "de": "apathy · retire · hide",
+     "ap": [
+      "AudioPreview211/v4/26/92/5d/26925d4b-5700-b5ba-6088-47399e22e37d/mzaf_14140929074007291138.plus.aac.p.m4a",
+      "Music112/v4/1e/67/a9/1e67a91a-5cce-9d61-c29b-db0630bb24a8/1963620958764_cover.jpg",
+      "1646228582"
+     ]
     },
     {
      "id": "oneheart-watching",
      "t": "watching the stars",
      "a": "Øneheart",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview211/v4/ba/fa/43/bafa43c5-3546-fac3-9a4f-0f370aa36adb/mzaf_5433551281379507857.plus.aac.p.m4a",
+      "Music112/v4/85/e3/28/85e328cd-1cc5-afee-70a3-9e4d25eaa7f5/1963620877300_cover.jpg",
+      "1637536261"
+     ]
     },
     {
      "id": "mhie-numb",
      "t": "numb",
      "a": "my head is empty",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview211/v4/bb/a8/81/bba881be-f26c-3137-65c1-005b2312b04f/mzaf_15597474512264251485.plus.aac.p.m4a",
+      "Music211/v4/8c/b4/a1/8cb4a10d-17f4-a6e3-8e1e-9af5e386a23f/1963621408800.jpg",
+      "6797652312"
+     ]
     },
     {
      "id": "am-milk",
      "t": "milk cassette x.mp3",
      "a": "analog_mannequin",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview221/v4/6e/ec/75/6eec7534-cb8b-44f1-dbd0-ed61cd35d011/mzaf_1018503080207773996.plus.aac.p.m4a",
+      "Music122/v4/e7/17/cf/e717cf52-14e4-af6a-ea05-5efafd4d70b3/1963620771660_cover.jpg",
+      "1622708016"
+     ]
     },
     {
      "id": "alej-oneday",
      "t": "Just Give Me One More Day (Old Piano Version)",
      "a": "Alej",
      "sp": null,
-     "de": "retire · hide"
+     "de": "retire · hide",
+     "ap": [
+      "AudioPreview221/v4/5c/53/b1/5c53b1cd-930f-3907-1f6b-6e849e8ca3f8/mzaf_1244248849413349749.plus.aac.p.m4a",
+      "Music221/v4/04/f0/8a/04f08ab9-f3e0-d36a-7f03-79660b40f488/197954032987.jpg",
+      "1853748835"
+     ]
     },
     {
      "id": "tilekid-notsame",
      "t": "you not the same",
      "a": "TileKid",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview211/v4/a2/4e/0c/a24e0c80-a1cd-e200-4832-3ffe83e2a81a/mzaf_8875073597060961302.plus.aac.p.m4a",
+      "Music115/v4/0c/a2/57/0ca25789-d320-f6ce-b518-33ade974f72f/192641683251_cover.jpg",
+      "1587061965"
+     ]
     },
     {
      "id": "reidenshi-forgotten",
      "t": "It Feels Like I've Forgotten Something",
      "a": "Reidenshi",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview221/v4/89/e3/07/89e307d7-767e-a377-fed2-61872ebbf87c/mzaf_4093118677243049250.plus.aac.p.m4a",
+      "Music211/v4/2f/5a/36/2f5a361c-1b62-9495-64cb-6dbace2eec67/1963621270117_cover.png",
+      "1679672459"
+     ]
     },
     {
      "id": "antent-eyes",
      "t": "Your Eyes",
      "a": "Antent",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview221/v4/d0/8d/95/d08d952f-2e48-f5d7-ea97-4135003e7609/mzaf_5479001923503595991.plus.aac.p.m4a",
+      "Music122/v4/31/5f/a3/315fa32e-31ae-a271-e4ff-7da131fd4add/1963620900442_cover.jpg",
+      "1639820622"
+     ]
     },
     {
      "id": "suffershade-dreamstate",
      "t": "dreamstate",
      "a": "suffershade",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "dz": 2299306285,
+     "dzArt": "https://cdn-images.dzcdn.net/images/cover/10cc542b26b00749ead0fdba57f4ac74/1000x1000-000000-80-0-0.jpg"
     },
     {
      "id": "lochhaven-heaven",
      "t": "see you in heaven",
      "a": "LochHaven",
      "sp": null,
-     "de": "retire · hide"
+     "de": "retire · hide",
+     "ap": [
+      "AudioPreview221/v4/e1/01/b1/e101b166-fa44-bf5d-197a-0e5a775014e6/mzaf_18144926195272608774.plus.aac.p.m4a",
+      "Music211/v4/a4/52/56/a452569d-9ed8-cd07-1593-c6276b05fba7/1963622066481_cover.jpg",
+      "1738126984"
+     ]
     },
     {
      "id": "fm-killswitch",
      "t": "Killswitch Lullaby",
      "a": "Flawed Mangoes",
      "sp": null,
-     "de": "retire · hide"
+     "de": "retire · hide",
+     "ap": [
+      "AudioPreview211/v4/5b/90/92/5b9092ff-ff2a-e45c-9bbc-4f3ef49216a1/mzaf_8766688860623116477.plus.aac.p.m4a",
+      "Music126/v4/08/ec/72/08ec72b8-da2a-8339-7d8f-4ad39b1e976e/193436346078_cover.jpg",
+      "1710440835"
+     ]
     },
     {
      "id": "diedlonely-bipolar",
      "t": "bipolar",
      "a": ".diedlonely",
      "sp": null,
-     "de": "apathy · retire"
+     "de": "apathy · retire",
+     "ap": [
+      "AudioPreview211/v4/29/c6/c6/29c6c6df-04bc-bc66-6756-29332d2327fb/mzaf_13379439346199148749.plus.aac.p.m4a",
+      "Music211/v4/6a/eb/06/6aeb0639-9cf6-446e-5535-f638e4c5a19c/1963621636319_cover.jpg",
+      "1707747586"
+     ]
     }
    ],
    "climas": [],
@@ -2333,67 +2390,122 @@ window.ATLAS = {
      "id": "oh-snowfall",
      "t": "snowfall",
      "a": "Øneheart, reidenshi",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/b5/b9/f5/b5b9f5a9-09eb-33fe-bbdb-59e9c05539e3/mzaf_743983105847881842.plus.aac.p.m4a",
+      "Music116/v4/c3/3d/f1/c33df11e-1244-3f80-672c-9b7f88010f17/1963620475841_cover.jpg",
+      "1601135215"
+     ]
     },
     {
      "id": "oh-nostalgia",
      "t": "nostalgia",
      "a": "Øneheart",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/93/0d/97/930d9733-5b78-e886-8d7f-35da31189c32/mzaf_3610891070046026827.plus.aac.p.m4a",
+      "Music221/v4/4f/d1/f0/4fd1f094-41a8-05ee-6002-8a222c8d53db/1963621159900_cover.png",
+      "1668478834"
+     ]
     },
     {
      "id": "oh-thisfeeling",
      "t": "this feeling",
      "a": "Øneheart",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/48/52/fe/4852febd-590a-676d-5d94-dab5eea89386/mzaf_11484721246071415307.plus.aac.p.m4a",
+      "Music126/v4/c1/39/07/c139074a-a69e-5944-9846-fce400be3d79/1963620379972_cover.jpg",
+      "1607913504"
+     ]
     },
     {
      "id": "dl-stellar",
      "t": "stellar",
      "a": ".diedlonely, énouement",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/8d/a6/04/8da60429-4b2a-e1e4-76ab-9d2d7db3cadf/mzaf_17748815970050868446.plus.aac.p.m4a",
+      "Music221/v4/b9/ee/0d/b9ee0d94-1d1b-cb63-ff93-c6b6fa19ef93/1963621410919_cover.png",
+      "1691649184"
+     ]
     },
     {
      "id": "antent-hope",
      "t": "hope to see you again",
      "a": "Antent",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/6b/28/90/6b289031-fcf9-748a-b020-3d29feecf576/mzaf_14198894136114710807.plus.aac.p.m4a",
+      "Music123/v4/d4/cb/85/d4cb8539-d4b3-2d67-ee8a-5cd5bb372e40/1963621150211_cover.jpg",
+      "1667411282"
+     ]
     },
     {
      "id": "avow-light",
      "t": "As the Light Fades",
      "a": "a vow",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/10/1a/11/101a117f-b30d-3103-0dfc-9a2c2d0756b5/mzaf_7605733563432890210.plus.aac.p.m4a",
+      "Music116/v4/59/38/24/593824c7-1ff3-8cc1-0188-0ffc0dc2dfd0/1963621390112_cover.jpg",
+      "1689834174"
+     ]
     },
     {
      "id": "sevenlies-elsewhere",
      "t": "elsewhere",
      "a": "sevenlies",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview126/v4/ad/d2/73/add273fd-a9fe-6bfa-d35a-aabba059e5dd/mzaf_1775807222515956255.plus.aac.p.m4a",
+      "Music126/v4/b0/5d/4e/b05d4e08-93c3-92d8-5bf5-8aa9c741f054/5063292847505_cover.jpg",
+      "1715060102"
+     ]
     },
     {
      "id": "bonjr-real",
      "t": "if it's real, then i'll stay",
      "a": "bonjr",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/01/c7/f5/01c7f54a-b907-e9ad-b4f0-da7498008542/mzaf_6167069628095071227.plus.aac.p.m4a",
+      "Music116/v4/a6/5b/fd/a65bfd5b-3410-61bc-abfd-9b28789c0e53/1963620380305_cover.jpg",
+      "1608088060"
+     ]
     },
     {
      "id": "daniel-evenfall",
      "t": "evenfall",
      "a": "daniel.mp3",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/13/ef/5e/13ef5eca-154c-e399-816f-b3ae9157e83d/mzaf_16316933754764795946.plus.aac.p.m4a",
+      "Music116/v4/3a/79/31/3a79312e-bcfb-2695-0a8b-9b858429927d/d8375745-e310-41cd-9c01-bb8d89f092c7.jpg",
+      "1675244936"
+     ]
     },
     {
      "id": "voj-reboot",
      "t": "Memory Reboot",
      "a": "VØJ, Narvent",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/6d/98/20/6d9820e4-4453-20c4-3706-8407511183cc/mzaf_17555219195355900917.plus.aac.p.m4a",
+      "Music123/v4/a7/ae/ac/a7aeace8-8bcc-700d-44d4-e2983248c054/197187819003.jpg",
+      "1663317235"
+     ]
     },
     {
      "id": "swum-vertigo",
      "t": "Vertigo (EP)",
      "a": "SwuM, Øneheart",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/1a/12/87/1a12876b-53f5-e0b0-55d0-da38d1494ad4/mzaf_12817042911108584458.plus.aac.p.m4a",
+      "Music211/v4/31/f1/21/31f12110-df35-d1c3-119e-14c55fad9c3f/745051307219.png",
+      "1783915078"
+     ]
     }
    ],
    "climas": [
@@ -2403,7 +2515,12 @@ window.ATLAS = {
     "t": "apathy",
     "a": "Øneheart",
     "id": "apathy-sua",
-    "sp": null
+    "sp": null,
+    "ap": [
+     "AudioPreview211/v4/b8/ec/df/b8ecdf4d-9640-74d4-1a5e-ff1511ea82d1/mzaf_11535549783816499039.plus.aac.p.m4a",
+     "Music122/v4/4c/e3/32/4ce332d0-3a03-3fcf-227c-bb3630cfe9f5/1963620998333_cover.jpg",
+     "1650022376"
+    ]
    }
   },
   {
@@ -2416,67 +2533,122 @@ window.ATLAS = {
      "id": "alv-weargue",
      "t": "WEArgue.",
      "a": "Alvedon",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/f1/25/ca/f125ca3e-dcc1-4705-19c7-01ac4218d2f6/mzaf_541695873130268141.plus.aac.p.m4a",
+      "Music116/v4/3d/1a/ce/3d1aced5-65b1-cd9e-8138-53584ecf3428/196324670897_Cover.jpg",
+      "1706811036"
+     ]
     },
     {
      "id": "alv-elvik",
      "t": "Elvik",
      "a": "Alvedon",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/44/41/3e/44413e77-b087-98a4-d885-91eb6437196a/mzaf_3142888145540334512.plus.aac.p.m4a",
+      "Music116/v4/3d/1a/ce/3d1aced5-65b1-cd9e-8138-53584ecf3428/196324670897_Cover.jpg",
+      "1706811034"
+     ]
     },
     {
      "id": "alv-goodbye",
      "t": "Our last goodbye",
      "a": "Alvedon",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/49/a2/7b/49a27b62-e8f0-4837-5dae-8948fb72891e/mzaf_13958976536461738454.plus.aac.p.m4a",
+      "Music116/v4/3d/1a/ce/3d1aced5-65b1-cd9e-8138-53584ecf3428/196324670897_Cover.jpg",
+      "1706811032"
+     ]
     },
     {
      "id": "sym-whale",
      "t": "Long Whale Song",
      "a": "Symphocat",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/f0/5c/52/f05c520a-4d6a-12de-4c75-2f3e09f418f3/mzaf_15424741519348041039.plus.aac.p.m4a",
+      "Music112/v4/2e/30/1d/2e301d75-8a86-353d-f0a6-b9d38e99ca34/4061707345029_cover.jpg",
+      "1647297032"
+     ]
     },
     {
      "id": "lion-mother",
      "t": "great mother in the sky",
      "a": "Lionmilk",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/ac/86/16/ac8616c2-d01a-13bf-8a57-6d1f652895fe/mzaf_10597162980424606162.plus.aac.p.m4a",
+      "Music116/v4/a2/82/f2/a282f221-e644-d297-7a55-ad4cb1947690/669158553105_Cover.jpg",
+      "1698588422"
+     ]
     },
     {
      "id": "am-mountains",
      "t": "when only mountains remain",
      "a": "analog_mannequin, Meltone",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/cf/82/a1/cf82a1e4-4b3e-334b-6285-f4f2ec10666a/mzaf_11424787068343639717.plus.aac.p.m4a",
+      "Music211/v4/d9/84/1e/d9841ebf-e148-3bd9-ec01-48a57215a2f8/1963624647701_cover.jpg",
+      "6774378719"
+     ]
     },
     {
      "id": "inan-one",
      "t": "i could be the one (Ambient)",
      "a": "Inan, Pandora",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/18/81/79/188179ee-1b37-17cc-3d23-ac321f2d000f/mzaf_5180563480555651088.plus.aac.p.m4a",
+      "Music211/v4/6e/e5/d5/6ee5d587-0418-5044-9f23-06c7cef7c92d/4483265.jpg",
+      "6766726363"
+     ]
     },
     {
      "id": "fm-event",
      "t": "Event Horizon",
      "a": "Flawed Mangoes",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/61/24/b5/6124b510-2ed9-1bfc-758a-552ecbc2654b/mzaf_13122906488516866592.plus.aac.p.m4a",
+      "Music126/v4/8a/8f/0c/8a8f0cfd-2798-c19b-62fa-c01dc9325d07/193436364621_FINAL.jpg",
+      "1718574909"
+     ]
     },
     {
      "id": "math-light",
      "t": "there is light in us",
      "a": "Mathbonus",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/85/e4/0d/85e40d66-21d6-953c-e613-0695cb1701bd/mzaf_48180841776194455.plus.aac.p.m4a",
+      "Music126/v4/ed/8d/98/ed8d98ae-e492-f61c-1d62-eb45710606a7/192641703423_cover.jpg",
+      "1592590697"
+     ]
     },
     {
      "id": "mhie-wayout",
      "t": "A Way Out",
      "a": "my head is empty, Miranda Rain",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/05/81/0b/05810bb8-7e67-f0f0-2b0c-62d77a179a24/mzaf_17504932831514960776.plus.aac.p.m4a",
+      "Music211/v4/09/46/ac/0946ac26-cc8b-93b1-5f42-ea4646415624/1963621379025.jpg",
+      "6797942870"
+     ]
     },
     {
      "id": "duster-stars",
      "t": "Stars Will Fall",
      "a": "Duster",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/f4/8b/0a/f48b0a6f-bada-20b0-7c03-a0f9a3d0fd8c/mzaf_13905047537085540311.plus.aac.p.m4a",
+      "Music124/v4/90/21/db/9021db36-2419-d019-b73d-0fdebbbc3fc4/cover.jpg",
+      "1452917664"
+     ]
     }
    ],
    "climas": [],
@@ -2484,7 +2656,12 @@ window.ATLAS = {
     "t": "retire (final)",
     "a": "Alvedon",
     "id": "retire-sua",
-    "sp": null
+    "sp": null,
+    "ap": [
+     "AudioPreview211/v4/91/05/f0/9105f08d-b0d3-ceaf-2ffd-be33407c4503/mzaf_18438340981322638008.plus.aac.p.m4a",
+     "Music116/v4/3d/1a/ce/3d1aced5-65b1-cd9e-8138-53584ecf3428/196324670897_Cover.jpg",
+     "1706811037"
+    ]
    }
   },
   {
@@ -2497,79 +2674,141 @@ window.ATLAS = {
      "id": "dc-slow",
      "t": "Hide (Slow)",
      "a": "Dorian Concept",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/31/cf/27/31cf2711-729c-b44a-aac2-9a8bac99b636/mzaf_17754561459192112073.plus.aac.p.m4a",
+      "Music211/v4/6e/38/24/6e38245f-81c2-831f-c1b6-5f9245907b8f/4068992124650_cover.jpg",
+      "1808721771"
+     ]
     },
     {
      "id": "dc-bibio",
      "t": "Hide (Bibio Rework)",
      "a": "Dorian Concept",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/3e/f3/04/3ef304ec-dcc3-625e-7047-8b57b1403fcd/mzaf_12714331260038093686.plus.aac.p.m4a",
+      "Music221/v4/6b/25/83/6b2583b9-4ed0-0f8c-c9aa-8a8d4962fe2d/4068992040752_cover.jpg",
+      "1809156578"
+     ]
     },
     {
      "id": "el-rework",
      "t": "Hide CS01 (Ambient Rework)",
      "a": "Eleftherios, GLO",
-     "sp": null
+     "sp": null,
+     "dz": 3024082261,
+     "dzArt": "https://cdn-images.dzcdn.net/images/cover/4de8eb7631221d44555f3a4da2250acf/1000x1000-000000-80-0-0.jpg"
     },
     {
      "id": "dc-space",
      "t": "Space II",
      "a": "Dorian Concept",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/c3/8f/7f/c38f7fcb-26ec-7fb7-a291-ae3761b10ba7/mzaf_12449765420255708672.plus.aac.p.m4a",
+      "Music211/v4/82/39/e2/8239e2c2-3919-ca7c-8b23-6312519fea13/4068992269740_cover.jpg",
+      "1808721938"
+     ]
     },
     {
      "id": "home-resonance",
      "t": "Resonance",
      "a": "HOME",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/33/bb/1a/33bb1a1a-1448-3118-6891-639e61784145/mzaf_3810752549913623044.plus.aac.p.m4a",
+      "Music211/v4/4f/13/65/4f1365b0-e97c-c469-c438-2f7d8f204355/872133025584_cover.jpg",
+      "1789601140"
+     ]
     },
     {
      "id": "c418-moog",
      "t": "Moog City 2",
      "a": "C418",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/08/80/79/0880797a-b9b3-9a5d-abdb-4d8bd7ef47cc/mzaf_9535803972778427363.plus.aac.p.m4a",
+      "Music211/v4/dc/26/fd/dc26fd7b-3f58-e34b-375c-4f7a0b70f741/859711538643.jpg",
+      "1867890096"
+     ]
     },
     {
      "id": "caretaker-burning",
      "t": "It's just a burning memory",
      "a": "The Caretaker",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/a5/68/02/a5680221-e537-cf9d-edea-3a520fdb9765/mzaf_6431824188115935922.plus.aac.p.m4a",
+      "Music116/v4/82/a8/aa/82a8aa9e-9d14-b879-2b6b-36726f19c1dd/4066004663746_3000.jpg",
+      "1716927700"
+     ]
     },
     {
      "id": "fm-tunnel",
      "t": "Tunnel Vision",
      "a": "Flawed Mangoes",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/60/0b/65/600b6591-2aaa-ed47-4fb9-3353be95e381/mzaf_2595109592870952856.plus.aac.p.m4a",
+      "Music221/v4/ff/00/63/ff0063df-1129-beb8-0fd8-230a12899f28/810134798120.png",
+      "6813617585"
+     ]
     },
     {
      "id": "am-dream",
      "t": "i still dream about you",
      "a": "analog_mannequin",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/9c/e4/22/9ce4227c-ac92-8d40-027a-6eb03cc39332/mzaf_12171990281797390650.plus.aac.p.m4a",
+      "Music221/v4/8b/e9/7a/8be97aa0-0b66-923e-e089-31cdf05534de/1963622171420_cover.jpg",
+      "1745414986"
+     ]
     },
     {
      "id": "mhie-temporary",
      "t": "i was only temporary",
      "a": "my head is empty",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/c6/6f/61/c66f61f5-9032-1b40-ff37-085181798c92/mzaf_15167550058499756017.plus.aac.p.m4a",
+      "Music221/v4/7b/a5/3d/7ba53d64-f77e-bb24-7012-325945010023/1963621650292.jpg",
+      "6797942846"
+     ]
     },
     {
      "id": "mck-roi",
      "t": "Roi (Instrumental)",
      "a": "Mckyyy",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/4f/35/03/4f350344-f8fc-1360-84ae-7d339f3e63c3/mzaf_9166221816618036931.plus.aac.p.m4a",
+      "Music211/v4/6c/b3/37/6cb337f2-81d3-c3b0-4a0a-83720ab10027/5063501168308_cover.jpg",
+      "1747761171"
+     ]
     },
     {
      "id": "pg-clouds",
      "t": "Clouds",
      "a": "Pastel Ghost",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/32/ed/f8/32edf895-8422-1a55-7210-e89cea743ca8/mzaf_4327085401310626016.plus.aac.p.m4a",
+      "Music211/v4/c3/08/d4/c308d42c-b338-3823-db8f-2d448bb0abd4/889466075063.png",
+      "1765232511"
+     ]
     },
     {
      "id": "duster-birds",
      "t": "Me and the Birds",
      "a": "Duster",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/7b/f1/52/7bf1523a-78f9-3c62-d7c1-3ea1eaa0b0c4/mzaf_7957247378662321648.plus.aac.p.m4a",
+      "Music114/v4/2b/9c/c9/2b9cc926-63a5-8b89-601b-d78b5412583c/cover.jpg",
+      "1388794132"
+     ]
     }
    ],
    "climas": [],
@@ -2577,7 +2816,12 @@ window.ATLAS = {
     "t": "Hide (CS01 Version)",
     "a": "Dorian Concept",
     "id": "hide-sua",
-    "sp": null
+    "sp": null,
+    "ap": [
+     "AudioPreview221/v4/94/58/48/945848b1-f01d-2e3b-69dc-567204098dac/mzaf_6150013890178349490.plus.aac.p.m4a",
+     "Music211/v4/af/12/7a/af127a83-29c2-701c-e210-2569d2acda39/4099885864629_cover.jpg",
+     "1809433847"
+    ]
    }
   },
   {
@@ -2590,97 +2834,177 @@ window.ATLAS = {
      "id": "rude-lotus",
      "t": "Forever Lotus",
      "a": "RŮDE",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/58/61/74/58617414-69fe-4828-34c0-28bfa731c641/mzaf_12987135027732303609.plus.aac.p.m4a",
+      "Music115/v4/6a/76/15/6a76151e-98ff-1b10-a777-8a05af6c61de/artwork.jpg",
+      "1268685102"
+     ]
     },
     {
      "id": "rude-joy",
      "t": "Endless Joy",
      "a": "RŮDE",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview125/v4/c9/ed/67/c9ed679f-e7f8-441d-43aa-b884025f6fa0/mzaf_987745810339233883.plus.aac.p.m4a",
+      "Music124/v4/27/07/7c/27077c62-adbc-dd51-d128-0faf6dd90678/artwork.jpg",
+      "1487486624"
+     ]
     },
     {
      "id": "rude-summer",
      "t": "Summer Dreams",
      "a": "RŮDE",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview115/v4/01/3c/b3/013cb344-a96b-cb02-f6b6-3de13a1a98ec/mzaf_10129626341813420191.plus.aac.p.m4a",
+      "Music125/v4/ad/6f/f3/ad6ff366-824a-232d-3abf-7c93d9399d67/artwork.jpg",
+      "1384765968"
+     ]
     },
     {
      "id": "rude-rising",
      "t": "Rising Light",
      "a": "RŮDE",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/f6/62/de/f662deae-9d26-38a6-3ca1-e679e8dc40ca/mzaf_4829618086359848695.plus.aac.p.m4a",
+      "Music115/v4/6a/76/15/6a76151e-98ff-1b10-a777-8a05af6c61de/artwork.jpg",
+      "1268685108"
+     ]
     },
     {
      "id": "kud-techni",
      "t": "Technicolor",
      "a": "Kudasaibeats",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/3c/df/13/3cdf1320-d9b4-6e5c-0af8-550193fed11e/mzaf_1971932468593806431.plus.aac.p.m4a",
+      "Music211/v4/90/f8/53/90f8532e-4558-849f-1613-433922318b35/840090209897.jpg",
+      "1776650426"
+     ]
     },
     {
      "id": "kud-when",
      "t": "When I See You",
      "a": "Kudasaibeats",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview125/v4/79/c7/7b/79c77bde-b1b0-2bd0-beb7-69505dea7fdd/mzaf_10649037608401580704.plus.aac.p.m4a",
+      "Music128/v4/bf/f5/a6/bff5a620-2213-c080-9fbe-6332ddef53a8/artwork.jpg",
+      "1363296173"
+     ]
     },
     {
      "id": "potsu-eyes",
      "t": "i'm closing my eyes",
      "a": "potsu",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview112/v4/92/46/17/924617d7-5f7d-38ee-6015-6f967e58d63e/mzaf_2929103300763082961.plus.aac.p.m4a",
+      "Music125/v4/f4/1c/40/f41c40ff-730f-e190-ed5c-0049cbf46b4b/053000718956_cover.jpg",
+      "1386882365"
+     ]
     },
     {
      "id": "swum-withu",
      "t": "With U",
      "a": "SwuM",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview125/v4/35/7f/41/357f41df-c61d-1888-d087-0c431f7db145/mzaf_8536821033195807990.plus.aac.p.m4a",
+      "Music115/v4/ea/1e/b6/ea1eb63e-6415-ae4d-16b4-6e1b2cbec489/artwork.jpg",
+      "1453287385"
+     ]
     },
     {
      "id": "aek-wind",
      "t": "path of the wind",
      "a": "aekasora",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/e9/95/0c/e9950c4d-3997-d244-9165-5f699e3e7570/mzaf_7789005306922585549.plus.aac.p.m4a",
+      "Music114/v4/12/e2/8b/12e28bc1-4d13-bfef-4388-5b4ce1438541/Screen-Shot-2018-05-20-at-5.48.50-AM.jpg",
+      "1387720939"
+     ]
     },
     {
      "id": "nang-haru",
      "t": "Haru",
      "a": "Elijah Nang",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/d7/80/fa/d780fa12-6f33-8902-16be-7ab9f73d4ef2/mzaf_9485627133066845747.plus.aac.p.m4a",
+      "Music115/v4/31/6c/2d/316c2db4-f374-33d2-c2b9-c21d37b6c690/0745051298807.png",
+      "1534846414"
+     ]
     },
     {
      "id": "lakey-blue",
      "t": "Blue Boi",
      "a": "LAKEY INSPIRED",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/5f/67/27/5f67273f-ec86-a80b-29f9-938d995c6c24/mzaf_14320292709013413439.plus.aac.p.m4a",
+      "Music113/v4/e3/5b/b2/e35bb210-c5b3-89eb-807c-27ce1829a3b0/053000856672_cover.jpg",
+      "1378548149"
+     ]
     },
     {
      "id": "dawzee-summer",
      "t": "Summer Mornings.",
      "a": "Dawzee",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview115/v4/bb/13/e0/bb13e03e-fe41-2523-401b-0d2379a17403/mzaf_17934660075826864200.plus.aac.p.m4a",
+      "Music123/v4/8c/79/f9/8c79f910-05a8-855a-8188-2a89292a389c/artwork.jpg",
+      "1486057834"
+     ]
     },
     {
      "id": "ideal-forever",
      "t": "Forever in My Mind",
      "a": "Idealism",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/4a/88/12/4a88128d-5d0b-7134-b3cc-67d07d17bceb/mzaf_3935576196729892176.plus.aac.p.m4a",
+      "Music115/v4/58/ae/aa/58aeaa6c-0733-7465-7fa4-e4733d634e9d/artwork.jpg",
+      "1478427933"
+     ]
     },
     {
      "id": "tomppa-crank",
      "t": "Emotional Crank",
      "a": "Tomppabeats",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/81/d9/c6/81d9c65a-362b-cf96-a466-341b5c289762/mzaf_14037826462937616939.plus.aac.p.m4a",
+      "Music211/v4/a2/ec/13/a2ec13cf-9ee3-0b86-b69e-fb654e02736d/cover_4018939299866.jpg",
+      "1860221688"
+     ]
     },
     {
      "id": "fantom-blankets",
      "t": "blankets",
      "a": "FANTOMPOWER",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/3b/c4/01/3bc401db-5cbc-14d2-532b-84264aabccd7/mzaf_5168366011066189043.plus.aac.p.m4a",
+      "Music115/v4/4e/f6/a8/4ef6a837-4c95-2ea9-2a01-bea671e406bc/5054284104676.png",
+      "1513895800"
+     ]
     },
     {
      "id": "ilwag-flowers",
      "t": "Flowers",
      "a": "In Love With a Ghost, Nori",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/58/9b/38/589b383b-10cc-3b4c-98cd-92c8e0cb775a/mzaf_1605777471904757945.plus.aac.p.m4a",
+      "Music125/v4/0a/97/a2/0a97a294-a073-4f93-0a71-01f2d398261b/5054316795933_cover.jpg",
+      "1095270321"
+     ]
     }
    ],
    "climas": [
@@ -2691,7 +3015,12 @@ window.ATLAS = {
     "t": "Eternal Youth",
     "a": "RŮDE",
     "id": "eternal-sua",
-    "sp": null
+    "sp": null,
+    "ap": [
+     "AudioPreview221/v4/23/d6/d5/23d6d5bb-1cad-6512-0037-2ed42693bb6a/mzaf_11075611584288435044.plus.aac.p.m4a",
+     "Music115/v4/6a/76/15/6a76151e-98ff-1b10-a777-8a05af6c61de/artwork.jpg",
+     "1268684757"
+    ]
    }
   },
   {
@@ -2704,73 +3033,133 @@ window.ATLAS = {
      "id": "stay-stereo",
      "t": "Stereo Love (ambient)",
      "a": "Stayunseen",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/85/51/77/855177f4-c5b3-4018-bf8b-a054f4dc6b49/mzaf_17348243471241258622.plus.aac.p.m4a",
+      "Music211/v4/22/44/f7/2244f7c4-2cac-8b37-4ea6-5c15e92dfb60/artwork.jpg",
+      "1874064826"
+     ]
     },
     {
      "id": "stay-papaoutai",
      "t": "Papaoutai (ambient)",
      "a": "Stayunseen, VAITO",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/9a/78/8a/9a788aa1-5aef-6a5f-edae-a85774f1ec28/mzaf_792208122467101270.plus.aac.p.m4a",
+      "Music221/v4/8d/c5/8b/8dc58b44-4548-b785-81d8-2f60360d1115/825702199049.jpg",
+      "6763117288"
+     ]
     },
     {
      "id": "stay-human",
      "t": "Human Nature (Ambient Slowed)",
      "a": "Last Night, Stayunseen",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/7c/47/bb/7c47bb5b-1b4a-e7ae-c296-e32665665569/mzaf_12119816871640564548.plus.aac.p.m4a",
+      "Music221/v4/d6/f1/4c/d6f14c79-59fe-ed50-9d4f-4232939f0e8b/859748657447_cover.jpg",
+      "6822429507"
+     ]
     },
     {
      "id": "stay-floor",
      "t": "On The Floor (Ambient)",
      "a": "Stayunseen, KREZUS",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/9a/8e/9c/9a8e9c02-74f7-c5fc-6c24-e5fad1585027/mzaf_12325531501676225126.plus.aac.p.m4a",
+      "Music221/v4/e0/e8/3e/e0e83ec8-b694-9498-7d2d-0b9dfd473387/artwork.jpg",
+      "1879905178"
+     ]
     },
     {
      "id": "stay-again",
      "t": "Again & again (Ambient)",
      "a": "Stayunseen",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/7d/6a/29/7d6a2965-e305-a0c2-c9c2-ab3b224bbc26/mzaf_2005661820840475801.plus.aac.p.m4a",
+      "Music211/v4/ba/da/8d/bada8d52-dc15-32df-2964-613f89092e31/artwork.jpg",
+      "1865814992"
+     ]
     },
     {
      "id": "stay-maman",
      "t": "Maman J'ai Mal (Ultra Slowed)",
      "a": "Stayunseen",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/42/83/cb/4283cb80-5a25-8744-3cdc-346ecb6ea471/mzaf_5738959967804657346.plus.aac.p.m4a",
+      "Music211/v4/7b/28/3b/7b283bd3-eb48-395b-a812-6caef298b167/859744106581_cover.jpg",
+      "6837346244"
+     ]
     },
     {
      "id": "inei-children",
      "t": "children (Ambient)",
      "a": "Inei, Pandora",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/a4/64/39/a46439e9-065d-f90d-d0a8-9e47b9ad2eca/mzaf_6977730088756921750.plus.aac.p.m4a",
+      "Music211/v4/37/54/4f/37544f46-8045-9d6a-549b-c5e57f1917eb/62614.jpg",
+      "1873472180"
+     ]
     },
     {
      "id": "dl-horizons",
      "t": "Horizons",
      "a": ".diedlonely, Theos",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/a7/dd/11/a7dd1168-7649-d2b2-5b0f-e20a69ab01c7/mzaf_14992587873479839863.plus.aac.p.m4a",
+      "Music126/v4/44/57/c5/4457c5e4-dd07-c780-412d-1311f6480c20/1963621877897_cover.jpg",
+      "1724663196"
+     ]
     },
     {
      "id": "theos-believe",
      "t": "i want to believe (slowed)",
      "a": "Theos",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/21/ec/c8/21ecc8e7-0ffe-2042-16c3-c0a517ed8a5a/mzaf_11343010508964038348.plus.aac.p.m4a",
+      "Music221/v4/2f/41/31/2f4131e3-eebb-7606-efda-7c3c34324d82/085494418890_cover.jpg",
+      "1777178045"
+     ]
     },
     {
      "id": "ambluste-looking",
      "t": "Looking Up (Slowed)",
      "a": "Ambluste",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/ae/38/64/ae38642b-d3c0-fd92-05bf-2c3c6ae8cb79/mzaf_16572074418129187378.plus.aac.p.m4a",
+      "Music221/v4/0d/68/1c/0d681cc0-d4eb-07fb-e8ff-c736c02f227a/cover.jpg",
+      "1759067920"
+     ]
     },
     {
      "id": "cosluar-way",
      "t": "On My Way",
      "a": "cosluar",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview116/v4/60/66/c7/6066c7c1-1b6c-c122-3843-e6ce6b564d4d/mzaf_14511804471648199505.plus.aac.p.m4a",
+      "Music116/v4/f8/72/e6/f872e694-99f1-4547-7e8f-68de18ecfe4e/7333475759283.jpg",
+      "1729548031"
+     ]
     },
     {
      "id": "cyrex-still",
      "t": "Still Thinking of You",
      "a": "CYREX",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/7d/52/e1/7d52e17f-085c-b9ea-1818-1512d1e5ae97/mzaf_12642733727744749978.plus.aac.p.m4a",
+      "Music211/v4/c0/ba/f3/c0baf385-7863-5347-3051-8d8f98fb15c7/019771178184_cover.png",
+      "6827302419"
+     ]
     },
     {
      "id": "imd-aria",
@@ -2782,7 +3171,12 @@ window.ATLAS = {
      "id": "oh-dreams",
      "t": "Dreams Come True",
      "a": "Øneheart",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/37/31/38/37313855-eac4-8302-b96f-0821eef3a0ee/mzaf_14638972394432829820.plus.aac.p.m4a",
+      "Music211/v4/a9/35/8a/a9358a8f-ef9b-7e3a-1c13-81d8e9d40474/3616551153378_cover.png",
+      "1628720455"
+     ]
     }
    ],
    "climas": [
@@ -2792,7 +3186,12 @@ window.ATLAS = {
     "t": "Another Day in Paradise",
     "a": "Stayunseen",
     "id": "paradise-sua",
-    "sp": null
+    "sp": null,
+    "ap": [
+     "AudioPreview221/v4/11/57/34/115734eb-8b3d-b324-a299-d267391094b4/mzaf_10312472200959807826.plus.aac.p.m4a",
+     "Music211/v4/d5/6f/ce/d56fce34-7dbd-73cd-e36b-890433155957/199954753428_cover.jpg",
+     "6837197658"
+    ]
    },
    "subtitulo": "versão ambient"
   },
@@ -2811,13 +3210,23 @@ window.ATLAS = {
      "id": "lounge-sua-1",
      "t": "Deep In Paris",
      "a": "LXNDER",
-     "sp": "3j7Bqr5lvFnbbTVlWcq0Wy"
+     "sp": "3j7Bqr5lvFnbbTVlWcq0Wy",
+     "ap": [
+      "AudioPreview211/v4/61/77/b5/6177b57c-5aca-8346-279e-03a4470a2f1d/mzaf_10093932778120294464.plus.aac.p.m4a",
+      "Music221/v4/10/cd/d8/10cdd877-9162-7130-0945-86a9068d6596/7333591590791.png",
+      "6796744441"
+     ]
     },
     {
      "id": "lounge-sua-2",
      "t": "Sherwood Forest",
      "a": "Nora En Pure",
-     "sp": "4PweJp1SbwGcCtUWGUKHbw"
+     "sp": "4PweJp1SbwGcCtUWGUKHbw",
+     "ap": [
+      "AudioPreview116/v4/0f/34/fb/0f34fb87-09ff-99a4-dda9-ee09a997735c/mzaf_232549814466236682.plus.aac.p.m4a",
+      "Music126/v4/01/74/6d/01746d88-bbe7-e512-7ca0-96d2abea1e8b/cover.jpg",
+      "1691054545"
+     ]
     }
    ],
    "faixas": [
@@ -2825,61 +3234,111 @@ window.ATLAS = {
      "id": "nep-teahupoo",
      "t": "Teahupoo",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/d0/db/33/d0db335e-3b7f-3b98-f1ef-6f9ac7de39b2/mzaf_5822771857110274901.plus.aac.p.m4a",
+      "Music221/v4/b7/dc/86/b7dc866e-92d7-80cb-60d9-98129a2a8a0c/cover.jpg",
+      "1835355019"
+     ]
     },
     {
      "id": "nep-polynesia",
      "t": "Polynesia",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/0a/e4/21/0ae421ce-60b4-756c-7d19-d950e5d81b1f/mzaf_7318227747630689003.plus.aac.p.m4a",
+      "Music114/v4/17/c4/13/17c41345-392e-f554-4aa3-8fc69940103e/cover.jpg",
+      "1438209198"
+     ]
     },
     {
      "id": "nep-monsoon",
      "t": "Monsoon",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview115/v4/d4/dc/6d/d4dc6d66-6387-8d78-460c-86a944574721/mzaf_8125842262195812639.plus.aac.p.m4a",
+      "Music124/v4/51/a7/ec/51a7ec17-ffd0-a4bd-741f-e313c41f3714/cover.jpg",
+      "1546631832"
+     ]
     },
     {
      "id": "nep-aquatic",
      "t": "Aquatic",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview115/v4/c9/11/74/c9117449-dbc7-7af0-badd-1a7c1215d83f/mzaf_3845874849744638076.plus.aac.p.m4a",
+      "Music125/v4/0a/41/e3/0a41e3be-c6b1-5ea5-d118-eb81b05091c4/cover.jpg",
+      "1566393654"
+     ]
     },
     {
      "id": "nep-uruguay",
      "t": "Uruguay",
      "a": "Nora En Pure, Sons Of Maria",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/15/26/50/1526509c-5c42-802d-c56e-c80e3dbfdfe7/mzaf_3061980632009206549.plus.aac.p.m4a",
+      "Music3/v4/db/1f/92/db1f9258-a2ce-9e6d-f9c6-e2bd59e8a9a0/cover.jpg",
+      "898726935"
+     ]
     },
     {
      "id": "nep-waves",
      "t": "Waves",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview125/v4/87/85/e6/8785e67f-1ebf-6767-13d5-d11bb06c0d6c/mzaf_16002220650707842267.plus.aac.p.m4a",
+      "Music124/v4/e1/73/88/e173885e-a9fc-7c82-a30b-857123794b20/cover.jpg",
+      "1226354879"
+     ]
     },
     {
      "id": "nep-emerald-skies",
      "t": "Emerald Skies",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview126/v4/c5/78/1d/c5781d77-97a5-592f-87aa-dc466a7156bb/mzaf_14171410408303637447.plus.aac.p.m4a",
+      "Music126/v4/85/df/e2/85dfe2d8-41dd-8748-1cd4-6d1c3f801fb4/cover.jpg",
+      "1714952487"
+     ]
     },
     {
      "id": "nep-morning-dew",
      "t": "Morning Dew",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview211/v4/5d/3c/f4/5d3cf4d8-a887-e666-7908-c375f51b6473/mzaf_4679918818354993058.plus.aac.p.m4a",
+      "Music115/v4/38/ea/bd/38eabdcb-0eae-1489-715a-9324242a4b45/cover.jpg",
+      "1066284469"
+     ]
     },
     {
      "id": "nep-into-the-wild",
      "t": "Into the Wild",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview221/v4/7a/68/96/7a689621-2e84-a7c5-2e8a-784e2b03e3a5/mzaf_17774707439047656530.plus.aac.p.m4a",
+      "Music124/v4/75/a8/c0/75a8c0a9-5dec-193e-81de-00c9b8b92c5a/cover.jpg",
+      "993693130"
+     ]
     },
     {
      "id": "nep-spring-embers",
      "t": "Spring Embers",
      "a": "Nora En Pure",
-     "sp": null
+     "sp": null,
+     "ap": [
+      "AudioPreview126/v4/0e/00/d2/0e00d2c5-fc0f-70ae-baa0-40b10525f64c/mzaf_2787507202719832970.plus.aac.p.m4a",
+      "Music126/v4/c0/42/af/c042af1f-10ad-fad1-cd4c-446b88f4472c/cover.jpg",
+      "1677383094"
+     ]
     }
    ]
   },
@@ -2902,21 +3361,36 @@ window.ATLAS = {
      "t": "i could be the one (Ambient)",
      "a": "Inan, pandora.",
      "sp": null,
-     "de": "Mega"
+     "de": "Mega",
+     "ap": [
+      "AudioPreview211/v4/18/81/79/188179ee-1b37-17cc-3d23-ac321f2d000f/mzaf_5180563480555651088.plus.aac.p.m4a",
+      "Music211/v4/6e/e5/d5/6ee5d587-0418-5044-9f23-06c7cef7c92d/4483265.jpg",
+      "6766726363"
+     ]
     },
     {
      "id": "mega-time",
      "t": "Time",
      "a": "Hans Zimmer",
      "sp": null,
-     "de": "Mega"
+     "de": "Mega",
+     "ap": [
+      "AudioPreview221/v4/e0/1d/a4/e01da4a2-a75f-7ebf-9971-3d49e17efc57/mzaf_10500078769097048384.plus.aac.p.m4a",
+      "Music221/v4/2b/62/eb/2b62ebd7-aa99-988a-0fee-714162f6fbeb/093624965008.jpg",
+      "380350246"
+     ]
     },
     {
      "id": "mega-clench",
      "t": "do i clench my fists? (slowed + reverb)",
      "a": "ridgeclub",
      "sp": null,
-     "de": "Mega"
+     "de": "Mega",
+     "ap": [
+      "AudioPreview221/v4/1c/ab/8f/1cab8fdf-d489-5ad6-45b1-448204554b58/mzaf_12381470414582186282.plus.aac.p.m4a",
+      "Music221/v4/7a/2f/3c/7a2f3c3b-98e1-8204-8e69-9e586c7180e1/3606266.jpg",
+      "6789538211"
+     ]
     },
     {
      "id": "mega-hide",

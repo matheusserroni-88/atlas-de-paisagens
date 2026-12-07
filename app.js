@@ -34,6 +34,7 @@
     ext: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8.5 8.5M17 13.5V18a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     ant: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     prox: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    pausa: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>',
     video: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 5.4v13.2L18.6 12z" fill="currentColor"/></svg>'
   };
   const ic = (n) => { const t = document.createElement('template'); t.innerHTML = SVG[n]; return t.content.firstElementChild; };
@@ -61,34 +62,240 @@
   // status do lugar: o que você marcou neste aparelho vale mais que o "já fui" que veio no atlas
   const status = (p) => { const s = marcados[p.id]; if (s === 'quero' || s === 'fui') return s; if (s === 'nada') return ''; return p.fui ? 'fui' : ''; };
 
-  /* ---------- player do Spotify ---------- */
-  const P = { el: $('#player'), frame: $('#player-frame'), rot: $('#player-rot'), titulo: $('#player-titulo') };
+  /* ---------- player: as prévias de 30 s tocam aqui mesmo; playlists inteiras e faixa completa pelo Spotify ---------- */
+  const P = {
+    el: $('#player'), frame: $('#player-frame'), rot: $('#player-rot'), titulo: $('#player-titulo'),
+    sp: $('#sp-bloco'), baixo: $('#pv-baixo'), botoes: $('#pv-botoes'), capa: $('#pv-capa'),
+    play: $('#pv-play'), ant: $('#pv-ant'), prox: $('#pv-prox'), barra: $('#pv-barra'), feito: $('#pv-feito'),
+    tempo: $('#pv-tempo'), link: $('#pv-sp'), audio: $('#pv-audio')
+  };
   function ajustarPlayer() {
     document.documentElement.style.setProperty('--player-h', P.el.hidden ? '0px' : P.el.offsetHeight + 'px');
   }
-  function carregar(tipo, id, rotulo, titulo) {
-    P.frame.src = 'https://open.spotify.com/embed/' + tipo + '/' + encodeURIComponent(id) + '?utm_source=generator&theme=0';
-    P.rot.textContent = rotulo;
-    P.titulo.textContent = titulo;
+  P.capa.addEventListener('error', () => { P.capa.hidden = true; });
+  const buscaSp = (q) => 'https://open.spotify.com/search/' + encodeURIComponent(q);
+  const urlFaixa = (f) => (f.sp ? 'https://open.spotify.com/track/' + f.sp : buscaSp(f.a.replace(/,/g, '') + ' ' + f.t));
+  const ITUNES = 'https://audio-ssl.itunes.apple.com/itunes-assets/';
+  const MZ = 'https://is1-ssl.mzstatic.com/image/thumb/';
+  // 20 ms de silêncio: um toque destrava o áudio do celular antes de uma prévia que ainda precisa ser buscada
+  const SILENCIO = 'data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YaAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA';
+  const temPrevia = (f) => Boolean(f && (f.ap || f.dz));
+  const capaFaixa = (f, px) => (f.ap ? MZ + f.ap[1] + '/' + px + 'x' + px + 'bb.jpg' : f.dzArt ? f.dzArt.replace(/\/\d+x\d+-/, '/' + px + 'x' + px + '-') : '');
+  function jsonp(url, ms = 9000) {
+    return new Promise((ok, falha) => {
+      const cb = '__atlas' + Math.random().toString(36).slice(2);
+      const s = document.createElement('script');
+      const fim = () => { clearTimeout(t); delete window[cb]; s.remove(); };
+      const t = setTimeout(() => { fim(); falha(new Error('tempo')); }, ms);
+      window[cb] = (d) => { fim(); ok(d); };
+      s.onerror = () => { fim(); falha(new Error('rede')); };
+      s.src = url + (url.includes('?') ? '&' : '?') + 'callback=' + cb;
+      document.head.append(s);
+    });
+  }
+  const renovadas = {};
+  async function fonteFaixa(f, renovar) {
+    if (f.ap && !renovar) return renovadas[f.id] || ITUNES + f.ap[0];
+    if (f.ap) {
+      const d = await jsonp('https://itunes.apple.com/lookup?id=' + f.ap[2]);
+      const x = d && d.results && d.results[0];
+      if (!x || !x.previewUrl) throw new Error('sem prévia');
+      renovadas[f.id] = x.previewUrl;
+      return x.previewUrl;
+    }
+    if (f.dz) {
+      const d = await jsonp('https://api.deezer.com/track/' + f.dz + '?output=jsonp');
+      if (!d || !d.preview) throw new Error('sem prévia');
+      return d.preview;
+    }
+    throw new Error('sem prévia');
+  }
+
+  const Q = { fila: [], i: -1, rotulo: '', vez: 0, renovou: false, liberado: false, ruins: new Set() };
+  const atual = () => (P.sp.hidden ? Q.fila[Q.i] : null);
+  const mmss = (s) => (isFinite(s) && s > 0 ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00');
+  function modo(m) {
+    const pv = m === 'pv';
+    P.sp.hidden = pv;
+    P.baixo.hidden = !pv;
+    P.botoes.hidden = !pv;
+    P.capa.hidden = !pv || !P.capa.getAttribute('src');
     P.el.hidden = false;
     ajustarPlayer();
   }
-  $('#player-fechar').addEventListener('click', () => { P.frame.src = 'about:blank'; P.el.hidden = true; ajustarPlayer(); });
+  function marcarTocando() {
+    const f = atual();
+    const pausado = P.audio.paused;
+    $$('[data-faixa]').forEach((el) => {
+      const sim = Boolean(f) && el.dataset.faixa === f.id;
+      el.classList.toggle('tocando', sim);
+      el.classList.toggle('pausado', sim && pausado);
+    });
+  }
+  function pintarPlay() {
+    const pausado = P.audio.paused;
+    P.play.replaceChildren(ic(pausado ? 'play' : 'pausa'));
+    P.play.setAttribute('aria-label', pausado ? 'Tocar' : 'Pausar');
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = pausado ? 'paused' : 'playing';
+    marcarTocando();
+  }
+  function avisarCena(f) {
+    const el = $('#cena-trilha');
+    if (el && !C.el.hidden) el.textContent = 'tocando ' + f.t + ' · ' + f.a;
+  }
+  function sessao(f) {
+    if (!('mediaSession' in navigator) || typeof MediaMetadata === 'undefined') return;
+    const art = capaFaixa(f, 512);
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: f.t, artist: f.a, album: Q.rotulo, artwork: art ? [{ src: art, sizes: '512x512', type: 'image/jpeg' }] : [] });
+    } catch (e) { /* navegador sem suporte completo */ }
+  }
+  function pararPrevia() {
+    Q.vez++;
+    P.audio.pause();
+    marcarTocando();
+  }
+  async function tocarIndice(i, gesto) {
+    const n = Q.fila.length;
+    if (!n) return;
+    Q.i = ((i % n) + n) % n;
+    const f = Q.fila[Q.i];
+    const vez = ++Q.vez;
+    P.frame.src = 'about:blank';
+    P.titulo.textContent = f.t + ' · ' + f.a;
+    P.rot.textContent = Q.rotulo + (n > 1 ? ' · ' + (Q.i + 1) + ' de ' + n : '');
+    const art = capaFaixa(f, 160);
+    if (art) P.capa.src = art; else P.capa.removeAttribute('src');
+    P.link.href = urlFaixa(f);
+    P.feito.style.width = '0%';
+    P.tempo.textContent = '0:30';
+    modo('pv');
+    sessao(f);
+    avisarCena(f);
+    const pronta = f.ap && true;
+    if (gesto && !pronta && !Q.liberado) { P.audio.src = SILENCIO; P.audio.play().catch(() => {}); }
+    let src;
+    try { src = await fonteFaixa(f, false); } catch (e) { if (vez === Q.vez) pularRuim(f); return; }
+    if (vez !== Q.vez) return;
+    Q.renovou = false;
+    P.audio.src = src;
+    P.audio.play().then(() => { Q.liberado = true; }).catch((e) => { if (e && e.name === 'NotAllowedError') pintarPlay(); });
+    marcarTocando();
+  }
+  function pularRuim(f) {
+    Q.ruins.add(f.id);
+    if (Q.fila.every((x) => Q.ruins.has(x.id))) { P.titulo.textContent = 'As prévias não carregaram agora. Tente de novo daqui a pouco.'; pintarPlay(); return; }
+    tocarIndice(Q.i + 1);
+  }
+  P.audio.addEventListener('error', async () => {
+    const src = P.audio.getAttribute('src') || '';
+    const f = Q.fila[Q.i];
+    if (!f || !src || src.startsWith('data:')) return;
+    const vez = Q.vez;
+    if (f.ap && !Q.renovou) {
+      Q.renovou = true;
+      try {
+        const novo = await fonteFaixa(f, true);
+        if (vez !== Q.vez) return;
+        P.audio.src = novo;
+        P.audio.play().catch(() => {});
+        return;
+      } catch (e) { if (vez !== Q.vez) return; }
+    }
+    pularRuim(f);
+  });
+  P.audio.addEventListener('ended', () => { if (!(P.audio.getAttribute('src') || '').startsWith('data:')) tocarIndice(Q.i + 1); });
+  P.audio.addEventListener('play', pintarPlay);
+  P.audio.addEventListener('pause', pintarPlay);
+  P.audio.addEventListener('timeupdate', () => {
+    const d = P.audio.duration;
+    if (!isFinite(d) || d <= 0) return;
+    P.feito.style.width = (100 * P.audio.currentTime / d).toFixed(1) + '%';
+    P.tempo.textContent = mmss(d - P.audio.currentTime);
+    P.barra.setAttribute('aria-valuenow', String(Math.round(P.audio.currentTime)));
+    P.barra.setAttribute('aria-valuemax', String(Math.round(d)));
+  });
+  const pular = (d) => { if (Q.fila.length) tocarIndice(Q.i + d, true); };
+  P.play.addEventListener('click', () => {
+    if (!Q.fila.length) return;
+    if (P.audio.paused) {
+      if ((P.audio.getAttribute('src') || '').startsWith('data:') || !P.audio.getAttribute('src')) tocarIndice(Q.i, true);
+      else P.audio.play().catch(() => {});
+    } else P.audio.pause();
+  });
+  P.ant.addEventListener('click', () => { if (P.audio.currentTime > 4) P.audio.currentTime = 0; else pular(-1); });
+  P.prox.addEventListener('click', () => pular(1));
+  P.barra.addEventListener('click', (e) => {
+    const d = P.audio.duration;
+    if (!isFinite(d) || d <= 0) return;
+    const r = P.barra.getBoundingClientRect();
+    P.audio.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * d;
+  });
+  P.barra.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') P.audio.currentTime = Math.min(P.audio.duration || 0, P.audio.currentTime + 5);
+    else if (e.key === 'ArrowLeft') P.audio.currentTime = Math.max(0, P.audio.currentTime - 5);
+  });
+  if ('mediaSession' in navigator) {
+    const acao = (a, fn) => { try { navigator.mediaSession.setActionHandler(a, fn); } catch (e) { /* ação não suportada */ } };
+    acao('play', () => P.audio.play().catch(() => {}));
+    acao('pause', () => P.audio.pause());
+    acao('previoustrack', () => pular(-1));
+    acao('nexttrack', () => pular(1));
+  }
+
+  // playlists inteiras (e faixa sem prévia) continuam no player do Spotify
+  function carregar(tipo, id, rotulo, titulo) {
+    pararPrevia();
+    P.audio.removeAttribute('src');
+    P.frame.src = 'https://open.spotify.com/embed/' + tipo + '/' + encodeURIComponent(id) + '?utm_source=generator&theme=0';
+    P.rot.textContent = rotulo;
+    P.titulo.textContent = titulo;
+    modo('sp');
+  }
+  $('#player-fechar').addEventListener('click', () => {
+    pararPrevia();
+    P.audio.removeAttribute('src');
+    P.audio.load();
+    Q.fila = [];
+    Q.i = -1;
+    P.frame.src = 'about:blank';
+    P.el.hidden = true;
+    marcarTocando();
+    ajustarPlayer();
+  });
   addEventListener('resize', ajustarPlayer);
 
-  const buscaSp = (q) => 'https://open.spotify.com/search/' + encodeURIComponent(q);
-  const urlFaixa = (f) => (f.sp ? 'https://open.spotify.com/track/' + f.sp : buscaSp(f.a.replace(/,/g, '') + ' ' + f.t));
-  const tocarFaixa = (f, rotulo) => carregar('track', f.sp, rotulo, f.t + ' · ' + f.a);
   const primeiraComSom = (l) => ancorasDe(l).concat(l.faixas).find((x) => x && x.sp);
-  const temSom = (l) => Boolean(playlists[l.id] || primeiraComSom(l));
+  // a lista toca na ordem, pulando o que você marcou com o xis
+  const tocaveis = (l) => ancorasDe(l).concat(l.faixas).filter((f) => temPrevia(f) && votos[f.id] !== -1);
+  const temSom = (l) => Boolean(tocaveis(l).length || playlists[l.id] || primeiraComSom(l));
+  function tocarFila(fila, inicio, rotulo) {
+    Q.fila = fila;
+    Q.rotulo = rotulo;
+    Q.ruins = new Set();
+    tocarIndice(Math.max(0, fila.indexOf(inicio)), true);
+  }
+  function tocarFaixa(f, l) {
+    if (atual() === f) { P.play.click(); return; }
+    if (temPrevia(f)) {
+      let fila = l ? tocaveis(l) : [];
+      if (!fila.includes(f)) fila = [f].concat(fila);
+      tocarFila(fila, f, l ? l.titulo : 'faixa');
+      return;
+    }
+    if (f.sp) { carregar('track', f.sp, l ? l.titulo : 'faixa', f.t + ' · ' + f.a); return; }
+    open(urlFaixa(f), '_blank', 'noopener');
+  }
   function tocarLista(l) {
+    const fila = tocaveis(l);
+    if (fila.length) { tocarFila(fila, fila[0], l.titulo); return; }
     if (playlists[l.id]) { carregar('playlist', playlists[l.id], 'lista', l.titulo); return; }
     const f = primeiraComSom(l);
-    if (f) tocarFaixa(f, l.titulo);
+    if (f) carregar('track', f.sp, l.titulo, f.t + ' · ' + f.a);
   }
-  function botaoPlay(f, rotulo) {
-    if (f.sp) return h('button', { class: 'play', type: 'button', 'aria-label': 'Tocar ' + f.t, onclick: () => tocarFaixa(f, rotulo) }, ic('play'));
-    return h('a', { class: 'play', href: urlFaixa(f), target: '_blank', rel: 'noopener', 'aria-label': 'Procurar ' + f.t + ' no Spotify' }, ic('play'));
+  function botaoPlay(f, l) {
+    if (temPrevia(f) || f.sp) return h('button', { class: 'play', type: 'button', 'aria-label': 'Tocar ' + f.t, onclick: () => tocarFaixa(f, l) }, ic('play'), ic('pausa'));
+    return h('a', { class: 'play sem-previa', href: urlFaixa(f), target: '_blank', rel: 'noopener', title: 'Sem prévia: abre no Spotify', 'aria-label': f.t + ': sem prévia, abrir no Spotify' }, ic('ext'));
   }
   function acaoLista(l, texto) {
     if (temSom(l)) return h('button', { class: 'btn primario', type: 'button', onclick: () => tocarLista(l) }, ic('play'), texto);
@@ -277,12 +484,14 @@
   /* ---------- trilhas e votos ---------- */
   function linhaFaixa(f, l) {
     const voto = (valor, rot, icone, cls) => h('button', { class: 'v ' + cls, type: 'button', 'aria-pressed': 'false', 'aria-label': rot + ': ' + f.t + ', ' + f.a, onclick: () => votar(f.id, valor) }, ic(icone));
-    const miolo = [h('span', { class: 't' }, f.t), h('span', { class: 'a' }, f.a), f.de ? h('span', { class: 'de' }, f.de) : null];
-    const info = f.sp
-      ? h('button', { class: 'info', type: 'button', onclick: () => tocarFaixa(f, l.titulo) }, miolo)
+    const toca = temPrevia(f) || f.sp;
+    const miolo = [h('span', { class: 't' }, f.t), h('span', { class: 'a' }, f.a), f.de ? h('span', { class: 'de' }, f.de) : null,
+      toca ? null : h('span', { class: 'de sem' }, 'sem prévia: abre no Spotify')];
+    const info = toca
+      ? h('button', { class: 'info', type: 'button', onclick: () => tocarFaixa(f, l) }, miolo)
       : h('a', { class: 'info', href: urlFaixa(f), target: '_blank', rel: 'noopener' }, miolo);
-    return h('li', { 'data-id': f.id },
-      botaoPlay(f, l.titulo), info,
+    return h('li', { 'data-id': f.id, 'data-faixa': f.id },
+      botaoPlay(f, l), info,
       voto(1, 'Curti', 'coracao', 's'), voto(-1, 'Não é isso', 'xis', 'n'),
       h('a', { class: 'ext', href: urlFaixa(f), target: '_blank', rel: 'noopener', 'aria-label': 'Abrir ' + f.t + ' no Spotify' }, ic('ext')));
   }
@@ -291,7 +500,7 @@
     return h('div', { class: 'bloco', id: 't-' + l.id },
       h('p', { class: 'rot' }, l.rot),
       h('h3', null, l.simples ? l.titulo : h('i', null, l.titulo), l.subtitulo ? (l.subtitulo.startsWith('e ') ? ' ' : ', ') + l.subtitulo : null),
-      ancs.map((a) => h('p', { class: 'quem' }, botaoPlay(a, 'sua faixa'), h('span', null, ancs.length > 1 ? 'sua: ' + a.t + ', de ' + a.a : 'sua faixa, de ' + a.a))),
+      ancs.map((a) => h('p', { class: 'quem', 'data-faixa': a.id }, botaoPlay(a, l), h('span', null, ancs.length > 1 ? 'sua: ' + a.t + ', de ' + a.a : 'sua faixa, de ' + a.a))),
       l.climas.length ? h('div', { class: 'chips' }, l.climas.filter((id) => climaPor[id]).map((id) => h('a', { class: 'chip', href: '#/clima/' + id, style: '--cor:' + climaPor[id].cor }, h('span', { class: 'ponto' }), climaPor[id].nome))) : null,
       h('p', { class: 'n' }, l.nota),
       h('div', { class: 'acoes' }, acaoLista(l, 'Tocar a lista'),
@@ -754,8 +963,10 @@
     hora();
     clearInterval(C.relogio);
     C.relogio = setInterval(hora, 15000);
+    $('#cena-trilha').textContent = '';
     const toca = tocarClima(c);
-    $('#cena-trilha').textContent = toca ? 'aperte o play do Spotify embaixo' : 'trilha em aberto';
+    if (!toca) $('#cena-trilha').textContent = 'trilha em aberto';
+    else if (!P.sp.hidden) $('#cena-trilha').textContent = 'aperte o play do Spotify embaixo';
     $('#cena-sair').focus();
     acordar();
     travarTela();
