@@ -1126,8 +1126,11 @@ window.ATLAS = {
     "Dorado Beach Ritz-Carlton",
     "Dorado Puerto Rico beach"
    ],
-   "video": "WMmbg73rHEM",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50"
+   "video": "tdh9JIf_Yjg",
+   "videoDe": "tour em 4K, de bicicleta pelo resort",
+   "review": "WMmbg73rHEM",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "tdh9JIf_Yjg/maxresdefault"
   },
   {
    "id": "h-mandapa",
@@ -1170,8 +1173,11 @@ window.ATLAS = {
     "Phulay Bay",
     "Krabi Andaman sea sunset"
    ],
-   "video": "_EN61jKGv60",
-   "videoDe": "review no YouTube"
+   "video": "cs2XSKnXNcc",
+   "videoDe": "tour pelo resort",
+   "review": "_EN61jKGv60",
+   "reviewDe": "review no YouTube",
+   "capaYT": "cs2XSKnXNcc/maxresdefault"
   },
   {
    "id": "h-zadun",
@@ -1191,8 +1197,11 @@ window.ATLAS = {
     "Zadún Ritz-Carlton",
     "San José del Cabo beach"
    ],
-   "video": "8lRH0o0ubX8",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50"
+   "video": "O_pnj4yNCE8",
+   "videoDe": "tour em 4K",
+   "review": "8lRH0o0ubX8",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "O_pnj4yNCE8/maxresdefault"
   },
   {
    "id": "h-niseko",
@@ -1213,8 +1222,11 @@ window.ATLAS = {
     "Niseko Yotei winter",
     "Niseko"
    ],
-   "video": "219sLCGw5FQ",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50"
+   "video": "dNqDs81F22A",
+   "videoDe": "tour pelo hotel",
+   "review": "219sLCGw5FQ",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "dNqDs81F22A/maxresdefault"
   },
   {
    "id": "h-nujuma",
@@ -1277,8 +1289,11 @@ window.ATLAS = {
     "Peninsula Papagayo",
     "Guanacaste beach"
    ],
-   "video": "gjdlIXd1P8g",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50"
+   "video": "rfg7rG9AhIA",
+   "videoDe": "vídeo do próprio hotel",
+   "review": "gjdlIXd1P8g",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "rfg7rG9AhIA/maxres2"
   },
   {
    "id": "h-samui",
@@ -1317,13 +1332,16 @@ window.ATLAS = {
     "Ritz-Carlton Langkawi",
     "Langkawi beach"
    ],
-   "video": "u3aF5qZGq8E",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "veredito": {
     "sim": "A estética do hotel: modernismo, vidro, as vistas para o mar.",
     "nao": "A praia. Parece uma praia qualquer da Bahia.",
     "de": "vídeo do Ryan Walker, 06/12/2026"
-   }
+   },
+   "video": "DKOuTdXoDV4",
+   "videoDe": "tour completo em 4K",
+   "review": "u3aF5qZGq8E",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "DKOuTdXoDV4/maxres1"
   },
   {
    "id": "h-maldivas",
@@ -1540,8 +1558,9 @@ window.ATLAS = {
     "Atlantis Paradise Island",
     "Paradise Island Bahamas"
    ],
-   "video": "wfWUwUhpd1c",
-   "videoDe": "tour a pé em 4K no YouTube"
+   "video": "xg25AtmRO7A",
+   "videoDe": "tour pelo resort inteiro",
+   "capaYT": "xg25AtmRO7A/maxresdefault"
   },
   {
    "id": "baha-mar",
@@ -1974,8 +1993,6 @@ window.ATLAS = {
    "lat": 10.6346,
    "lng": -85.6789,
    "nota": "Na mesma península do Nekajui.",
-   "video": "DrArY_Tv4k0",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "busca": [
     "Four Seasons Peninsula Papagayo",
     "Peninsula Papagayo"
@@ -1984,7 +2001,10 @@ window.ATLAS = {
     "sim": "Muito sólido e muito bonito.",
     "nao": "Visto de cima é mais bonito do que estar lá de verdade.",
     "de": "vídeo do Ryan Walker, 06/12/2026"
-   }
+   },
+   "review": "DrArY_Tv4k0",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "DrArY_Tv4k0/maxresdefault"
   },
   {
    "id": "h-hongkong",
@@ -1998,8 +2018,6 @@ window.ATLAS = {
    "lat": 22.3033,
    "lng": 114.1602,
    "nota": "O hotel mais alto do mundo, do 102º ao 118º andar.",
-   "video": "M6zUmF18B6g",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "busca": [
     "International Commerce Centre Hong Kong night",
     "Victoria Harbour night"
@@ -2008,7 +2026,10 @@ window.ATLAS = {
     "sim": "A vista. É um plus.",
     "nao": "A estética de dentro. Você achou horrível.",
     "de": "vídeo do Ryan Walker, 06/12/2026"
-   }
+   },
+   "review": "M6zUmF18B6g",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaFoto": true
   },
   {
    "id": "rosewood-mayakoba",
@@ -2022,13 +2043,16 @@ window.ATLAS = {
    "lat": 20.683,
    "lng": -87.027,
    "nota": "Suítes em volta de lagoas e canais, entre Playa del Carmen e Tulum, onde você já foi.",
-   "video": "CtnI9dVEqgg",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Mayakoba",
     "Riviera Maya beach"
-   ]
+   ],
+   "video": "HA2Dfq-Rttg",
+   "videoDe": "tour pelo resort",
+   "review": "CtnI9dVEqgg",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "HA2Dfq-Rttg/maxresdefault"
   },
   {
    "id": "fs-anguilla",
@@ -2042,13 +2066,16 @@ window.ATLAS = {
    "lat": 18.166,
    "lng": -63.167,
    "nota": "Arquitetura moderna e branca, de frente para um mar azul-claro.",
-   "video": "GNrrcVBGV7k",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Four Seasons Anguilla",
     "Meads Bay Anguilla"
-   ]
+   ],
+   "video": "y5qOhS193aY",
+   "videoDe": "The Luxury Travel Expert, tour completo",
+   "review": "GNrrcVBGV7k",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "y5qOhS193aY/maxresdefault"
   },
   {
    "id": "fs-lanai",
@@ -2062,13 +2089,14 @@ window.ATLAS = {
    "lat": 20.7445,
    "lng": -156.8878,
    "nota": "O hotel favorito do Ryan Walker nos Estados Unidos.",
-   "video": "K6uhrj-kSJI",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Hulopoe Bay",
     "Manele Bay Lana'i"
-   ]
+   ],
+   "review": "K6uhrj-kSJI",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "K6uhrj-kSJI/maxresdefault"
   },
   {
    "id": "wa-pedregal",
@@ -2082,13 +2110,14 @@ window.ATLAS = {
    "lat": 22.873,
    "lng": -109.923,
    "nota": "Escondido atrás de um túnel na rocha, com cada quarto virado para o Pacífico.",
-   "video": "mdwNfkGWW9Y",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Pedregal Cabo San Lucas",
     "Cabo San Lucas Pacific"
-   ]
+   ],
+   "review": "mdwNfkGWW9Y",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaFoto": true
   },
   {
    "id": "oo-moonlight",
@@ -2102,13 +2131,14 @@ window.ATLAS = {
    "lat": 45.286,
    "lng": -111.43,
    "nota": "Hotel alpino de madeira e vidro, na neve, de frente para o Lone Peak.",
-   "video": "hL1LLZ2Z-as",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Lone Peak Big Sky winter",
     "Big Sky Montana"
-   ]
+   ],
+   "review": "hL1LLZ2Z-as",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaFoto": true
   },
   {
    "id": "aman-tokyo",
@@ -2122,13 +2152,14 @@ window.ATLAS = {
    "lat": 35.687,
    "lng": 139.765,
    "nota": "Lobby de pé-direito altíssimo, com a cidade acesa em volta, no alto de um prédio em Otemachi.",
-   "video": "7gFf_X0xGuc",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Otemachi night",
     "Tokyo Imperial Palace night"
-   ]
+   ],
+   "review": "7gFf_X0xGuc",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaFoto": true
   },
   {
    "id": "aulani",
@@ -2142,13 +2173,16 @@ window.ATLAS = {
    "lat": 21.34,
    "lng": -158.122,
    "nota": "Resort à americana no Havaí, com rio lento e piscinas, no estilo do Atlantis.",
-   "video": "rqQfglUDqqI",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "sugerido": true,
    "busca": [
     "Aulani",
     "Ko Olina"
-   ]
+   ],
+   "video": "qS9Ajl3PHhQ",
+   "videoDe": "tour a pé em 4K",
+   "review": "rqQfglUDqqI",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "qS9Ajl3PHhQ/maxres2"
   },
   {
    "id": "fs-yacht",
@@ -2162,13 +2196,16 @@ window.ATLAS = {
    "lat": 0,
    "lng": 0,
    "nota": "A marca de barcos que aparece toda hora na sua propaganda. O Ryan Walker fez um review bem honesto da primeira viagem.",
-   "video": "7yRwznmw3Qc",
-   "videoDe": "Ryan Walker, review com nota de 0 a 50",
    "barco": true,
    "busca": [
     "superyacht Mediterranean",
     "yacht Caribbean sea"
-   ]
+   ],
+   "video": "cFhSnspSfhs",
+   "videoDe": "o Four Seasons I chegando em Split",
+   "review": "7yRwznmw3Qc",
+   "reviewDe": "Ryan Walker, review com nota de 0 a 50",
+   "capaYT": "cFhSnspSfhs/maxresdefault"
   },
   {
    "id": "rc-yacht",
@@ -3137,61 +3174,297 @@ window.ATLAS = {
   }
  ],
  "gosto": {
-  "sim": [
+  "atualizado": "06/12/2026",
+  "dimensoes": [
    {
-    "t": "Arquitetura moderna, com vidro e vista para o mar.",
-    "de": "Ritz-Carlton Langkawi",
-    "lugar": "h-langkawi"
+    "nome": "Luz",
+    "ganha": [
+     {
+      "t": "Luz quente acesa com o céu ainda azul atrás.",
+      "de": "Luz amarela",
+      "clima": "amarela"
+     },
+     {
+      "t": "Pôr do sol de dentro de um lugar, com a comida na mesa.",
+      "de": "Jantar no pôr do sol",
+      "clima": "jantar"
+     },
+     {
+      "t": "Céu laranja que tinge tudo, com gente em volta.",
+      "de": "o hotpot em Chongqing",
+      "lugar": "chongqing"
+     },
+     {
+      "t": "Um lugar inteiro aceso no escuro, visto de fora.",
+      "de": "Furong e Fenghuang",
+      "clima": "cidade"
+     },
+     {
+      "t": "Luz alta de dia só quando a escala é enorme: lago turquesa e montanha.",
+      "de": "Parques e água de geleira",
+      "clima": "parques"
+     }
+    ],
+    "perde": [],
+    "lacunas": [
+     "Céu nublado e cinza: só combina com a floresta, ou te ganha em outros lugares?"
+    ]
    },
    {
-    "t": "Vista alta, de cima da cidade.",
-    "de": "Ritz-Carlton Hong Kong",
-    "lugar": "h-hongkong"
+    "nome": "Paisagem",
+    "ganha": [
+     {
+      "t": "Floresta de coníferas escura, com neblina.",
+      "de": "Floresta escura",
+      "clima": "floresta"
+     },
+     {
+      "t": "Montanha com neve e água quente fumegando.",
+      "de": "o clima que eu mais acertei",
+      "clima": "gelo"
+     },
+     {
+      "t": "Lago turquesa de geleira, em escala enorme.",
+      "de": "Glacier, Lake Louise e Grand Teton",
+      "clima": "parques"
+     },
+     {
+      "t": "Mar aberto e calmo, com pouca gente.",
+      "de": "Oceano tranquilo",
+      "clima": "oceano"
+     },
+     {
+      "t": "Cenário dourado do Mediterrâneo.",
+      "de": "Luz amarela",
+      "clima": "amarela"
+     },
+     {
+      "t": "As paisagens do Forza Horizon 3: floresta, praia e pedra.",
+      "de": "o Forza que mais te marcou"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Lugares no Brasil.",
+      "de": "a revisão do atlas"
+     }
+    ],
+    "lacunas": [
+     "Deserto e paisagem de outro planeta, como Wadi Rum e Uyuni?",
+     "Selva quente e úmida, como Ubud e a Costa Rica?"
+    ]
    },
    {
-    "t": "Resort sólido, bonito por inteiro.",
-    "de": "Four Seasons Papagayo",
-    "lugar": "fs-papagayo"
+    "nome": "Praia",
+    "ganha": [
+     {
+      "t": "Água transparente ou turquesa.",
+      "de": "sua resposta, 06/12/2026"
+     },
+     {
+      "t": "Pedra, falésia ou montanha em volta.",
+      "de": "sua resposta, 06/12/2026"
+     },
+     {
+      "t": "Areia branca e fina.",
+      "de": "sua resposta, 06/12/2026"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Praia comum, que parece uma praia qualquer da Bahia.",
+      "de": "Ritz-Carlton Langkawi",
+      "lugar": "h-langkawi"
+     },
+     {
+      "t": "Muita alga. Em Tulum, a vibe compensou.",
+      "de": "Tulum",
+      "lugar": "tulum"
+     }
+    ],
+    "lacunas": []
    },
    {
-    "t": "Casa midcentury moderna no meio das coníferas, não cabana rústica.",
-    "de": "a casa do primeiro lote de fotos",
-    "clima": "floresta"
+    "nome": "Cidade",
+    "ganha": [
+     {
+      "t": "Metrópole à noite.",
+      "de": "Tóquio",
+      "lugar": "toquio"
+     },
+     {
+      "t": "Cidade antiga acesa contra o vale ou a mata.",
+      "de": "Fenghuang",
+      "lugar": "fenghuang"
+     },
+     {
+      "t": "Praça cheia de gente e comida.",
+      "de": "Jemaa el-Fnaa",
+      "lugar": "jemaa"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Guanajuato, uma das poucas coisas que você não curtiu no Forza Horizon 5.",
+      "de": "a revisão do atlas"
+     }
+    ],
+    "lacunas": [
+     "Cidade antiga europeia de conto de fadas, como Mont-Saint-Michel e Colmar?",
+     "Karaköy à noite: tem o laranja meio cyberpunk que você imaginou?"
+    ]
    },
    {
-    "t": "Estar dentro de um lugar, com o pôr do sol e a comida.",
-    "de": "o Jantar no pôr do sol",
-    "clima": "jantar"
+    "nome": "Arquitetura e interior",
+    "ganha": [
+     {
+      "t": "Modernismo, vidro e vista para o mar.",
+      "de": "Ritz-Carlton Langkawi",
+      "lugar": "h-langkawi"
+     },
+     {
+      "t": "Casa midcentury moderna emoldurando a floresta, de vidro no meio das árvores.",
+      "de": "a casa do primeiro lote de fotos",
+      "clima": "floresta"
+     },
+     {
+      "t": "A vibe dos Ritz-Carlton Reserve.",
+      "de": "os Reserve"
+     },
+     {
+      "t": "Resort sólido, bonito por inteiro.",
+      "de": "Four Seasons Papagayo",
+      "lugar": "fs-papagayo"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Cabana rústica.",
+      "de": "a casa do primeiro lote de fotos"
+     },
+     {
+      "t": "Interior clássico demais, escuro e pesado, que não conversa com a vista.",
+      "de": "Ritz-Carlton Hong Kong e sua resposta, 06/12/2026",
+      "lugar": "h-hongkong"
+     }
+    ],
+    "lacunas": [
+     "Que interior te ganha: japonês minimalista, tropical moderno com pedra e madeira, escandinavo, midcentury?"
+    ]
    },
    {
-    "t": "Um lugar inteiro aceso, visto de fora, à noite.",
-    "de": "Furong e Fenghuang",
-    "clima": "cidade"
+    "nome": "Vista",
+    "ganha": [
+     {
+      "t": "Vista alta, de cima da cidade.",
+      "de": "Ritz-Carlton Hong Kong",
+      "lugar": "h-hongkong"
+     },
+     {
+      "t": "Mar visto de dentro do quarto.",
+      "de": "Ritz-Carlton Langkawi",
+      "lugar": "h-langkawi"
+     },
+     {
+      "t": "Vista e interior bons juntos: você não troca um pelo outro.",
+      "de": "sua resposta, 06/12/2026"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Lugar que é mais bonito no drone do que estando lá.",
+      "de": "Four Seasons Papagayo",
+      "lugar": "fs-papagayo"
+     }
+    ],
+    "lacunas": []
    },
    {
-    "t": "Montanha, neve e água quente fumegando.",
-    "de": "o clima que eu mais acertei",
-    "clima": "gelo"
-   }
-  ],
-  "nao": [
-   {
-    "t": "Interior que não combina com a vista. A estética de dentro do Ritz-Carlton Hong Kong, você achou horrível.",
-    "de": "Ritz-Carlton Hong Kong",
-    "lugar": "h-hongkong"
+    "nome": "Energia do hotel",
+    "ganha": [
+     {
+      "t": "Depende da viagem: calmo e exclusivo como os Reserve, ou cheio de coisa para fazer como o Atlantis, que você curtiu bastante.",
+      "de": "sua resposta, 06/12/2026",
+      "lugar": "atlantis"
+     },
+     {
+      "t": "Resort com vários restaurantes, buggy e suíte no meio da natureza.",
+      "de": "o resort de Punta Cana",
+      "lugar": "punta-cana"
+     },
+     {
+      "t": "Cabaninha de frente para o mar, com o restaurante entre as mesas e a praia.",
+      "de": "Tulum",
+      "lugar": "tulum"
+     }
+    ],
+    "perde": [],
+    "lacunas": [
+     "O que é a “estética mais americana” do Atlantis, que o separa dos resorts de Punta Cana?",
+     "Festa e agito, tipo beach club com DJ: ganha ou perde?",
+     "Quarto: villa com piscina privada, quarto alto com vista ou bangalô sobre a água?"
+    ]
    },
    {
-    "t": "Praia comum, que parece uma praia qualquer da Bahia.",
-    "de": "Ritz-Carlton Langkawi",
-    "lugar": "h-langkawi"
+    "nome": "Comida",
+    "ganha": [
+     {
+      "t": "Jantar à beira-mar no pôr do sol, como o sushi do Nana Princess.",
+      "de": "o seu print",
+      "lugar": "hersonissos"
+     },
+     {
+      "t": "O Da Adolfo, em Positano.",
+      "de": "a revisão do atlas",
+      "lugar": "positano"
+     },
+     {
+      "t": "Hotpot com o céu laranja.",
+      "de": "Chongqing",
+      "lugar": "chongqing"
+     },
+     {
+      "t": "Comida americana.",
+      "de": "você"
+     },
+     {
+      "t": "Coreano e japonês contemporâneo: frito, agridoce e levemente picante.",
+      "de": "você"
+     }
+    ],
+    "perde": [],
+    "lacunas": [
+     "Menu degustação ou lugar casual com vista?",
+     "Comida de rua e feira, como Jemaa el-Fnaa e Forodhani?"
+    ]
    },
    {
-    "t": "Lugares no Brasil.",
-    "de": "a revisão do atlas"
-   },
-   {
-    "t": "Guanajuato. Uma das poucas coisas que você não curtiu no Forza Horizon 5.",
-    "de": "a revisão do atlas"
+    "nome": "Música",
+    "ganha": [
+     {
+      "t": "Sem vocal, quase sempre.",
+      "de": "você"
+     },
+     {
+      "t": "Ambient como o Øneheart, lofi, house e tech house (PAWSA, Franky Rizardo) e synthwave.",
+      "de": "você"
+     },
+     {
+      "t": "Deep In Paris, a exceção com vocal.",
+      "de": "você"
+     },
+     {
+      "t": "Fleet Foxes, Bon Iver, Grouper, Hiroshi Yoshimura e Khruangbin.",
+      "de": "você"
+     }
+    ],
+    "perde": [
+     {
+      "t": "Vocal na maioria das faixas.",
+      "de": "você"
+     }
+    ],
+    "lacunas": []
    }
   ]
  }

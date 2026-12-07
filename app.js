@@ -204,14 +204,16 @@
   function capaEm(moldura, p) {
     quandoVisivel(moldura, async () => {
       let src = null, alt = p.nome;
-      if (p.video) src = ytCapa(p.video);
+      if (p.capaYT) src = 'https://i.ytimg.com/vi/' + p.capaYT + '.jpg';
+      else if (!p.capaFoto && (p.video || p.review)) src = ytCapa(p.video || p.review);
       else {
         try { const fs = await fotosDoLugar(p); if (fs[0]) src = fs[0].src; } catch (e) { /* fica o gradiente */ }
       }
       if (!src) return;
       const img = h('img', { src, alt, loading: 'lazy', decoding: 'async' });
       img.addEventListener('error', () => {
-        if (p.video && !img.dataset.tentou) { img.dataset.tentou = '1'; img.src = 'https://i.ytimg.com/vi/' + p.video + '/mqdefault.jpg'; } else img.remove();
+        // quadro em alta não existe em todo vídeo: cai para a versão menor do mesmo quadro
+        if (/maxres/.test(img.src) && !img.dataset.tentou) { img.dataset.tentou = '1'; img.src = img.src.replace('maxresdefault', 'hqdefault').replace(/maxres(\d)/, 'hq$1'); } else img.remove();
       });
       img.addEventListener('load', () => moldura.classList.add('com-foto'));
       moldura.append(img);
@@ -231,7 +233,7 @@
       p.sugerido ? h('span', { class: 'selo' }, 'sugestão minha') : null,
       p.veredito ? h('span', { class: 'selo visto' }, 'você viu') : null,
       p.forza ? h('span', { class: 'selo forza' }, nomeForza(p.forza)) : null,
-      p.video ? h('span', { class: 'selo' }, ic('video'), 'vídeo') : null);
+      p.video || p.review ? h('span', { class: 'selo' }, ic('video'), 'vídeo') : null);
   }
   function cardLugar(p) {
     const c = climaPor[p.clima];
@@ -419,6 +421,11 @@
       if (lugarAtual === p) alvo.replaceChildren(h('p', { class: 'aviso' }, 'Não deu para carregar as fotos agora. Tente de novo mais tarde.'));
     }
   }
+  function videoYT(id, titulo, legenda) {
+    return h('figure', { class: 'video-fig' },
+      h('div', { class: 'video' }, h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0', title: titulo, loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin' })),
+      h('figcaption', { class: 'legenda-video' }, legenda));
+  }
   function verLugar(id) {
     const p = lugarPor[id];
     if (!p) return false;
@@ -442,9 +449,9 @@
         h('p', { class: 'rot' }, p.onde),
         h('h1', { tabindex: '-1' }, p.nome),
         selos(p)),
-      p.video ? h('div', { class: 'video' }, h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + p.video + '?rel=0', title: 'Vídeo de ' + p.nome, loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin' })) : null,
-      p.video && p.videoDe ? h('p', { class: 'legenda-video' }, 'Vídeo: ' + p.videoDe) : null,
-      p.tipo === 'hotel' && p.video
+      p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube')) : null,
+      p.review ? videoYT(p.review, 'Review de ' + p.nome, 'Review: ' + (p.reviewDe || 'YouTube')) : null,
+      p.tipo === 'hotel' && (p.video || p.review)
         ? h('details', { class: 'fotos-regiao' }, h('summary', { class: 'rot' }, 'fotos livres da região, não do hotel'), alvoFotos)
         : [p.tipo === 'hotel' ? h('p', { class: 'rot galeria-rot' }, 'fotos livres da região, não do hotel') : null, alvoFotos],
       h('div', { class: 'lugar-corpo' },
@@ -616,15 +623,21 @@
     });
   })();
 
-  /* ---------- seu gosto ---------- */
+  /* ---------- seu gosto: o que te ganha e o que te perde ---------- */
   (function montarGosto() {
     const g = A.gosto;
-    if (!g) return;
+    if (!g || !g.dimensoes) return;
     const fonte = (x) => (x.lugar && lugarPor[x.lugar] ? h('a', { href: '#/lugar/' + x.lugar }, x.de) : x.clima && climaPor[x.clima] ? h('a', { href: '#/clima/' + x.clima }, x.de) : x.de);
     const item = (x) => h('li', null, h('p', { class: 't' }, x.t), x.de ? h('p', { class: 'de' }, 'de: ', fonte(x)) : null);
-    $('#gosto-el').append(h('div', { class: 'gosto' },
-      h('section', { class: 'g-sim' }, h('h2', null, 'Te pega'), h('ul', null, g.sim.map(item))),
-      h('section', { class: 'g-nao' }, h('h2', null, 'Não te pega'), h('ul', null, g.nao.map(item)))));
+    const coluna = (cls, rot, xs, vazio) => h('div', { class: 'g-col ' + cls }, h('p', { class: 'rot' }, rot), xs.length ? h('ul', null, xs.map(item)) : h('p', { class: 'vazio' }, vazio));
+    $('#gosto-el').append(
+      h('p', { class: 'rot g-data' }, 'atualizado em ' + g.atualizado),
+      ...g.dimensoes.map((d) => h('section', { class: 'dimensao' },
+        h('h2', null, d.nome),
+        h('div', { class: 'g-cols' },
+          coluna('g-sim', 'te ganha', d.ganha, 'Nada ainda.'),
+          coluna('g-nao', 'te perde', d.perde, 'Nada ainda.')),
+        d.lacunas.length ? h('div', { class: 'g-lacunas' }, h('p', { class: 'rot' }, 'ainda não sei'), h('ul', null, d.lacunas.map((t) => h('li', null, t)))) : null)));
   })();
 
   /* ---------- veredito e backup ---------- */
