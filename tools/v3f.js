@@ -155,7 +155,7 @@ Object.entries(montar).forEach(([id, l]) => {
 /* ---------- 4. Floresta ---------- */
 const floresta = {
   sonora: { tipo: 'hotel', marca: 'Relais & Châteaux', curto: 'Sonora Resort', sugerido: true,
-    nota: 'Não é floresta à parte: é um resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.',
+    nota: 'Resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.',
     busca: ['Sonora Island', 'Discovery Islands British Columbia'], video: 'xgEZ_TrQTQs', videoDe: 'tour completo em 4K', site: 'https://www.sonoraresort.com' },
   vancouver: { nome: 'Vancouver e os lagos de montanha', curto: 'Vancouver',
     nota: 'Lago verde-escuro com a montanha caindo nele: o Buntzen fica a meia hora da cidade, e o Garibaldi, a uma hora e meia.',

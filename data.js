@@ -825,7 +825,7 @@ window.ATLAS = {
    ],
    "lat": 50.37,
    "lng": -125.23,
-   "nota": "Não é floresta à parte: é um resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.",
+   "nota": "Resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.",
    "busca": [
     "Sonora Island",
     "Discovery Islands British Columbia"
@@ -4327,9 +4327,6 @@ window.ATLAS = {
      "cm": "File:Atlantis The Royal, Dubai 1.jpg",
      "autor": "EditQ",
      "lic": "CC0"
-    },
-    {
-     "cm": "File:Atlantis The Royal, Dubai 2.jpg"
     }
    ]
   },

@@ -660,9 +660,30 @@
   function galeria(p, fotos, qual) {
     if (!qual) fotosAtuais = fotos;
     if (!fotos.length) return h('p', { class: 'aviso' }, 'Não achei fotos livres boas deste lugar ainda. O link Mais fotos abre a busca de imagens.');
+    // A primeira foto ocupa 2x2; as últimas esticam para a grade não terminar com buraco
+    // (4 colunas no computador, 2 no celular).
+    const n = fotos.length;
+    const extra = (i) => {
+      const c = [];
+      const doFim = n - 1 - i;
+      if (i > 0 && (n - 1) % 2 === 1 && doFim === 0) c.push('largo-m');
+      if (i > 0) {
+        if (n === 2) c.push('largo-d', 'alto-d');
+        else if (n === 3) c.push('alto-d');
+        else if (n === 4 && doFim === 0) c.push('largo-d');
+        else if (n >= 5) {
+          const r = (n - 5) % 4;
+          // sobra 1: as cinco últimas viram duas linhas (2+1+1 e 2+2)
+          if (r === 1 && (doFim <= 1 || doFim === 4)) c.push('largo-d');
+          else if (r === 2 && doFim <= 1) c.push('largo-d');
+          else if (r === 3 && doFim === 0) c.push('largo-d');
+        }
+      }
+      return c.length ? ' ' + c.join(' ') : '';
+    };
     return h('div', { class: 'galeria' + (qual ? ' galeria-' + qual : '') }, fotos.map((f, i) => {
       const img = h('img', { src: f.th || f.src, alt: p.nome + ', foto ' + (i + 1), loading: i < 4 ? 'eager' : 'lazy', decoding: 'async' });
-      const bt = h('button', { class: 'quadro' + (i === 0 ? ' capa' : ''), type: 'button', 'aria-label': 'Ampliar a foto ' + (i + 1), onclick: () => { fotosAtuais = fotos; visorQual = qual || 'regiao'; abrirVisor(i); } }, img);
+      const bt = h('button', { class: 'quadro' + (i === 0 ? ' capa' : '') + extra(i), type: 'button', 'aria-label': 'Ampliar a foto ' + (i + 1), onclick: () => { fotosAtuais = fotos; visorQual = qual || 'regiao'; abrirVisor(i); } }, img);
       img.addEventListener('error', () => {
         if (/maxres/.test(img.src) && !img.dataset.tentou) { img.dataset.tentou = '1'; img.src = menorYT(img.src); } else bt.remove();
       });
