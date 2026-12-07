@@ -704,7 +704,8 @@ window.ATLAS = {
     "Bainbridge Island forest",
     "Bainbridge Island",
     "Puget Sound Olympic Mountains"
-   ]
+   ],
+   "evitar": "Electric fence|Houses"
   },
   {
    "id": "mercer",
@@ -725,7 +726,8 @@ window.ATLAS = {
    "fotos": [
     "File:Aerial photo of Mercer Island, Washington.jpg",
     "File:Mercer Island from Golf Club.JPG"
-   ]
+   ],
+   "evitar": "Metro|Police|cyclist|runner|1937|Crystal Lake|ca\\. 1910"
   },
   {
    "id": "north-bend",
@@ -783,7 +785,7 @@ window.ATLAS = {
     "File:Forks WA Hoh National Forest Trail.JPG",
     "File:Hoh National Rainforest.jpg"
    ],
-   "evitar": "elk|deer|cervus|wapiti|slug|bird|squirrel|owl|frog"
+   "evitar": "elk|deer|cervus|wapiti|slug|bird|squirrel|owl|frog|Audlem"
   },
   {
    "id": "vancouver",
@@ -811,7 +813,8 @@ window.ATLAS = {
     "File:Mount Garibaldi and the lake - Flickr - VinceTraveller.jpg",
     "File:Buntzen Lake Recreation Area, Anmore, Canada (Unsplash).jpg",
     "File:Garibaldi Lake BC.jpg"
-   ]
+   ],
+   "evitar": "owl"
   },
   {
    "id": "sonora",
@@ -827,8 +830,10 @@ window.ATLAS = {
    "lng": -125.23,
    "nota": "Resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.",
    "busca": [
-    "Sonora Island",
-    "Discovery Islands British Columbia"
+    "\"Sonora Island\"",
+    "\"Discovery Islands\"",
+    "Desolation Sound",
+    "\"Quadra Island\""
    ],
    "marca": "Relais & Châteaux",
    "curto": "Sonora Resort",
@@ -877,7 +882,8 @@ window.ATLAS = {
      "yt": "LvB4sxgQ9hQ/maxres1",
      "de": "Christian Wellness Support & Coaching"
     }
-   ]
+   ],
+   "evitar": "Census|ISS0|Wolf|Mastocarpus|Lepofsky|Fisherman|Campbell River|Llimona|DESOLATION DE LA|estampe|Cloudscape|Blue Hour"
   },
   {
    "id": "glacier",
@@ -3817,7 +3823,8 @@ window.ATLAS = {
     {
      "cm": "File:Château de la Chèvre d'Or, Èze, Provence-Alpes-Côte d'Azur, France - panoramio.jpg"
     }
-   ]
+   ],
+   "evitar": "Fruits"
   },
   {
    "id": "ashford-castle",
@@ -3889,7 +3896,8 @@ window.ATLAS = {
      "yt": "mT8xYsN1S7Y/maxres3",
      "de": "BBC"
     }
-   ]
+   ],
+   "evitar": "Memorabilia|Home"
   },
   {
    "id": "retreat-blue-lagoon",
@@ -4006,7 +4014,8 @@ window.ATLAS = {
     {
      "cm": "File:Amangiri Resort Canyon Point Utah.jpg"
     }
-   ]
+   ],
+   "evitar": "Signage|Sundial|iss0|ASTER"
   },
   {
    "id": "juvet",
@@ -4081,7 +4090,8 @@ window.ATLAS = {
      "lic": "CC BY-NC 2.0",
      "pagina": "https://www.flickr.com/photos/91377439@N07/15114634898"
     }
-   ]
+   ],
+   "evitar": "Fjordhotell|MSC"
   },
   {
    "id": "manshausen",
@@ -4145,7 +4155,8 @@ window.ATLAS = {
      "lic": "CC BY-NC-ND 2.0",
      "pagina": "https://www.flickr.com/photos/22587565@N06/53022528349"
     }
-   ]
+   ],
+   "evitar": "cloudberries"
   },
   {
    "id": "hisa-franko",
@@ -4269,7 +4280,8 @@ window.ATLAS = {
      "yt": "woQCnpu3Kkw/maxresdefault",
      "de": "Rebecca Recommends"
     }
-   ]
+   ],
+   "evitar": "Taxi"
   },
   {
    "id": "atlantis-royal",
@@ -4283,8 +4295,8 @@ window.ATLAS = {
    "lng": 55.1278,
    "nota": "O Cloud 22 fica aqui: a piscina de borda infinita no 22º andar, olhando a Palm e o mar. É o primo de Dubai do Atlantis onde você ficou, ainda maior.",
    "busca": [
-    "Atlantis The Royal",
-    "Palm Jumeirah"
+    "\"Atlantis The Royal\"",
+    "\"Palm Jumeirah\""
    ],
    "video": "A8p4t_YuZkU",
    "videoDe": "Luxury Travel Expert, tour completo (o Cloud 22 começa aos 19 min)",
@@ -4328,7 +4340,8 @@ window.ATLAS = {
      "autor": "EditQ",
      "lic": "CC0"
     }
-   ]
+   ],
+   "evitar": "Paradise Island|Bahamas|Monorail|construction|Trump|ISS|SAOCOM|Skydiving|station"
   },
   {
    "id": "cala-dhort",
@@ -4346,7 +4359,8 @@ window.ATLAS = {
    ],
    "wiki": [
     "Es Vedrà"
-   ]
+   ],
+   "evitar": "Begraafplaats|Fake"
   },
   {
    "id": "sa-pedrera",
@@ -4376,7 +4390,8 @@ window.ATLAS = {
    "busca": [
     "Cala Salada",
     "Cala Saladeta"
-   ]
+   ],
+   "evitar": "Font Celada|Möwen"
   },
   {
    "id": "cala-comte",
@@ -4390,7 +4405,8 @@ window.ATLAS = {
    "busca": [
     "Cala Comte",
     "Platges de Comte"
-   ]
+   ],
+   "evitar": "Industar|Pentax|Motorschirm|Jump"
   },
   {
    "id": "na-xamena",
@@ -4404,8 +4420,9 @@ window.ATLAS = {
    "lng": 1.4089,
    "nota": "Pendurado 180 m acima do mar, no norte de Ibiza, com quartos e piscinas em cascata virados para o pôr do sol.",
    "busca": [
-    "Na Xamena Ibiza",
-    "Ibiza north coast"
+    "Benirras",
+    "\"Cala de Portinatx\"",
+    "Portinatx"
    ],
    "video": "Ea10vZ_3YjM",
    "videoDe": "tour completo em 4K",
@@ -4445,7 +4462,8 @@ window.ATLAS = {
      "autor": "Josep a.k.a xamonich",
      "lic": "CC BY-SA 2.0"
     }
-   ]
+   ],
+   "evitar": "MTN25|Graffiti|Abandoned|Actuació"
   },
   {
    "id": "imerovigli",
@@ -4459,11 +4477,12 @@ window.ATLAS = {
    "nota": "O ponto mais alto da caldeira: casas brancas na borda do penhasco e a rocha de Skaros entrando no mar.",
    "busca": [
     "Imerovigli",
-    "Skaros Rock"
+    "\"Skaros\" Santorini"
    ],
    "wiki": [
     "Imerovigli"
-   ]
+   ],
+   "evitar": "Slovakia"
   },
   {
    "id": "canaves-epitome",
@@ -4547,7 +4566,8 @@ window.ATLAS = {
    "busca": [
     "Little Venice Mykonos",
     "Mykonos windmills"
-   ]
+   ],
+   "evitar": "Selfie|Shop for"
   },
   {
    "id": "scorpios",
@@ -4559,9 +4579,10 @@ window.ATLAS = {
    "lng": 25.3455,
    "nota": "Beach club na pedra de Paraga, com DJ e o ritual do pôr do sol. É a versão com gente do seu jantar no pôr do sol.",
    "busca": [
-    "Paraga Mykonos",
+    "Psarou",
     "Mykonos sunset"
-   ]
+   ],
+   "evitar": "Costa Victoria|Seabourn|Nikos Gallop"
   },
   {
    "id": "santa-marina",
@@ -4576,7 +4597,8 @@ window.ATLAS = {
    "lng": 25.3194,
    "nota": "Vilas brancas numa enseada calma, com praia privativa, a dez minutos da vila.",
    "busca": [
-    "Ornos Mykonos",
+    "\"Ornos\" Mykonos",
+    "Psarou",
     "Mykonos"
    ],
    "video": "Efqw3D5SaKo",
@@ -4629,7 +4651,8 @@ window.ATLAS = {
      "autor": "Marco Monelli",
      "lic": "CC BY-SA 3.0"
     }
-   ]
+   ],
+   "evitar": "Ornö|Nikos Gallop"
   }
  ],
  "listas": [
