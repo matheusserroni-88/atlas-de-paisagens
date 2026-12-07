@@ -331,8 +331,8 @@
     const d = new DOMParser().parseFromString(String(html), 'text/html');
     return (d.body.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 70);
   }
-  const RUIM = /\b(map|maps|mapa|karte|carte|plan|plano|logo|flag|seal|icon|chart|symbol|emblem|stamp|sign|signs|poster|menu|ticket|banner|screenshot|diagram|drawing|painting|engraving|postcard|scan)\b|locator|location|coat of arms|wappen|signature|collage|montage|\.svg/i;
-  const NAO_FOTO = /painting|ukiyo|woodblock|engraving|lithograph|etching|drawings|illustrations|maps of|postcards|posters/i;
+  const RUIM = /\b(map|maps|mapa|karte|carte|plan|plano|logo|flag|seal|icon|chart|symbol|emblem|stamp|sign|signs|poster|menu|ticket|banner|screenshot|diagram|drawing|painting|engraving|postcard|scan)\b|locator|location|coat of arms|wappen|signature|collage|montage|\.svg|\b(sketch|sketches|illustration|illustrations|artwork|rendering|render|watercolou?r|aquarelle|cartoon|comic|vector|clipart|caricature|lineart|pencil|graphite|mural|graffiti|infographic)\b/i;
+  const NAO_FOTO = /painting|ukiyo|woodblock|engraving|lithograph|etching|drawing|illustrat|maps of|postcards|posters|sketch|watercolou?r|aquarel|artworks?\b|digital art|pen and ink|graphite|charcoal|pastels|comics|cartoons|renderings|3d models|clip art|vector|murals|graffiti|caricature|\bin art\b/i;
   const LIVRE = /cc|creative commons|public domain|pd|gfdl|attribution|no restrictions/i;
   const ARGS_INFO = { prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600', iiextmetadatafilter: 'Artist|LicenseShortName|Categories' };
   function foto(pg, fixa) {
@@ -385,12 +385,44 @@
   }
   function visiveis(p, fotos) {
     const fora = new Set([].concat(p.fora || [], foraUser[p.id] || []));
-    const v = fotos.filter((f) => !fora.has(f.arquivo));
+    const evitar = p.evitar ? new RegExp(p.evitar, 'i') : null;
+    const v = fotos.filter((f) => !fora.has(f.arquivo) && !(evitar && evitar.test(f.arquivo)));
     const capa = capasUser[p.id] || p.capa;
     if (capa) { const i = v.findIndex((f) => f.arquivo === capa); if (i > 0) v.unshift(v.splice(i, 1)[0]); }
     return v.slice(0, 18);
   }
   const fotosDoLugar = async (p) => visiveis(p, await fotosBrutas(p));
+  // fotos do próprio hotel: quadros dos vídeos de tour (com o link do vídeo) e fotos com licença livre (Flickr, Commons)
+  const FLICKR = /^https:\/\/live\.staticflickr\.com\//;
+  const cmProntas = {};
+  async function resolverHotel(p) {
+    const faltam = (p.fotosHotel || []).filter((x) => x.cm && !cmProntas[x.cm]).map((x) => x.cm);
+    if (!faltam.length) return false;
+    const chave = 'hotel|' + p.id + '|' + faltam.join('/');
+    let fs = doCache(chave);
+    if (!fs) { fs = await porTitulos(faltam).catch(() => []); if (fs.length) noCache(chave, fs); }
+    fs.forEach((f) => { cmProntas[f.arquivo] = f; });
+    return fs.length > 0;
+  }
+  function fotoHotel(x) {
+    if (x.cm) {
+      const f = cmProntas[x.cm];
+      return f ? Object.assign({}, f, { autor: x.autor || f.autor, licenca: x.lic || f.licenca }) : null;
+    }
+    if (x.yt) {
+      const [vid, q] = x.yt.split('/');
+      return { arquivo: 'yt:' + x.yt, src: 'https://i.ytimg.com/vi/' + vid + '/' + (q || 'maxresdefault') + '.jpg', autor: 'quadro do vídeo de ' + (x.de || 'YouTube'), licenca: '', pagina: 'https://www.youtube.com/watch?v=' + vid };
+    }
+    return { arquivo: x.arquivo || x.src, src: x.src, th: FLICKR.test(x.src) ? x.src.replace(/_[a-z]\.jpg$/, '_z.jpg') : x.th, autor: x.autor, licenca: x.lic || '', pagina: x.pagina };
+  }
+  const fotosHotel = (p) => {
+    const fora = foraUser[p.id] || [];
+    const fs = (p.fotosHotel || []).map(fotoHotel).filter((f) => f && !fora.includes(f.arquivo));
+    const capa = capasUser[p.id];
+    const i = capa ? fs.findIndex((f) => f.arquivo === capa) : -1;
+    if (i > 0) fs.unshift(fs.splice(i, 1)[0]);
+    return fs;
+  };
   const ytCapa = (id) => 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
   const creditoTexto = (f) => (f.autor || 'Wikimedia Commons') + (f.licenca ? ' · ' + f.licenca : '');
 
@@ -411,7 +443,12 @@
   function capaEm(moldura, p) {
     quandoVisivel(moldura, async () => {
       let src = null, alt = p.nome;
-      if (p.capaYT) src = 'https://i.ytimg.com/vi/' + p.capaYT + '.jpg';
+      if (p.tipo === 'hotel' && (p.fotosHotel || []).some((x) => x.cm)) await resolverHotel(p).catch(() => false);
+      const doHotel = p.tipo === 'hotel' ? fotosHotel(p) : [];
+      const escolhida = capasUser[p.id] && doHotel.find((f) => f.arquivo === capasUser[p.id]);
+      if (escolhida) src = escolhida.src;
+      else if (p.capaYT) src = 'https://i.ytimg.com/vi/' + p.capaYT + '.jpg';
+      else if (doHotel.length) src = doHotel[0].src;
       else if (!p.capaFoto && (p.video || p.review)) src = ytCapa(p.video || p.review);
       else {
         try { const fs = await fotosDoLugar(p); if (fs[0]) src = fs[0].src; } catch (e) { /* fica o gradiente */ }
@@ -437,6 +474,7 @@
       s === 'fui' ? h('span', { class: 'selo fui' }, 'já fui') : null,
       s === 'quero' ? h('span', { class: 'selo quero' }, 'quero ir') : null,
       p.tipo === 'hotel' ? h('span', { class: 'selo hotel' + (p.marca === 'Ritz-Carlton Reserve' ? ' reserve' : '') }, p.marca || 'hotel') : h('span', { class: 'selo' }, ROT_TIPO[p.tipo] || p.tipo),
+      p.pediu ? h('span', { class: 'selo' }, 'você pediu') : null,
       p.sugerido ? h('span', { class: 'selo' }, 'sugestão minha') : null,
       p.veredito ? h('span', { class: 'selo visto' }, 'você viu') : null,
       p.forza ? h('span', { class: 'selo forza' }, nomeForza(p.forza)) : null,
@@ -449,6 +487,14 @@
     return h('a', { class: 'card-lugar', href: '#/lugar/' + p.id, style: '--cor:' + c.cor, 'data-lugar': p.id },
       moldura,
       h('span', { class: 'tx' }, h('span', { class: 't' }, p.curto || p.nome), h('span', { class: 'a' }, p.onde), selos(p)));
+  }
+  // troca a capa de um lugar em todos os cards já desenhados
+  function recapar(p) {
+    $$('.card-lugar[data-lugar="' + p.id + '"] .foto').forEach((m) => {
+      m.classList.remove('com-foto');
+      $$('img', m).forEach((im) => im.remove());
+      capaEm(m, p);
+    });
   }
   function atualizarCards() {
     $$('.card-lugar[data-lugar]').forEach((a) => {
@@ -610,13 +656,16 @@
       atualizarVeredito();
     } }, texto);
   }
-  function galeria(p, fotos) {
-    fotosAtuais = fotos;
+  const menorYT = (src) => src.replace('maxresdefault', 'hqdefault').replace(/maxres(\d)/, 'hq$1');
+  function galeria(p, fotos, qual) {
+    if (!qual) fotosAtuais = fotos;
     if (!fotos.length) return h('p', { class: 'aviso' }, 'Não achei fotos livres boas deste lugar ainda. O link Mais fotos abre a busca de imagens.');
-    return h('div', { class: 'galeria' }, fotos.map((f, i) => {
-      const img = h('img', { src: f.src, alt: p.nome + ', foto ' + (i + 1), loading: i < 4 ? 'eager' : 'lazy', decoding: 'async' });
-      const bt = h('button', { class: 'quadro' + (i === 0 ? ' capa' : ''), type: 'button', 'aria-label': 'Ampliar a foto ' + (i + 1), onclick: () => abrirVisor(i) }, img);
-      img.addEventListener('error', () => bt.remove());
+    return h('div', { class: 'galeria' + (qual ? ' galeria-' + qual : '') }, fotos.map((f, i) => {
+      const img = h('img', { src: f.th || f.src, alt: p.nome + ', foto ' + (i + 1), loading: i < 4 ? 'eager' : 'lazy', decoding: 'async' });
+      const bt = h('button', { class: 'quadro' + (i === 0 ? ' capa' : ''), type: 'button', 'aria-label': 'Ampliar a foto ' + (i + 1), onclick: () => { fotosAtuais = fotos; visorQual = qual || 'regiao'; abrirVisor(i); } }, img);
+      img.addEventListener('error', () => {
+        if (/maxres/.test(img.src) && !img.dataset.tentou) { img.dataset.tentou = '1'; img.src = menorYT(img.src); } else bt.remove();
+      });
       return bt;
     }));
   }
@@ -646,6 +695,8 @@
     const prox = irmaos[(i + 1) % irmaos.length];
     const q = encodeURIComponent(p.tipo === 'hotel' ? p.nome : p.nome + ', ' + p.onde);
     const alvoFotos = h('div', { class: 'alvo-fotos' });
+    const doHotel = p.tipo === 'hotel' ? fotosHotel(p) : [];
+    const temFotosHotel = p.tipo === 'hotel' && (p.fotosHotel || []).length > 0;
     const links = [
       h('a', { href: 'https://www.google.com/maps/search/?api=1&query=' + q, target: '_blank', rel: 'noopener' }, 'Google Maps'),
       h('a', { href: 'https://www.google.com/search?tbm=isch&q=' + q, target: '_blank', rel: 'noopener' }, 'Mais fotos'),
@@ -659,8 +710,12 @@
         h('h1', { tabindex: '-1' }, p.nome),
         selos(p)),
       p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube')) : null,
+      temFotosHotel ? h('section', { class: 'fotos-hotel' },
+        h('p', { class: 'rot galeria-rot' }, 'fotos do hotel'),
+        h('div', { class: 'alvo-hotel' }, galeria(p, doHotel, 'hotel')),
+        h('p', { class: 'credito-hotel' }, 'Quadros dos vídeos de tour e fotos de hóspedes com licença livre. Toque numa foto para ver quem fez.')) : null,
       p.review ? videoYT(p.review, 'Review de ' + p.nome, 'Review: ' + (p.reviewDe || 'YouTube')) : null,
-      p.tipo === 'hotel' && (p.video || p.review)
+      p.tipo === 'hotel' && (p.video || p.review || temFotosHotel)
         ? h('details', { class: 'fotos-regiao' }, h('summary', { class: 'rot' }, 'fotos livres da região, não do hotel'), alvoFotos)
         : [p.tipo === 'hotel' ? h('p', { class: 'rot galeria-rot' }, 'fotos livres da região, não do hotel') : null, alvoFotos],
       h('div', { class: 'lugar-corpo' },
@@ -683,12 +738,20 @@
         h('a', { href: '#/lugar/' + ant.id }, ic('ant'), ant.curto || ant.nome),
         h('a', { href: '#/lugar/' + prox.id }, prox.curto || prox.nome, ic('prox'))) : null));
     encherGaleria(p, alvoFotos);
+    if (temFotosHotel && (p.fotosHotel || []).some((x) => x.cm)) {
+      resolverHotel(p).then((ok) => {
+        const alvoH = $('#v-lugar .alvo-hotel');
+        if (ok && lugarAtual === p && alvoH) alvoH.replaceChildren(galeria(p, fotosHotel(p), 'hotel'));
+      }).catch(() => {});
+    }
     document.title = p.nome + ' · Atlas de Paisagens';
     return true;
   }
 
   /* ---------- visor de fotos ---------- */
   const V = { el: $('#visor'), img: $('#visor-img'), i: 0 };
+  let visorQual = 'regiao';
+  V.img.addEventListener('error', () => { if (/maxres/.test(V.img.src)) V.img.src = menorYT(V.img.src); });
   function mostrarVisor(i) {
     const n = fotosAtuais.length;
     if (!n) { V.el.close(); return; }
@@ -705,8 +768,16 @@
   }
   function abrirVisor(i) { mostrarVisor(i); if (!V.el.open) V.el.showModal(); }
   function regaleria() {
+    if (!lugarAtual) return;
+    if (visorQual === 'hotel') {
+      const alvoH = $('#v-lugar .alvo-hotel');
+      fotosAtuais = fotosHotel(lugarAtual);
+      if (alvoH) alvoH.replaceChildren(galeria(lugarAtual, fotosAtuais, 'hotel'));
+      recapar(lugarAtual);
+      return;
+    }
     const alvo = $('#v-lugar .alvo-fotos');
-    if (alvo && lugarAtual) { alvo.replaceChildren(galeria(lugarAtual, visiveis(lugarAtual, doCacheLugar(lugarAtual) || fotosAtuais))); }
+    if (alvo) { alvo.replaceChildren(galeria(lugarAtual, visiveis(lugarAtual, doCacheLugar(lugarAtual) || fotosAtuais))); }
   }
   const doCacheLugar = (p) => doCache(p.id + '|' + (p.busca || []).join('/') + '|' + (p.fotos || []).join('/'));
   $('#visor-fechar').addEventListener('click', () => V.el.close());
@@ -747,8 +818,8 @@
     const grupos = [
       ['Ritz-Carlton Reserve', 'Os Reserve abertos hoje, os mais raros da marca.', (p) => p.marca === 'Ritz-Carlton Reserve'],
       ['Ritz-Carlton', 'Os Ritz-Carlton que combinam com os seus climas, incluindo o de Hong Kong, que você viu.', (p) => p.marca === 'Ritz-Carlton' && !p.barco],
-      ['Do mesmo naipe', 'Sugestões minhas com review do Ryan Walker, para você assistir e julgar. Os que te pegarem ficam; os outros saem.', (p) => p.tipo === 'hotel' && p.sugerido],
-      ['Outros resorts', 'Os que entraram pelos climas: o Four Seasons Papagayo, que você viu, o Atlantis, os vizinhos dele e o Soneva Jani.', (p) => p.tipo === 'hotel' && !/^Ritz-Carlton/.test(p.marca || '') && !p.sugerido && !p.barco],
+      ['Do mesmo naipe', 'Sugestões minhas, cada uma com vídeo para você assistir e julgar, incluindo as dos climas do Mega. Os que te pegarem ficam; os outros saem.', (p) => p.tipo === 'hotel' && p.sugerido],
+      ['Outros resorts', 'Os que entraram pelos climas: o Four Seasons Papagayo, que você viu, os dois Atlantis (o de Dubai tem o Cloud 22), os vizinhos e o Soneva Jani.', (p) => p.tipo === 'hotel' && !/^Ritz-Carlton/.test(p.marca || '') && !p.sugerido && !p.barco],
       ['No mar', 'Os iates das marcas de hotel: o Four Seasons I, que aparece na sua propaganda, e os da Ritz-Carlton.', (p) => p.barco]
     ];
     grupos.forEach(([titulo, sub, filtroH]) => {

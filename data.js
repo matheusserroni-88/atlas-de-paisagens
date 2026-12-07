@@ -311,7 +311,53 @@ window.ATLAS = {
     "Maldives water villas"
    ],
    "video": "P2eKSeWyfvE",
-   "videoDe": "The Luxury Travel Expert, tour em 4K"
+   "videoDe": "The Luxury Travel Expert, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "P2eKSeWyfvE/maxres1",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "V5nCjOzW5Fg/maxres1",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "P2eKSeWyfvE/maxres2",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "P2eKSeWyfvE/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "nvWbVHwBXGs/maxres1",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "nvWbVHwBXGs/maxres2",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "nvWbVHwBXGs/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "xLtX4hW6WFw/maxres2",
+     "de": "Dreamy Travels"
+    },
+    {
+     "yt": "gtINZ0BsuhI/maxres1",
+     "de": "Alang Ylang 알랑일랑"
+    },
+    {
+     "yt": "gtINZ0BsuhI/maxres2",
+     "de": "Alang Ylang 알랑일랑"
+    },
+    {
+     "yt": "nvWbVHwBXGs/maxresdefault",
+     "de": "Luxury Travel Expert"
+    }
+   ]
   },
   {
    "id": "cabo-sao-vicente",
@@ -656,7 +702,8 @@ window.ATLAS = {
    "nota": null,
    "busca": [
     "Bainbridge Island forest",
-    "Bainbridge Island"
+    "Bainbridge Island",
+    "Puget Sound Olympic Mountains"
    ]
   },
   {
@@ -673,7 +720,11 @@ window.ATLAS = {
    "nota": null,
    "busca": [
     "Mercer Island Lake Washington",
-    "Pioneer Park Mercer Island"
+    "Lake Washington Mount Rainier"
+   ],
+   "fotos": [
+    "File:Aerial photo of Mercer Island, Washington.jpg",
+    "File:Mercer Island from Golf Club.JPG"
    ]
   },
   {
@@ -723,26 +774,43 @@ window.ATLAS = {
    "lng": -123.93,
    "nota": null,
    "busca": [
-    "Hoh Rainforest",
-    "Hall of Mosses"
-   ]
+    "Hall of Mosses",
+    "Hoh River"
+   ],
+   "fotos": [
+    "File:Hall of Mosses, Hoh Rainforest, Olympic National Park, Washington (2015).jpg",
+    "File:Hoh Rain Forest, Olympic National Park, Washington State, 1992.JPG",
+    "File:Forks WA Hoh National Forest Trail.JPG",
+    "File:Hoh National Rainforest.jpg"
+   ],
+   "evitar": "elk|deer|cervus|wapiti|slug|bird|squirrel|owl|frog"
   },
   {
    "id": "vancouver",
-   "nome": "Vancouver",
+   "nome": "Vancouver e os lagos de montanha",
    "onde": "Canadá",
    "clima": "floresta",
    "tipo": "procurar",
    "wiki": [
-    "Stanley Park",
-    "Vancouver"
+    "Buntzen Lake",
+    "Garibaldi Lake"
    ],
    "lat": 49.3,
    "lng": -123.14,
-   "nota": null,
+   "nota": "Lago verde-escuro com a montanha caindo nele: o Buntzen fica a meia hora da cidade, e o Garibaldi, a uma hora e meia.",
    "busca": [
-    "Stanley Park forest",
-    "Vancouver skyline"
+    "Buntzen Lake",
+    "Garibaldi Lake",
+    "Stanley Park forest"
+   ],
+   "curto": "Vancouver",
+   "fotos": [
+    "File:Buntzen Lake Port Moody.jpg",
+    "File:Garibaldi Lake seen from Panorama Ridge.jpg",
+    "File:Buntzen Lake as seen from swimming area..jpg",
+    "File:Mount Garibaldi and the lake - Flickr - VinceTraveller.jpg",
+    "File:Buntzen Lake Recreation Area, Anmore, Canada (Unsplash).jpg",
+    "File:Garibaldi Lake BC.jpg"
    ]
   },
   {
@@ -750,18 +818,24 @@ window.ATLAS = {
    "nome": "Sonora Resort",
    "onde": "British Columbia, Canadá",
    "clima": "floresta",
-   "tipo": "procurar",
+   "tipo": "hotel",
    "wiki": [
     "Sonora Island",
     "Discovery Islands"
    ],
    "lat": 50.37,
    "lng": -125.23,
-   "nota": null,
+   "nota": "Não é floresta à parte: é um resort de luxo isolado numa ilha da Colúmbia Britânica, só de barco ou hidroavião, no meio da mata e dos canais.",
    "busca": [
-    "Sonora Island British Columbia",
+    "Sonora Island",
     "Discovery Islands British Columbia"
-   ]
+   ],
+   "marca": "Relais & Châteaux",
+   "curto": "Sonora Resort",
+   "sugerido": true,
+   "video": "xgEZ_TrQTQs",
+   "videoDe": "tour completo em 4K",
+   "site": "https://www.sonoraresort.com"
   },
   {
    "id": "glacier",
@@ -1130,7 +1204,21 @@ window.ATLAS = {
    "videoDe": "tour em 4K, de bicicleta pelo resort",
    "review": "WMmbg73rHEM",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "tdh9JIf_Yjg/maxresdefault"
+   "capaYT": "tdh9JIf_Yjg/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "hjwVG852_cY/maxres1",
+     "de": "ABM Travel Group"
+    },
+    {
+     "yt": "E7QMB5BLq2Y/maxres2",
+     "de": "Travelbinger"
+    },
+    {
+     "yt": "hjwVG852_cY/maxres2",
+     "de": "ABM Travel Group"
+    }
+   ]
   },
   {
    "id": "h-mandapa",
@@ -1152,7 +1240,13 @@ window.ATLAS = {
     "Ayung River"
    ],
    "video": "TBISNcZIlL0",
-   "videoDe": "tour no YouTube"
+   "videoDe": "tour no YouTube",
+   "fotosHotel": [
+    {
+     "yt": "QSkz2AwdmNo/maxres2",
+     "de": "Luxury Travel Expert"
+    }
+   ]
   },
   {
    "id": "h-phulay",
@@ -1177,7 +1271,17 @@ window.ATLAS = {
    "videoDe": "tour pelo resort",
    "review": "_EN61jKGv60",
    "reviewDe": "review no YouTube",
-   "capaYT": "cs2XSKnXNcc/maxresdefault"
+   "capaYT": "cs2XSKnXNcc/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "jV-kJFYLl78/maxres1",
+     "de": "Travel with Nicola & Isabella"
+    },
+    {
+     "yt": "h3bIKRK-jGM/maxres1",
+     "de": "Hotels Catalogue"
+    }
+   ]
   },
   {
    "id": "h-zadun",
@@ -1201,7 +1305,37 @@ window.ATLAS = {
    "videoDe": "tour em 4K",
    "review": "8lRH0o0ubX8",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "O_pnj4yNCE8/maxresdefault"
+   "capaYT": "O_pnj4yNCE8/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "AFoN1eVtV2U/maxres1",
+     "de": "Davelog"
+    },
+    {
+     "yt": "O_pnj4yNCE8/maxres2",
+     "de": "The Suite View"
+    },
+    {
+     "yt": "O_pnj4yNCE8/maxres1",
+     "de": "The Suite View"
+    },
+    {
+     "yt": "O_pnj4yNCE8/maxres3",
+     "de": "The Suite View"
+    },
+    {
+     "yt": "AFoN1eVtV2U/maxres2",
+     "de": "Davelog"
+    },
+    {
+     "yt": "AFoN1eVtV2U/maxres3",
+     "de": "Davelog"
+    },
+    {
+     "yt": "sicev550_w8/maxres1",
+     "de": "Tia from Bmore"
+    }
+   ]
   },
   {
    "id": "h-niseko",
@@ -1226,7 +1360,33 @@ window.ATLAS = {
    "videoDe": "tour pelo hotel",
    "review": "219sLCGw5FQ",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "dNqDs81F22A/maxresdefault"
+   "capaYT": "dNqDs81F22A/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "545fgiNr0_k/maxres3",
+     "de": "米飯在日本"
+    },
+    {
+     "yt": "1hpwp_kQQXM/maxres3",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "545fgiNr0_k/maxres1",
+     "de": "米飯在日本"
+    },
+    {
+     "yt": "f0Pbx_tsqq0/maxresdefault",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "1hpwp_kQQXM/maxres1",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "f0Pbx_tsqq0/maxres2",
+     "de": "PrivateUpgrades"
+    }
+   ]
   },
   {
    "id": "h-nujuma",
@@ -1248,7 +1408,29 @@ window.ATLAS = {
     "Red Sea Global"
    ],
    "video": "TPVKKFub03A",
-   "videoDe": "tour em 4K no YouTube"
+   "videoDe": "tour em 4K no YouTube",
+   "fotosHotel": [
+    {
+     "yt": "v9JP5pfDj8o/maxres1",
+     "de": "Hotels In – Luxury Travel"
+    },
+    {
+     "yt": "cWUfKqATbSg/maxres1",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "TPVKKFub03A/maxres3",
+     "de": "ST Travel"
+    },
+    {
+     "yt": "cWUfKqATbSg/maxres2",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "cWUfKqATbSg/maxres3",
+     "de": "PrivateUpgrades"
+    }
+   ]
   },
   {
    "id": "h-siari",
@@ -1268,6 +1450,34 @@ window.ATLAS = {
    "busca": [
     "Riviera Nayarit beach",
     "La Peñita de Jaltemba"
+   ],
+   "video": "8Wjnge5zstE",
+   "videoDe": "GSC World Travel, tour exclusivo",
+   "fotosHotel": [
+    {
+     "yt": "HZ4eZBQpsgo/maxres3",
+     "de": "Travel With Hema"
+    },
+    {
+     "yt": "HZ4eZBQpsgo/maxres1",
+     "de": "Travel With Hema"
+    },
+    {
+     "yt": "8Wjnge5zstE/maxres3",
+     "de": "GSC World Travel"
+    },
+    {
+     "yt": "HZ4eZBQpsgo/maxres2",
+     "de": "Travel With Hema"
+    },
+    {
+     "yt": "1CcY1tsjMA8/maxres2",
+     "de": "GSC World Travel"
+    },
+    {
+     "yt": "1CcY1tsjMA8/maxres3",
+     "de": "GSC World Travel"
+    }
    ]
   },
   {
@@ -1293,7 +1503,21 @@ window.ATLAS = {
    "videoDe": "vídeo do próprio hotel",
    "review": "gjdlIXd1P8g",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "rfg7rG9AhIA/maxres2"
+   "capaYT": "rfg7rG9AhIA/maxres2",
+   "fotosHotel": [
+    {
+     "yt": "rfg7rG9AhIA/maxres2",
+     "de": "GSC World Travel"
+    },
+    {
+     "yt": "40YgmIBu9kI/maxres1",
+     "de": "iago cuesta aguirre"
+    },
+    {
+     "yt": "ogHyDWjm95c/maxres3",
+     "de": "Doc Travels"
+    }
+   ]
   },
   {
    "id": "h-samui",
@@ -1312,6 +1536,34 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Koh Samui",
     "Choeng Mon beach"
+   ],
+   "video": "Je9vH3opxyY",
+   "videoDe": "Luxury Travel Journeys, tour",
+   "fotosHotel": [
+    {
+     "yt": "Je9vH3opxyY/maxres2",
+     "de": "Luxury Travel Journeys"
+    },
+    {
+     "yt": "E95YPG4K79Q/maxres1",
+     "de": "WorldTravel"
+    },
+    {
+     "yt": "e1MDdQr0-Qk/maxres1",
+     "de": "Japanese Million Miler | Around the World"
+    },
+    {
+     "yt": "e1MDdQr0-Qk/maxres2",
+     "de": "Japanese Million Miler | Around the World"
+    },
+    {
+     "yt": "MoVdflchkUU/maxres1",
+     "de": "Japanese Million Miler | Around the World"
+    },
+    {
+     "yt": "MoVdflchkUU/maxres3",
+     "de": "Japanese Million Miler | Around the World"
+    }
    ]
   },
   {
@@ -1341,7 +1593,21 @@ window.ATLAS = {
    "videoDe": "tour completo em 4K",
    "review": "u3aF5qZGq8E",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "DKOuTdXoDV4/maxres1"
+   "capaYT": "DKOuTdXoDV4/maxres1",
+   "fotosHotel": [
+    {
+     "yt": "RHS-G5KuodI/maxres3",
+     "de": "Luxury Travel Journeys"
+    },
+    {
+     "yt": "wIMzl1J5yPA/maxres1",
+     "de": "The Leading Traveler"
+    },
+    {
+     "yt": "wIMzl1J5yPA/maxres2",
+     "de": "The Leading Traveler"
+    }
+   ]
   },
   {
    "id": "h-maldivas",
@@ -1363,7 +1629,45 @@ window.ATLAS = {
     "North Malé Atoll"
    ],
    "video": "Bf7WOfZ4l5A",
-   "videoDe": "tour completo no YouTube"
+   "videoDe": "tour completo no YouTube",
+   "fotosHotel": [
+    {
+     "yt": "Bf7WOfZ4l5A/maxres3",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "nu7mA9nP9p0/maxres1",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "yt": "nu7mA9nP9p0/maxres2",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "yt": "9u-caIDEbq8/maxres1",
+     "de": "Joel Newell"
+    },
+    {
+     "yt": "nu7mA9nP9p0/maxres3",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "yt": "NaYAspQaI9E/maxresdefault",
+     "de": "Tropical Hideaways"
+    },
+    {
+     "yt": "NaYAspQaI9E/maxres1",
+     "de": "Tropical Hideaways"
+    },
+    {
+     "yt": "1C9Pf_sm04E/maxres2",
+     "de": "Private Island Resorts"
+    },
+    {
+     "yt": "NaYAspQaI9E/maxres2",
+     "de": "Tropical Hideaways"
+    }
+   ]
   },
   {
    "id": "h-nikko",
@@ -1383,6 +1687,32 @@ window.ATLAS = {
    "busca": [
     "Lake Chuzenji autumn",
     "Ritz-Carlton Nikko"
+   ],
+   "video": "ZdKaQvHBQzo",
+   "videoDe": "Arthur's Luxury Escape, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "Dbe_6CmEFbw/maxres1",
+     "de": "Travel Lover♡Anna"
+    },
+    {
+     "yt": "ZdKaQvHBQzo/maxres1",
+     "de": "Arthur's Luxury Escape"
+    },
+    {
+     "yt": "ZdKaQvHBQzo/maxres2",
+     "de": "Arthur's Luxury Escape"
+    },
+    {
+     "cm": "File:The Ritz-Carlton, Nikko.jpg",
+     "autor": "Syced",
+     "lic": "CC0"
+    },
+    {
+     "cm": "File:Entrance of THE RITZ-CARLTON, NIKKO 2020.jpg",
+     "autor": "Miyuki Meinaka",
+     "lic": "CC BY-SA 4.0"
+    }
    ]
   },
   {
@@ -1403,6 +1733,22 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Kyoto",
     "Kamo River Kyoto night"
+   ],
+   "video": "4XiI3lPmu5E",
+   "videoDe": "Luxury Travel Expert, tour completo",
+   "fotosHotel": [
+    {
+     "yt": "vAUvVVEyvnU/maxres2",
+     "de": "Hotels Catalogue"
+    },
+    {
+     "yt": "vAUvVVEyvnU/maxres1",
+     "de": "Hotels Catalogue"
+    },
+    {
+     "yt": "vAUvVVEyvnU/maxres3",
+     "de": "Hotels Catalogue"
+    }
    ]
   },
   {
@@ -1423,6 +1769,14 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Okinawa",
     "Okinawa beach"
+   ],
+   "video": "Fhvoy8v24tY",
+   "videoDe": "Need For Break, tour completo",
+   "fotosHotel": [
+    {
+     "yt": "EOUfKhLW_MI/maxres3",
+     "de": "Oli’s Venture"
+    }
    ]
   },
   {
@@ -1442,6 +1796,54 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Bali",
     "Nusa Dua beach"
+   ],
+   "video": "_MKfbf_e63I",
+   "videoDe": "Luxury Travel Host, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "s6fxnxH5Yos/maxres3",
+     "de": "THE ART OF TRANSITION PODCAST"
+    },
+    {
+     "yt": "qOcO2tb8Urw/maxres3",
+     "de": "Santorini Dave"
+    },
+    {
+     "yt": "qOcO2tb8Urw/maxres2",
+     "de": "Santorini Dave"
+    },
+    {
+     "yt": "EvvlPYAx0gY/maxres3",
+     "de": "Nick Spencer"
+    },
+    {
+     "yt": "EvvlPYAx0gY/maxres1",
+     "de": "Nick Spencer"
+    },
+    {
+     "yt": "EvvlPYAx0gY/maxres2",
+     "de": "Nick Spencer"
+    },
+    {
+     "yt": "EvvlPYAx0gY/maxresdefault",
+     "de": "Nick Spencer"
+    },
+    {
+     "yt": "t5sfRmiBOtg/maxres2",
+     "de": "Living in Paradise"
+    },
+    {
+     "yt": "t5sfRmiBOtg/maxres3",
+     "de": "Living in Paradise"
+    },
+    {
+     "yt": "g6bozu2KMyc/maxres3",
+     "de": "CITRA WORLDWIDE OFFICIAL"
+    },
+    {
+     "yt": "hR-SXQ82srM/maxres2",
+     "de": "Wander Savvy"
+    }
    ]
   },
   {
@@ -1462,6 +1864,30 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Kapalua",
     "Kapalua Bay"
+   ],
+   "video": "2vDftYkQzxY",
+   "videoDe": "The Tranquil Traveller, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "2vDftYkQzxY/maxres2",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "2vDftYkQzxY/maxres1",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "2vDftYkQzxY/maxres3",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "yxVQK83jKmo/maxres2",
+     "de": "Journey With Ris"
+    },
+    {
+     "yt": "yxVQK83jKmo/maxres3",
+     "de": "Journey With Ris"
+    }
    ]
   },
   {
@@ -1481,7 +1907,10 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Laguna Niguel",
     "Dana Point sunset"
-   ]
+   ],
+   "video": "cVV5w_TLWNs",
+   "videoDe": "JICKS TV, tour",
+   "fotosHotel": []
   },
   {
    "id": "h-bacara",
@@ -1500,7 +1929,10 @@ window.ATLAS = {
    "busca": [
     "Bacara Resort",
     "Santa Barbara coast sunset"
-   ]
+   ],
+   "video": "l3J84PpxktM",
+   "videoDe": "Mandy Roams, tour",
+   "fotosHotel": []
   },
   {
    "id": "h-cayman",
@@ -1520,6 +1952,18 @@ window.ATLAS = {
    "busca": [
     "Ritz-Carlton Grand Cayman",
     "Seven Mile Beach Grand Cayman"
+   ],
+   "video": "jtQKfUeWXWM",
+   "videoDe": "Ben Hedges, tour",
+   "fotosHotel": [
+    {
+     "yt": "xCWsZGXaDQ0/maxres3",
+     "de": "Vacationsgram"
+    },
+    {
+     "yt": "_gaPzABqR0Q/maxres3",
+     "de": "Caribbean Journal"
+    }
    ]
   },
   {
@@ -1536,7 +1980,15 @@ window.ATLAS = {
    "nota": "A cidade no meio das coníferas, com o Rainier no fundo. Você sentiu falta dela aqui.",
    "busca": [
     "Seattle skyline Mount Rainier",
-    "Seattle skyline"
+    "Puget Sound Olympic Mountains"
+   ],
+   "fotos": [
+    "File:Kerry Park view of Seattle, Mt Rainier (28356722347).jpg",
+    "File:MV Suquamish, Mount Rainier, and the Seattle skyline.jpg",
+    "File:Seattle Skyline Kerry Park.jpg",
+    "File:MV Puyallup and the Olympics at dusk 01.jpg",
+    "File:Golden Gardens 2014-03-22 03 (13366176775).jpg",
+    "File:Rainier over Seattle (17951463983).jpg"
    ]
   },
   {
@@ -1560,7 +2012,25 @@ window.ATLAS = {
    ],
    "video": "xg25AtmRO7A",
    "videoDe": "tour pelo resort inteiro",
-   "capaYT": "xg25AtmRO7A/maxresdefault"
+   "capaYT": "xg25AtmRO7A/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "0KYwEYo9Hs0/maxres1",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "0KYwEYo9Hs0/maxres2",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "xg25AtmRO7A/maxres2",
+     "de": "ST Travel"
+    },
+    {
+     "yt": "0KYwEYo9Hs0/maxres3",
+     "de": "Jet Set DNA"
+    }
+   ]
   },
   {
    "id": "baha-mar",
@@ -1579,6 +2049,34 @@ window.ATLAS = {
    "busca": [
     "Baha Mar",
     "Cable Beach Nassau"
+   ],
+   "video": "dHg2n7OlhfA",
+   "videoDe": "Golden Dusk Photography, imagens em 4K",
+   "fotosHotel": [
+    {
+     "yt": "cgLknluiEi4/maxres1",
+     "de": "Polaris (Bahamas) Surveying"
+    },
+    {
+     "yt": "cgLknluiEi4/maxres2",
+     "de": "Polaris (Bahamas) Surveying"
+    },
+    {
+     "yt": "cgLknluiEi4/maxres3",
+     "de": "Polaris (Bahamas) Surveying"
+    },
+    {
+     "yt": "BqobwyAZ8y4/maxres1",
+     "de": "TimeFlies Travel Videos"
+    },
+    {
+     "yt": "dHg2n7OlhfA/maxres2",
+     "de": "Golden Dusk Photography"
+    },
+    {
+     "yt": "BqobwyAZ8y4/maxres2",
+     "de": "TimeFlies Travel Videos"
+    }
    ]
   },
   {
@@ -1598,6 +2096,26 @@ window.ATLAS = {
    "busca": [
     "Grand Wailea",
     "Wailea Maui"
+   ],
+   "video": "aIxoHcs15dk",
+   "videoDe": "Journey With Ris, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "XfaiTVT7UFU/maxres3",
+     "de": "Grand Wailea"
+    },
+    {
+     "yt": "aIxoHcs15dk/maxres1",
+     "de": "Journey With Ris"
+    },
+    {
+     "yt": "XfaiTVT7UFU/maxres1",
+     "de": "Grand Wailea"
+    },
+    {
+     "yt": "vNCSrqgo-Ds/maxres2",
+     "de": "Travel Eaz"
+    }
    ]
   },
   {
@@ -2004,7 +2522,47 @@ window.ATLAS = {
    },
    "review": "DrArY_Tv4k0",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "DrArY_Tv4k0/maxresdefault"
+   "capaYT": "DrArY_Tv4k0/maxresdefault",
+   "video": "yDrbP21dJkc",
+   "videoDe": "Luxury Travel Expert, tour completo",
+   "fotosHotel": [
+    {
+     "yt": "z60lvveRtBo/maxres3",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "z60lvveRtBo/maxres1",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "k0vqu8SLU2U/maxresdefault",
+     "de": "Ultimate Jet Vacations"
+    },
+    {
+     "yt": "k0vqu8SLU2U/maxres2",
+     "de": "Ultimate Jet Vacations"
+    },
+    {
+     "yt": "tcVRvZ1oQR8/maxres1",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "tcVRvZ1oQR8/maxres2",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "k0vqu8SLU2U/maxres1",
+     "de": "Ultimate Jet Vacations"
+    },
+    {
+     "yt": "k0vqu8SLU2U/maxres3",
+     "de": "Ultimate Jet Vacations"
+    },
+    {
+     "yt": "tcVRvZ1oQR8/maxres3",
+     "de": "Ortolian Travel"
+    }
+   ]
   },
   {
    "id": "h-hongkong",
@@ -2029,7 +2587,23 @@ window.ATLAS = {
    },
    "review": "M6zUmF18B6g",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaFoto": true
+   "capaFoto": true,
+   "video": "TBMbEd3k-gM",
+   "videoDe": "ST Travel, tour completo",
+   "fotosHotel": [
+    {
+     "yt": "n953pGl1J4M/maxres2",
+     "de": "The Tranquil Traveller"
+    },
+    {
+     "yt": "Vv8uGmTbPD8/maxres1",
+     "de": "Luxury Travel Experiences"
+    },
+    {
+     "yt": "Vv8uGmTbPD8/maxres2",
+     "de": "Luxury Travel Experiences"
+    }
+   ]
   },
   {
    "id": "rosewood-mayakoba",
@@ -2052,7 +2626,21 @@ window.ATLAS = {
    "videoDe": "tour pelo resort",
    "review": "CtnI9dVEqgg",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "HA2Dfq-Rttg/maxresdefault"
+   "capaYT": "HA2Dfq-Rttg/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "pvSE7Gpt0Fg/maxres1",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "pvSE7Gpt0Fg/maxres3",
+     "de": "Ortolian Travel"
+    },
+    {
+     "yt": "Fsws7y66P6M/maxres1",
+     "de": "Laura & Nicolas"
+    }
+   ]
   },
   {
    "id": "fs-anguilla",
@@ -2075,7 +2663,13 @@ window.ATLAS = {
    "videoDe": "The Luxury Travel Expert, tour completo",
    "review": "GNrrcVBGV7k",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "y5qOhS193aY/maxresdefault"
+   "capaYT": "y5qOhS193aY/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "hyiXX4D9xGw/maxres2",
+     "de": "The Leading Traveler"
+    }
+   ]
   },
   {
    "id": "fs-lanai",
@@ -2096,7 +2690,19 @@ window.ATLAS = {
    ],
    "review": "K6uhrj-kSJI",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "K6uhrj-kSJI/maxresdefault"
+   "capaYT": "K6uhrj-kSJI/maxresdefault",
+   "video": "dwFEVkFOrV4",
+   "videoDe": "Luxury Travel Expert, tour",
+   "fotosHotel": [
+    {
+     "yt": "OgJAwnzElqY/maxres2",
+     "de": "360 Productions"
+    },
+    {
+     "yt": "dwFEVkFOrV4/maxres2",
+     "de": "Luxury Travel Expert"
+    }
+   ]
   },
   {
    "id": "wa-pedregal",
@@ -2117,7 +2723,39 @@ window.ATLAS = {
    ],
    "review": "mdwNfkGWW9Y",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaFoto": true
+   "capaFoto": true,
+   "video": "hx8STCK21Hc",
+   "videoDe": "Jet Set DNA, tour completo",
+   "fotosHotel": [
+    {
+     "yt": "jZ_A3EPB5no/maxres1",
+     "de": "Jared Guynes"
+    },
+    {
+     "yt": "YC6GhlEUOJE/maxres3",
+     "de": "Picture the Magic"
+    },
+    {
+     "yt": "pkY6zwy_Cf8/maxres1",
+     "de": "Details in Luxury"
+    },
+    {
+     "yt": "hx8STCK21Hc/maxres2",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "YC6GhlEUOJE/maxres1",
+     "de": "Picture the Magic"
+    },
+    {
+     "yt": "jZ_A3EPB5no/maxres2",
+     "de": "Jared Guynes"
+    },
+    {
+     "yt": "jZ_A3EPB5no/maxres3",
+     "de": "Jared Guynes"
+    }
+   ]
   },
   {
    "id": "oo-moonlight",
@@ -2138,7 +2776,31 @@ window.ATLAS = {
    ],
    "review": "hL1LLZ2Z-as",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaFoto": true
+   "capaFoto": true,
+   "video": "pWVtV4gl5WE",
+   "videoDe": "One&Only, filme do hotel",
+   "fotosHotel": [
+    {
+     "yt": "98iNxViB8I4/maxres1",
+     "de": "The Commercial Project"
+    },
+    {
+     "yt": "pWVtV4gl5WE/maxres3",
+     "de": "One&Only Resorts and Private Homes"
+    },
+    {
+     "yt": "98iNxViB8I4/maxres2",
+     "de": "The Commercial Project"
+    },
+    {
+     "yt": "M43Q921KM7E/maxres1",
+     "de": "One&Only Resorts and Private Homes"
+    },
+    {
+     "yt": "M43Q921KM7E/maxres2",
+     "de": "One&Only Resorts and Private Homes"
+    }
+   ]
   },
   {
    "id": "aman-tokyo",
@@ -2159,7 +2821,31 @@ window.ATLAS = {
    ],
    "review": "7gFf_X0xGuc",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaFoto": true
+   "capaFoto": true,
+   "video": "T5y-WFBsnsA",
+   "videoDe": "Luxefarer, tour em 4K",
+   "fotosHotel": [
+    {
+     "yt": "Tkk1wopTqN8/maxresdefault",
+     "de": "Luxury POV"
+    },
+    {
+     "yt": "vff8Qymo-cA/maxresdefault",
+     "de": "Solo Travel Journal"
+    },
+    {
+     "yt": "Tkk1wopTqN8/maxres3",
+     "de": "Luxury POV"
+    },
+    {
+     "yt": "GRqe0Ifaq1k/maxres1",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "90FhvO1AvT8/maxres1",
+     "de": "Aman - Resorts, Hotels & Residences"
+    }
+   ]
   },
   {
    "id": "aulani",
@@ -2182,7 +2868,29 @@ window.ATLAS = {
    "videoDe": "tour a pé em 4K",
    "review": "rqQfglUDqqI",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "qS9Ajl3PHhQ/maxres2"
+   "capaYT": "qS9Ajl3PHhQ/maxres2",
+   "fotosHotel": [
+    {
+     "yt": "2ZNKxLyzb1Q/maxres1",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "2ZNKxLyzb1Q/maxres2",
+     "de": "Jet Set DNA"
+    },
+    {
+     "yt": "lkzuCa3Sj6s/maxres3",
+     "de": "Wind Walk Travel Videos ʬ"
+    },
+    {
+     "yt": "qS9Ajl3PHhQ/maxres2",
+     "de": "Exploration To Go"
+    },
+    {
+     "yt": "lkzuCa3Sj6s/maxres2",
+     "de": "Wind Walk Travel Videos ʬ"
+    }
+   ]
   },
   {
    "id": "fs-yacht",
@@ -2205,7 +2913,29 @@ window.ATLAS = {
    "videoDe": "o Four Seasons I chegando em Split",
    "review": "7yRwznmw3Qc",
    "reviewDe": "Ryan Walker, review com nota de 0 a 50",
-   "capaYT": "cFhSnspSfhs/maxresdefault"
+   "capaYT": "cFhSnspSfhs/maxresdefault",
+   "fotosHotel": [
+    {
+     "yt": "cFhSnspSfhs/maxres1",
+     "de": "Mali Sokol"
+    },
+    {
+     "yt": "cFhSnspSfhs/maxres2",
+     "de": "Mali Sokol"
+    },
+    {
+     "yt": "cFhSnspSfhs/maxres3",
+     "de": "Mali Sokol"
+    },
+    {
+     "yt": "b0vMABzSoz8/maxres2",
+     "de": "Jason and Heidi's Popular Cruising"
+    },
+    {
+     "yt": "b0vMABzSoz8/maxres3",
+     "de": "Jason and Heidi's Popular Cruising"
+    }
+   ]
   },
   {
    "id": "rc-yacht",
@@ -2224,7 +2954,502 @@ window.ATLAS = {
    "busca": [
     "Evrima yacht",
     "superyacht Mediterranean"
+   ],
+   "video": "72TSot_3lKw",
+   "videoDe": "The Maxwells Travel, tour completo do Evrima",
+   "fotosHotel": [
+    {
+     "yt": "jgCS8F_cft0/maxres1",
+     "de": "Jackson Jetsetting"
+    },
+    {
+     "yt": "72TSot_3lKw/maxres3",
+     "de": "The Maxwells Travel"
+    }
    ]
+  },
+  {
+   "id": "chevre-dor",
+   "nome": "Château de la Chèvre d'Or",
+   "curto": "Chèvre d'Or",
+   "onde": "Èze, Côte d'Azur, França",
+   "clima": "conto",
+   "tipo": "hotel",
+   "marca": "Relais & Châteaux",
+   "sugerido": true,
+   "lat": 43.7277,
+   "lng": 7.3616,
+   "nota": "Um vilarejo medieval inteiro pendurado num penhasco sobre o Mediterrâneo; o hotel ocupa as casas de pedra lá de cima.",
+   "busca": [
+    "Èze village",
+    "Èze Côte d'Azur"
+   ],
+   "video": "qdK_N0YRO2g",
+   "videoDe": "Wildluxe, tour curto",
+   "site": "https://www.chevredor.com",
+   "fotosHotel": [
+    {
+     "yt": "qdK_N0YRO2g/maxres3",
+     "de": "Wildluxe Luxury Travel Show"
+    },
+    {
+     "yt": "lilwSMRnsf4/maxres3",
+     "de": "Andrew's Adventures"
+    },
+    {
+     "yt": "ORm1l5Bd4Ls/maxres2",
+     "de": "CHÂTEAU DE LA CHÈVRE D'OR"
+    }
+   ]
+  },
+  {
+   "id": "ashford-castle",
+   "nome": "Ashford Castle",
+   "onde": "Cong, County Mayo, Irlanda",
+   "clima": "conto",
+   "tipo": "hotel",
+   "marca": "Red Carnation",
+   "sugerido": true,
+   "lat": 53.5376,
+   "lng": -9.2847,
+   "nota": "Castelo de verdade, do século XIII, na beira do Lough Corrib, com bosque, falcoaria e ovelha no pasto em volta.",
+   "busca": [
+    "Ashford Castle",
+    "Lough Corrib"
+   ],
+   "video": "mT8xYsN1S7Y",
+   "videoDe": "BBC, Amazing Hotels",
+   "site": "https://ashfordcastle.com",
+   "fotosHotel": [
+    {
+     "yt": "EHnZwErefeQ/maxres1",
+     "de": "The Luxe Reviewer"
+    },
+    {
+     "yt": "-a_6Pn9jTKI/maxres1",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "-a_6Pn9jTKI/maxres3",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "mT8xYsN1S7Y/maxres3",
+     "de": "BBC"
+    }
+   ]
+  },
+  {
+   "id": "retreat-blue-lagoon",
+   "nome": "The Retreat at Blue Lagoon",
+   "curto": "The Retreat",
+   "onde": "Grindavík, Islândia",
+   "clima": "planeta",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 63.8804,
+   "lng": -22.4495,
+   "nota": "Suítes de concreto e vidro enterradas no campo de lava, com a lagoa azul-leitosa passando na porta. A península teve várias erupções desde 2023: vale conferir se está aberto antes de planejar.",
+   "busca": [
+    "Blue Lagoon Iceland",
+    "Reykjanes lava field"
+   ],
+   "video": "GlhIF2UzVTY",
+   "videoDe": "Dezeen, a arquitetura",
+   "site": "https://www.bluelagoon.com",
+   "fotosHotel": [
+    {
+     "yt": "VPHtz6ehIfA/maxres1",
+     "de": "Blue Lagoon Iceland"
+    },
+    {
+     "yt": "VPHtz6ehIfA/maxres2",
+     "de": "Blue Lagoon Iceland"
+    },
+    {
+     "yt": "n0KgMrF7-Wg/maxres1",
+     "de": "TravelSort"
+    },
+    {
+     "yt": "sNYaPkYkooc/maxres3",
+     "de": "The Luxe Voyager"
+    },
+    {
+     "yt": "LAlc2-RISgk/maxres1",
+     "de": "EliteLyfe"
+    }
+   ]
+  },
+  {
+   "id": "amangiri",
+   "nome": "Amangiri",
+   "onde": "Canyon Point, Utah, EUA",
+   "clima": "planeta",
+   "tipo": "hotel",
+   "marca": "Aman",
+   "sugerido": true,
+   "lat": 37.0153,
+   "lng": -111.6125,
+   "nota": "Concreto da cor da rocha, encaixado entre mesas de arenito; a piscina contorna um paredão.",
+   "busca": [
+    "Amangiri",
+    "Lake Powell"
+   ],
+   "video": "CwqFGjAi3sU",
+   "videoDe": "Aman, filme do hotel",
+   "site": "https://www.aman.com/resorts/amangiri",
+   "fotosHotel": [
+    {
+     "yt": "bW8Kx3aEHAw/maxres1",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "CwqFGjAi3sU/maxres2",
+     "de": "Aman - Resorts, Hotels & Residences"
+    },
+    {
+     "yt": "bW8Kx3aEHAw/maxres2",
+     "de": "Luxury Travel Expert"
+    },
+    {
+     "yt": "LPl_7aB7CWs/maxres2",
+     "de": "PrivateUpgrades"
+    }
+   ]
+  },
+  {
+   "id": "juvet",
+   "nome": "Juvet Landscape Hotel",
+   "curto": "Juvet",
+   "onde": "Valldal, Noruega",
+   "clima": "fiordes",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 62.2415,
+   "lng": 7.3036,
+   "nota": "Cabanas de vidro em cima do rio, no meio da mata; é o hotel do filme Ex Machina, perto do Geirangerfjord.",
+   "busca": [
+    "Valldal",
+    "Geirangerfjord"
+   ],
+   "video": "XTHe-2uXZ8k",
+   "videoDe": "tour completo",
+   "site": "https://juvet.com",
+   "fotosHotel": [
+    {
+     "yt": "XTHe-2uXZ8k/maxres2",
+     "de": "Find your stay"
+    },
+    {
+     "yt": "XTHe-2uXZ8k/maxres1",
+     "de": "Find your stay"
+    },
+    {
+     "yt": "Yy7euzTwug0/maxres1",
+     "de": "Jim Rathmell"
+    }
+   ]
+  },
+  {
+   "id": "manshausen",
+   "nome": "Manshausen",
+   "onde": "Steigen, Nordland, Noruega",
+   "clima": "fiordes",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 67.9786,
+   "lng": 15.0583,
+   "nota": "Cabanas de vidro na beira das pedras de uma ilha no Ártico, olhando os picos e o mar escuro.",
+   "busca": [
+    "Steigen Nordland",
+    "Nordland mountains sea"
+   ],
+   "video": "VVgSjxQ1iMM",
+   "videoDe": "The Better Beyond, curto",
+   "site": "https://manshausen.no",
+   "fotosHotel": [
+    {
+     "yt": "tseGnddcvBw/maxres3",
+     "de": "Ousland Polar Explorations"
+    },
+    {
+     "yt": "tseGnddcvBw/maxres1",
+     "de": "Ousland Polar Explorations"
+    },
+    {
+     "yt": "VVgSjxQ1iMM/maxres1",
+     "de": "The Better Beyond"
+    },
+    {
+     "yt": "2HdFj-ZRwzw/maxres3",
+     "de": "Øyvind Gulbrandsen"
+    },
+    {
+     "yt": "2HdFj-ZRwzw/maxres2",
+     "de": "Øyvind Gulbrandsen"
+    }
+   ]
+  },
+  {
+   "id": "hisa-franko",
+   "nome": "Hiša Franko",
+   "onde": "Kobarid, vale do Soča, Eslovênia",
+   "clima": "transparente",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 46.2478,
+   "lng": 13.5527,
+   "nota": "Restaurante três estrelas Michelin da Ana Roš, com quartos, a minutos da água verde-esmeralda do Soča. É menu degustação, do jeito que você gosta.",
+   "busca": [
+    "Kobarid",
+    "Soča valley"
+   ],
+   "video": "Y1zAlju83vc",
+   "videoDe": "Feel Slovenia, a chef Ana Roš",
+   "site": "https://hisafranko.com",
+   "fotosHotel": []
+  },
+  {
+   "id": "castello-del-sole",
+   "nome": "Castello del Sole",
+   "onde": "Ascona, Lago Maggiore, Suíça",
+   "clima": "transparente",
+   "tipo": "hotel",
+   "marca": "Relais & Châteaux",
+   "sugerido": true,
+   "lat": 46.153,
+   "lng": 8.7795,
+   "nota": "Resort na beira do Lago Maggiore, a meia hora do Verzasca, onde a água é tão clara que some.",
+   "busca": [
+    "Ascona Lago Maggiore",
+    "Lago Maggiore"
+   ],
+   "video": "G-9ngaAB_78",
+   "videoDe": "filme do hotel",
+   "site": "https://www.castellodelsole.com",
+   "fotosHotel": [
+    {
+     "yt": "vK3ZMKT5aL8/maxres1",
+     "de": "Castello del Sole Beach Resort & SPA Ascona"
+    },
+    {
+     "yt": "_ep0wl0VmcU/maxres1",
+     "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "woQCnpu3Kkw/maxres1",
+     "de": "Rebecca Recommends"
+    },
+    {
+     "yt": "woQCnpu3Kkw/maxres3",
+     "de": "Rebecca Recommends"
+    },
+    {
+     "yt": "rW871DK9W4M/maxres3",
+     "de": "Grandes Tables Suisses"
+    },
+    {
+     "yt": "rW871DK9W4M/maxres1",
+     "de": "Grandes Tables Suisses"
+    },
+    {
+     "yt": "_6cn-57n734/maxres1",
+     "de": "Le Gourmand – Das Geniesser-Magazin"
+    },
+    {
+     "yt": "_6cn-57n734/maxresdefault",
+     "de": "Le Gourmand – Das Geniesser-Magazin"
+    },
+    {
+     "yt": "woQCnpu3Kkw/maxresdefault",
+     "de": "Rebecca Recommends"
+    }
+   ]
+  },
+  {
+   "id": "atlantis-royal",
+   "nome": "Atlantis The Royal",
+   "onde": "Palm Jumeirah, Dubai",
+   "clima": "americano",
+   "tipo": "hotel",
+   "marca": "Atlantis",
+   "pediu": true,
+   "lat": 25.1386,
+   "lng": 55.1303,
+   "nota": "O Cloud 22 fica aqui: a piscina de borda infinita no 22º andar, olhando a Palm e o mar. É o primo de Dubai do Atlantis onde você ficou, ainda maior.",
+   "busca": [
+    "Atlantis The Royal",
+    "Palm Jumeirah"
+   ],
+   "video": "A8p4t_YuZkU",
+   "videoDe": "Luxury Travel Expert, tour completo (o Cloud 22 começa aos 19 min)",
+   "site": "https://www.atlantis.com/atlantistheroyal"
+  },
+  {
+   "id": "cala-dhort",
+   "nome": "Cala d'Hort e Es Vedrà",
+   "curto": "Cala d'Hort",
+   "onde": "Ibiza, Espanha",
+   "clima": "jantar",
+   "tipo": "voce",
+   "lat": 38.8893,
+   "lng": 1.2228,
+   "nota": "A pedra de Es Vedrà saindo do mar no pôr do sol, vista da mesa dos restaurantes na areia.",
+   "busca": [
+    "Es Vedrà sunset",
+    "Cala d'Hort"
+   ],
+   "wiki": [
+    "Es Vedrà"
+   ]
+  },
+  {
+   "id": "sa-pedrera",
+   "nome": "Sa Pedrera, a \"Atlantis\" de Ibiza",
+   "curto": "Sa Pedrera",
+   "onde": "Ibiza, Espanha",
+   "clima": "planeta",
+   "tipo": "voce",
+   "lat": 38.8735,
+   "lng": 1.2365,
+   "nota": "Pedreira antiga escondida na costa: rocha cortada em blocos e poças de água transparente. A trilha até lá é íngreme.",
+   "busca": [
+    "Sa Pedrera Ibiza",
+    "Atlantis Ibiza"
+   ]
+  },
+  {
+   "id": "cala-salada",
+   "nome": "Cala Salada e Saladeta",
+   "curto": "Cala Salada",
+   "onde": "Ibiza, Espanha",
+   "clima": "transparente",
+   "tipo": "voce",
+   "lat": 39.011,
+   "lng": 1.295,
+   "nota": "Água tão transparente que os barcos parecem flutuar, com pedra e pinheiro em volta.",
+   "busca": [
+    "Cala Salada",
+    "Cala Saladeta"
+   ]
+  },
+  {
+   "id": "cala-comte",
+   "nome": "Cala Comte",
+   "onde": "Ibiza, Espanha",
+   "clima": "transparente",
+   "tipo": "voce",
+   "lat": 38.964,
+   "lng": 1.22,
+   "nota": "Mar raso turquesa entre ilhotas, e um dos pores do sol mais famosos da ilha.",
+   "busca": [
+    "Cala Comte",
+    "Platges de Comte"
+   ]
+  },
+  {
+   "id": "na-xamena",
+   "nome": "Hacienda Na Xamena",
+   "curto": "Na Xamena",
+   "onde": "Ibiza, Espanha",
+   "clima": "jantar",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 39.0836,
+   "lng": 1.4089,
+   "nota": "Pendurado 180 m acima do mar, no norte de Ibiza, com quartos e piscinas em cascata virados para o pôr do sol.",
+   "busca": [
+    "Na Xamena Ibiza",
+    "Ibiza north coast"
+   ],
+   "video": "Ea10vZ_3YjM",
+   "videoDe": "tour completo em 4K",
+   "site": "https://www.hotelhacienda-ibiza.com"
+  },
+  {
+   "id": "imerovigli",
+   "nome": "Imerovigli e Skaros",
+   "curto": "Imerovigli",
+   "onde": "Santorini, Grécia",
+   "clima": "jantar",
+   "tipo": "voce",
+   "lat": 36.433,
+   "lng": 25.4223,
+   "nota": "O ponto mais alto da caldeira: casas brancas na borda do penhasco e a rocha de Skaros entrando no mar.",
+   "busca": [
+    "Imerovigli",
+    "Skaros Rock"
+   ],
+   "wiki": [
+    "Imerovigli"
+   ]
+  },
+  {
+   "id": "canaves-epitome",
+   "nome": "Canaves Oia Epitome",
+   "curto": "Canaves Epitome",
+   "onde": "Oia, Santorini",
+   "clima": "jantar",
+   "tipo": "hotel",
+   "sugerido": true,
+   "lat": 36.4609,
+   "lng": 25.3742,
+   "nota": "Suítes com piscina própria acima da Amoudi Bay, de frente para o pôr do sol de Oia.",
+   "busca": [
+    "Oia Santorini",
+    "Ammoudi Santorini"
+   ],
+   "video": "-3BbH30pyTE",
+   "videoDe": "tour completo",
+   "site": "https://www.canaves.com"
+  },
+  {
+   "id": "little-venice",
+   "nome": "Little Venice",
+   "onde": "Mykonos, Grécia",
+   "clima": "jantar",
+   "tipo": "voce",
+   "lat": 37.4458,
+   "lng": 25.3262,
+   "nota": "Casas e bares com a varanda em cima da água, de frente para os moinhos, cheios na hora do pôr do sol.",
+   "busca": [
+    "Little Venice Mykonos",
+    "Mykonos windmills"
+   ]
+  },
+  {
+   "id": "scorpios",
+   "nome": "Scorpios",
+   "onde": "Paraga, Mykonos",
+   "clima": "jantar",
+   "tipo": "voce",
+   "lat": 37.41,
+   "lng": 25.3455,
+   "nota": "Beach club na pedra de Paraga, com DJ e o ritual do pôr do sol. É a versão com gente do seu jantar no pôr do sol.",
+   "busca": [
+    "Paraga Mykonos",
+    "Mykonos sunset"
+   ]
+  },
+  {
+   "id": "santa-marina",
+   "nome": "Santa Marina, a Luxury Collection Resort",
+   "curto": "Santa Marina",
+   "onde": "Ornos, Mykonos",
+   "clima": "jantar",
+   "tipo": "hotel",
+   "marca": "Luxury Collection",
+   "sugerido": true,
+   "lat": 37.4249,
+   "lng": 25.3194,
+   "nota": "Vilas brancas numa enseada calma, com praia privativa, a dez minutos da vila.",
+   "busca": [
+    "Ornos Mykonos",
+    "Mykonos"
+   ],
+   "video": "Efqw3D5SaKo",
+   "videoDe": "tour pelo resort",
+   "site": "https://www.santa-marina.gr"
   }
  ],
  "listas": [
