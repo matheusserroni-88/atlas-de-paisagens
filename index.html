@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -135,7 +135,11 @@
 <div class="pv-baixo" id="pv-baixo" hidden>
 <div class="pv-barra" id="pv-barra" role="slider" tabindex="0" aria-label="Posição na prévia" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="pv-feito"></span></div>
 <span class="pv-tempo" id="pv-tempo">0:30</span>
-<a class="pv-sp" id="pv-sp" href="https://open.spotify.com/" target="_blank" rel="noopener">Inteira no Spotify<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8.5 8.5M17 13.5V18a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<div class="pv-vol" id="pv-vol" hidden>
+<button type="button" id="pv-mudo" aria-label="Tirar o som"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+<input type="range" id="pv-nivel" min="0" max="100" step="1" value="70" aria-label="Volume">
+</div>
+<a class="pv-sp" id="pv-sp" href="https://open.spotify.com/" target="_blank" rel="noopener" aria-label="Ouvir a faixa inteira no Spotify"><span class="pv-sp-tx">Inteira no Spotify</span><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5l-8.5 8.5M17 13.5V18a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div>
 <div class="sp-bloco" id="sp-bloco" hidden>
 <iframe id="player-frame" title="Player do Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -178,6 +182,6 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="data.js?v=14"></script>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

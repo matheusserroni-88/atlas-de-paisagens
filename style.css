@@ -327,11 +327,25 @@ footer p+p{margin-top:8px}
 .pv-barra span{position:relative;display:block;height:3px;width:0;border-radius:3px;background:var(--brasa);transition:width .25s linear}
 .pv-barra:focus-visible{outline:2px solid var(--brasa);outline-offset:2px;border-radius:4px}
 .pv-tempo{font:400 11.5px/1 var(--mono);color:var(--nevoa);min-width:32px;text-align:right}
+.pv-vol{display:flex;align-items:center;gap:2px;flex:none}
+.pv-vol button{width:30px;height:30px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--nevoa);cursor:pointer;padding:0}
+.pv-vol button:hover{color:var(--areia)}
+.pv-vol input{width:84px;height:22px;margin:0;background:transparent;cursor:pointer;-webkit-appearance:none;appearance:none}
+.pv-vol input::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:linear-gradient(to right,var(--brasa) var(--nivel,70%),rgba(255,255,255,.14) var(--nivel,70%))}
+.pv-vol input::-moz-range-track{height:3px;border-radius:3px;background:rgba(255,255,255,.14)}
+.pv-vol input::-moz-range-progress{height:3px;border-radius:3px;background:var(--brasa)}
+.pv-vol input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:var(--areia);border:0}
+.pv-vol input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--areia);border:0}
+.pv-vol input:focus-visible{outline:2px solid var(--brasa);outline-offset:2px;border-radius:4px}
+.player.carregando .pv-play{animation:pv-pulso 1.1s ease-in-out infinite}
+@keyframes pv-pulso{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.player.carregando .pv-play{animation:none;opacity:.7}}
 .pv-sp{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--nevoa);text-decoration:none;white-space:nowrap}
 .pv-sp:hover{color:var(--areia)}
 .player iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;background:#121212}
 .player .dica{font-size:12px;color:var(--nevoa);margin-top:6px}
 @media (max-width:420px){.pv-botoes #pv-ant{display:none}.pv-capa{width:40px;height:40px}}
+@media (max-width:520px){.pv-sp .pv-sp-tx{display:none}.pv-vol input{width:64px}.pv-baixo{gap:8px}}
 /* faixa tocando nas listas */
 .play svg+svg{display:none}
 .tocando:not(.pausado) .play svg:first-child{display:none}

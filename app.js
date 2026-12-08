@@ -35,7 +35,9 @@
     ant: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     prox: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     pausa: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>',
-    video: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 5.4v13.2L18.6 12z" fill="currentColor"/></svg>'
+    video: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 5.4v13.2L18.6 12z" fill="currentColor"/></svg>',
+    som: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+    mudo: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9.5l5 5M20.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
   };
   const ic = (n) => { const t = document.createElement('template'); t.innerHTML = SVG[n]; return t.content.firstElementChild; };
 
@@ -44,7 +46,7 @@
     ler(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     gravar(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* armazenamento cheio ou bloqueado */ } }
   };
-  const K = { votos: 'atlas.votos.v1', lugares: 'atlas.lugares.v1', fotos: 'atlas.fotos.v4', fora: 'atlas.fotosfora.v1', capas: 'atlas.capas.v1' };
+  const K = { votos: 'atlas.votos.v1', lugares: 'atlas.lugares.v1', fotos: 'atlas.fotos.v4', fora: 'atlas.fotosfora.v1', capas: 'atlas.capas.v1', som: 'atlas.som.v1' };
   let votos = ls.ler(K.votos, {}) || {};
   let marcados = ls.ler(K.lugares, {}) || {};
   let foraUser = ls.ler(K.fora, {}) || {};
@@ -67,7 +69,8 @@
     el: $('#player'), frame: $('#player-frame'), rot: $('#player-rot'), titulo: $('#player-titulo'),
     sp: $('#sp-bloco'), baixo: $('#pv-baixo'), botoes: $('#pv-botoes'), capa: $('#pv-capa'),
     play: $('#pv-play'), ant: $('#pv-ant'), prox: $('#pv-prox'), barra: $('#pv-barra'), feito: $('#pv-feito'),
-    tempo: $('#pv-tempo'), link: $('#pv-sp'), audio: $('#pv-audio')
+    tempo: $('#pv-tempo'), link: $('#pv-sp'), audio: $('#pv-audio'),
+    vol: $('#pv-vol'), mudo: $('#pv-mudo'), nivel: $('#pv-nivel')
   };
   function ajustarPlayer() {
     document.documentElement.style.setProperty('--player-h', P.el.hidden ? '0px' : P.el.offsetHeight + 'px');
@@ -94,6 +97,7 @@
     });
   }
   const renovadas = {};
+  const doDeezer = {}; // o endereço da prévia do Deezer vale por alguns minutos
   async function fonteFaixa(f, renovar) {
     if (f.ap && !renovar) return renovadas[f.id] || ITUNES + f.ap[0];
     if (f.ap) {
@@ -104,11 +108,79 @@
       return x.previewUrl;
     }
     if (f.dz) {
+      const r = doDeezer[f.id];
+      if (r && !renovar && Date.now() - r.t < 8 * 60 * 1000) return r.src;
       const d = await jsonp('https://api.deezer.com/track/' + f.dz + '?output=jsonp');
       if (!d || !d.preview) throw new Error('sem prévia');
+      doDeezer[f.id] = { src: d.preview, t: Date.now() };
       return d.preview;
     }
     throw new Error('sem prévia');
+  }
+
+  /* volume: começa mais baixo, fica salvo neste aparelho, e cada prévia entra e sai em fade
+     (sem o corte seco a cada 30 s). No iPhone e no iPad o site não consegue mexer no volume,
+     só os botões do aparelho, então lá o controle não aparece e o fade não acontece. */
+  const volumeMuda = (() => { try { const a = document.createElement('audio'); a.volume = 0.5; return Math.abs(a.volume - 0.5) < 0.01; } catch (e) { return false; } })();
+  const somSalvo = ls.ler(K.som, null) || {};
+  const S = { nivel: typeof somSalvo.nivel === 'number' ? Math.max(0, Math.min(1, somSalvo.nivel)) : 0.7, mudo: Boolean(somSalvo.mudo) };
+  const ENTRA = 1.5, SAI = 3; // segundos de fade
+  function envelope() {
+    if (document.hidden) return 1; // com a aba escondida o relógio atrasa: melhor tocar cheio do que travar no fade
+    const a = P.audio, d = a.duration, t = a.currentTime || 0;
+    const ini = Math.min(1, t / ENTRA);
+    const fim = isFinite(d) && d > SAI * 2 ? (d - t) / SAI : 1;
+    return Math.max(0, Math.min(1, ini, fim));
+  }
+  function aplicarVolume() {
+    if (!volumeMuda) return;
+    // curva quadrática: o meio do controle soa como meio volume
+    P.audio.volume = S.mudo ? 0 : Math.max(0, Math.min(1, S.nivel * S.nivel * envelope()));
+  }
+  function pintarVolume() {
+    const calado = S.mudo || S.nivel === 0;
+    P.mudo.replaceChildren(ic(calado ? 'mudo' : 'som'));
+    P.mudo.setAttribute('aria-label', calado ? 'Voltar o som' : 'Tirar o som');
+    P.nivel.value = String(Math.round(S.nivel * 100));
+    P.nivel.style.setProperty('--nivel', Math.round(S.nivel * 100) + '%');
+  }
+  const guardarSom = () => ls.gravar(K.som, { nivel: S.nivel, mudo: S.mudo });
+  let relogioFade = null;
+  function vigiarFade() {
+    clearInterval(relogioFade);
+    relogioFade = null;
+    if (volumeMuda && !P.audio.paused) relogioFade = setInterval(aplicarVolume, 50);
+  }
+  if (volumeMuda) {
+    P.vol.hidden = false;
+    pintarVolume();
+    P.nivel.addEventListener('input', () => { S.nivel = Number(P.nivel.value) / 100; S.mudo = false; pintarVolume(); aplicarVolume(); });
+    P.nivel.addEventListener('change', guardarSom);
+    P.mudo.addEventListener('click', () => {
+      if (S.nivel === 0) { S.nivel = 0.5; S.mudo = false; } else S.mudo = !S.mudo;
+      pintarVolume(); aplicarVolume(); guardarSom();
+    });
+  }
+
+  // a próxima faixa já vai sendo baixada enquanto esta toca, para a troca não engasgar
+  const aquecedor = new Audio();
+  aquecedor.preload = 'auto';
+  aquecedor.muted = true;
+  let aquecida = '';
+  async function aquecerProxima() {
+    if (Q.fila.length < 2) return;
+    const f = Q.fila[(Q.i + 1) % Q.fila.length];
+    if (!f || aquecida === f.id || Q.ruins.has(f.id)) return;
+    aquecida = f.id;
+    try {
+      const src = await fonteFaixa(f, false);
+      if (aquecida === f.id) { aquecedor.src = src; aquecedor.load(); }
+    } catch (e) { /* a próxima se resolve na hora de tocar */ }
+  }
+  function esfriar() {
+    aquecida = '';
+    aquecedor.removeAttribute('src');
+    try { aquecedor.load(); } catch (e) { /* nada a soltar */ }
   }
 
   const Q = { fila: [], i: -1, rotulo: '', vez: 0, renovou: false, liberado: false, ruins: new Set() };
@@ -174,17 +246,19 @@
     avisarCena(f);
     const pronta = f.ap && true;
     if (gesto && !pronta && !Q.liberado) { P.audio.src = SILENCIO; P.audio.play().catch(() => {}); }
+    P.el.classList.add('carregando');
     let src;
     try { src = await fonteFaixa(f, false); } catch (e) { if (vez === Q.vez) pularRuim(f); return; }
     if (vez !== Q.vez) return;
     Q.renovou = false;
+    if (volumeMuda) P.audio.volume = 0; // a faixa nova entra em fade, sem estouro
     P.audio.src = src;
-    P.audio.play().then(() => { Q.liberado = true; }).catch((e) => { if (e && e.name === 'NotAllowedError') pintarPlay(); });
+    P.audio.play().then(() => { Q.liberado = true; }).catch((e) => { if (e && e.name === 'NotAllowedError') { P.el.classList.remove('carregando'); pintarPlay(); } });
     marcarTocando();
   }
   function pularRuim(f) {
     Q.ruins.add(f.id);
-    if (Q.fila.every((x) => Q.ruins.has(x.id))) { P.titulo.textContent = 'As prévias não carregaram agora. Tente de novo daqui a pouco.'; pintarPlay(); return; }
+    if (Q.fila.every((x) => Q.ruins.has(x.id))) { P.el.classList.remove('carregando'); P.titulo.textContent = 'As prévias não carregaram agora. Tente de novo daqui a pouco.'; pintarPlay(); return; }
     tocarIndice(Q.i + 1);
   }
   P.audio.addEventListener('error', async () => {
@@ -192,7 +266,7 @@
     const f = Q.fila[Q.i];
     if (!f || !src || src.startsWith('data:')) return;
     const vez = Q.vez;
-    if (f.ap && !Q.renovou) {
+    if ((f.ap || f.dz) && !Q.renovou) {
       Q.renovou = true;
       try {
         const novo = await fonteFaixa(f, true);
@@ -205,10 +279,17 @@
     pularRuim(f);
   });
   P.audio.addEventListener('ended', () => { if (!(P.audio.getAttribute('src') || '').startsWith('data:')) tocarIndice(Q.i + 1); });
-  P.audio.addEventListener('play', pintarPlay);
-  P.audio.addEventListener('pause', pintarPlay);
+  P.audio.addEventListener('play', () => { pintarPlay(); aplicarVolume(); vigiarFade(); });
+  P.audio.addEventListener('pause', () => { pintarPlay(); vigiarFade(); });
+  // carregando: o botão pulsa enquanto a prévia baixa, em vez de parecer travado
+  P.audio.addEventListener('waiting', () => P.el.classList.add('carregando'));
+  ['playing', 'pause', 'ended', 'emptied', 'error'].forEach((ev) => P.audio.addEventListener(ev, () => P.el.classList.remove('carregando')));
+  P.audio.addEventListener('seeked', aplicarVolume);
+  document.addEventListener('visibilitychange', aplicarVolume);
   P.audio.addEventListener('timeupdate', () => {
     const d = P.audio.duration;
+    aplicarVolume();
+    if (P.audio.currentTime > 6) aquecerProxima();
     if (!isFinite(d) || d <= 0) return;
     P.feito.style.width = (100 * P.audio.currentTime / d).toFixed(1) + '%';
     P.tempo.textContent = mmss(d - P.audio.currentTime);
@@ -254,6 +335,7 @@
   }
   $('#player-fechar').addEventListener('click', () => {
     pararPrevia();
+    esfriar();
     P.audio.removeAttribute('src');
     P.audio.load();
     Q.fila = [];
