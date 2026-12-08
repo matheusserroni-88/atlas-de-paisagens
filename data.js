@@ -3756,6 +3756,139 @@ window.ATLAS = {
    ]
   },
   {
+   "id": "anse-source-dargent",
+   "nome": "Anse Source d'Argent",
+   "onde": "La Digue, Seychelles",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Anse Source d'Argent"
+   ],
+   "lat": -4.3712,
+   "lng": 55.8278,
+   "nota": "Pedras enormes de granito saindo de uma água rasa e turquesa, com areia branca e fina. De manhã cedo fica quase vazia.",
+   "busca": [
+    "\"Anse Source d'Argent\"",
+    "\"La Digue\" beach"
+   ]
+  },
+  {
+   "id": "sarakiniko",
+   "nome": "Sarakiniko e Kleftiko",
+   "curto": "Sarakiniko",
+   "onde": "Milos, Grécia",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Sarakiniko",
+    "Milos"
+   ],
+   "lat": 36.7464,
+   "lng": 24.4467,
+   "nota": "Rocha vulcânica branca e lisa, parecendo a Lua, descendo direto num mar azul-claro. Do outro lado da ilha, Kleftiko tem arcos e grutas que só se alcançam de barco.",
+   "busca": [
+    "Sarakiniko",
+    "\"Kleftiko\" Milos"
+   ],
+   "evitar": "lamb|dish|food|recipe"
+  },
+  {
+   "id": "whitehaven",
+   "nome": "Whitehaven Beach e Hill Inlet",
+   "curto": "Whitehaven",
+   "onde": "Whitsundays, Austrália",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Whitehaven Beach"
+   ],
+   "lat": -20.275,
+   "lng": 149.04,
+   "nota": "Areia quase só de sílica, branca e fina, que na maré baixa faz redemoinhos com a água turquesa em Hill Inlet. Só se chega de barco, hidroavião ou helicóptero.",
+   "busca": [
+    "\"Hill Inlet\"",
+    "\"Whitehaven Beach\""
+   ]
+  },
+  {
+   "id": "luskentyre",
+   "nome": "Luskentyre",
+   "onde": "Ilha de Harris, Escócia",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Luskentyre"
+   ],
+   "lat": 57.885,
+   "lng": -6.935,
+   "nota": "Água turquesa e areia branca debaixo das montanhas de Harris, quase sem ninguém e sem barulho além do vento. A água é gelada.",
+   "busca": [
+    "Luskentyre",
+    "\"Seilebost\"",
+    "\"Isle of Harris\" beach"
+   ],
+   "evitar": "cemetery|graveyard|church"
+  },
+  {
+   "id": "bora-bora",
+   "nome": "Laguna de Bora Bora",
+   "curto": "Bora Bora",
+   "onde": "Polinésia Francesa",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Bora Bora"
+   ],
+   "lat": -16.5004,
+   "lng": -151.7415,
+   "nota": "A laguna em volta do Monte Otemanu, cheia de bangalôs sobre a água. Vista de cima, o azul muda de tom a cada banco de areia.",
+   "busca": [
+    "\"Bora Bora\" lagoon",
+    "Otemanu"
+   ],
+   "evitar": "cruise|ship|ferry"
+  },
+  {
+   "id": "aitutaki",
+   "nome": "Laguna de Aitutaki",
+   "curto": "Aitutaki",
+   "onde": "Ilhas Cook",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Aitutaki"
+   ],
+   "lat": -18.86,
+   "lng": -159.78,
+   "nota": "Laguna rasa e turquesa no meio do Pacífico, cercada de ilhotas desertas, com bancos de areia que aparecem na maré baixa.",
+   "busca": [
+    "\"Aitutaki\" lagoon",
+    "\"One Foot Island\"",
+    "Aitutaki"
+   ]
+  },
+  {
+   "id": "el-nido",
+   "nome": "El Nido e a baía de Bacuit",
+   "curto": "El Nido",
+   "onde": "Palawan, Filipinas",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "El Nido, Palawan",
+    "Bacuit Bay"
+   ],
+   "lat": 11.18,
+   "lng": 119.39,
+   "nota": "Paredões de calcário saindo de um mar calmo e verde-azulado, com lagoas escondidas que se atravessam de caiaque.",
+   "busca": [
+    "\"El Nido\" Palawan",
+    "\"Bacuit\"",
+    "\"Miniloc\""
+   ],
+   "evitar": "tricycle|jeepney|church|market"
+  },
+  {
    "id": "chevre-dor",
    "nome": "Château de la Chèvre d'Or",
    "curto": "Chèvre d'Or",
