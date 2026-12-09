@@ -3770,7 +3770,8 @@ window.ATLAS = {
    "busca": [
     "\"Anse Source d'Argent\"",
     "\"La Digue\" beach"
-   ]
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "sarakiniko",
@@ -3790,7 +3791,7 @@ window.ATLAS = {
     "Sarakiniko",
     "\"Kleftiko\" Milos"
    ],
-   "evitar": "lamb|dish|food|recipe"
+   "evitar": "lamb|dish|food|recipe|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "whitehaven",
@@ -3808,7 +3809,8 @@ window.ATLAS = {
    "busca": [
     "\"Hill Inlet\"",
     "\"Whitehaven Beach\""
-   ]
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "luskentyre",
@@ -3827,7 +3829,7 @@ window.ATLAS = {
     "\"Seilebost\"",
     "\"Isle of Harris\" beach"
    ],
-   "evitar": "cemetery|graveyard|church"
+   "evitar": "cemetery|graveyard|church|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "bora-bora",
@@ -3846,7 +3848,7 @@ window.ATLAS = {
     "\"Bora Bora\" lagoon",
     "Otemanu"
    ],
-   "evitar": "cruise|ship|ferry"
+   "evitar": "cruise|ship|ferry|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "aitutaki",
@@ -3865,7 +3867,8 @@ window.ATLAS = {
     "\"Aitutaki\" lagoon",
     "\"One Foot Island\"",
     "Aitutaki"
-   ]
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "el-nido",
@@ -3886,7 +3889,67 @@ window.ATLAS = {
     "\"Bacuit\"",
     "\"Miniloc\""
    ],
-   "evitar": "tricycle|jeepney|church|market"
+   "evitar": "tricycle|jeepney|church|market|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+  },
+  {
+   "id": "balos",
+   "nome": "Balos e Gramvousa",
+   "curto": "Balos",
+   "onde": "Creta, Grécia",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Balos",
+    "Gramvousa"
+   ],
+   "lat": 35.5826,
+   "lng": 23.5891,
+   "nota": "Laguna rasíssima entre a península de Gramvousa e o cabo Tigani, com a água indo do azul-claro ao turquesa e areia com tons de rosa. No verão lota de barco; cedo ou fora de temporada é outra coisa. Fica no oeste de Creta, a mesma ilha do Nana Princess.",
+   "busca": [
+    "\"Balos\" lagoon",
+    "\"Balos\" Crete",
+    "Gramvousa"
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+  },
+  {
+   "id": "goloritze",
+   "nome": "Cala Goloritzé",
+   "onde": "Sardenha, Itália",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Cala Goloritzé"
+   ],
+   "lat": 40.1094,
+   "lng": 9.6931,
+   "nota": "Enseada de seixos brancos debaixo de paredões de calcário, com uma agulha de pedra enorme na ponta e água azul-turquesa. Só se chega por trilha ou de barco, e a entrada é limitada a 250 pessoas.",
+   "busca": [
+    "Goloritzè",
+    "\"Goloritze\"",
+    "\"Golfo di Orosei\""
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+  },
+  {
+   "id": "lord-howe",
+   "nome": "Ilha de Lord Howe",
+   "curto": "Lord Howe",
+   "onde": "Mar da Tasmânia, Austrália",
+   "clima": "oceano",
+   "tipo": "aposta",
+   "wiki": [
+    "Lord Howe Island"
+   ],
+   "lat": -31.5553,
+   "lng": 159.0821,
+   "nota": "Laguna calma com o recife de coral mais ao sul do mundo, debaixo dos montes Gower e Lidgbird. Só 400 turistas podem estar na ilha ao mesmo tempo.",
+   "busca": [
+    "\"Lord Howe Island\"",
+    "\"Mount Gower\"",
+    "\"Lord Howe\" lagoon"
+   ],
+   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "chevre-dor",
