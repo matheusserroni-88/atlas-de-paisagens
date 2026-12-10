@@ -134,8 +134,11 @@
   }
   function aplicarVolume() {
     if (!volumeMuda) return;
+    // g: ajuste medido de cada prévia, para uma faixa não soar bem mais alta que a outra
+    const f = Q.fila[Q.i];
+    const g = f && typeof f.g === 'number' ? f.g : 1;
     // curva quadrática: o meio do controle soa como meio volume
-    P.audio.volume = S.mudo ? 0 : Math.max(0, Math.min(1, S.nivel * S.nivel * envelope()));
+    P.audio.volume = S.mudo ? 0 : Math.max(0, Math.min(1, S.nivel * S.nivel * g * envelope()));
   }
   function pintarVolume() {
     const calado = S.mudo || S.nivel === 0;
