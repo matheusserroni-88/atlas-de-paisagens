@@ -1623,8 +1623,8 @@ window.ATLAS = {
    "videoDe": "tour em 4K no YouTube",
    "fotosHotel": [
     {
-     "yt": "v9JP5pfDj8o/maxres1",
-     "de": "Hotels In – Luxury Travel"
+     "yt": "i1fvGw5m6sc/maxres1",
+     "de": "Engineering Marvels"
     },
     {
      "yt": "cWUfKqATbSg/maxres1",
@@ -1641,10 +1641,6 @@ window.ATLAS = {
     {
      "yt": "cWUfKqATbSg/maxres3",
      "de": "PrivateUpgrades"
-    },
-    {
-     "yt": "i1fvGw5m6sc/maxres1",
-     "de": "Engineering Marvels"
     },
     {
      "yt": "i1fvGw5m6sc/maxres2",

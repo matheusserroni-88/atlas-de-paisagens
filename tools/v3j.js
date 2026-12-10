@@ -40,13 +40,19 @@ const mais = {
     { yt: 'oZn_50eLkhU/maxres1', de: 'Bellhatria' }]
 };
 
+// fotos que saem (marca d'água no canto) e fotos que passam a abrir a galeria (viram a capa do card)
+const tirar = new Set(['v9JP5pfDj8o/maxres1']);
+const primeiro = { 'h-nujuma': 'i1fvGw5m6sc/maxres1' };
+
 const chave = (x) => x.yt || x.cm || x.src;
 Object.entries(mais).forEach(([id, l]) => {
   const p = A.lugares.find((x) => x.id === id);
   if (!p) { console.log('sem hotel:', id); return; }
   const antes = (p.fotosHotel || []).length;
   const vistos = new Set();
-  p.fotosHotel = (p.fotosHotel || []).concat(l).filter((x) => { const k = chave(x); if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 12);
+  let fotos = (p.fotosHotel || []).concat(l).filter((x) => !tirar.has(chave(x)));
+  if (primeiro[id]) { const i = fotos.findIndex((x) => chave(x) === primeiro[id]); if (i > 0) fotos.unshift(fotos.splice(i, 1)[0]); }
+  p.fotosHotel = fotos.filter((x) => { const k = chave(x); if (vistos.has(k)) return false; vistos.add(k); return true; }).slice(0, 12);
   console.log(id, antes, '→', p.fotosHotel.length);
 });
 fs.writeFileSync(arq, '/* Dados do Atlas de Paisagens. Para acrescentar um lugar, um hotel ou uma faixa, edite este arquivo. */\nwindow.ATLAS = ' + JSON.stringify(A, null, 1) + ';\n');
