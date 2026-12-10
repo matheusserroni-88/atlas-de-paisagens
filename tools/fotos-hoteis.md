@@ -1,6 +1,6 @@
 # Fotos dos hotéis: como estão montadas (atualizado em 07/12/2026)
 
-Tudo sai de `node tools/v3f.js ./data.js` (e depois `node tools/v3g.js ./data.js`), a partir destes arquivos:
+Ordem para remontar: `v3f` (fotos a partir dos arquivos abaixo) → `v3g` (buscas da região) → `v3h` (lugares do Oceano) → `v3i` (hotéis do Oceano) → `v3j` (fotos extras dos hotéis que tinham poucas). Todos rodam com `node tools/<script>.js ./data.js`. Arquivos usados:
 
 - `fotos-picks.json`: `principal` = números da folha de contato (vídeos de `videos-hotel.json`, 3 quadros cada,
   depois os resultados do Openverse); `extra` = segunda rodada (4 quadros por vídeo de `videos-hotel-extra.json`);

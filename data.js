@@ -1526,6 +1526,26 @@ window.ATLAS = {
     {
      "yt": "sicev550_w8/maxres1",
      "de": "Tia from Bmore"
+    },
+    {
+     "yt": "ef90QfBs9Bo/maxres3",
+     "de": "Luxury Los Cabos"
+    },
+    {
+     "yt": "VyR19Bvdjxg/maxresdefault",
+     "de": "The Oppenheim Group"
+    },
+    {
+     "yt": "ef90QfBs9Bo/maxres2",
+     "de": "Luxury Los Cabos"
+    },
+    {
+     "yt": "PmM2QC5QHug/maxres1",
+     "de": "Luxury Los Cabos"
+    },
+    {
+     "yt": "1oDGDpbyQ2k/maxres2",
+     "de": "Luxury Los Cabos"
     }
    ]
   },
@@ -1621,6 +1641,26 @@ window.ATLAS = {
     {
      "yt": "cWUfKqATbSg/maxres3",
      "de": "PrivateUpgrades"
+    },
+    {
+     "yt": "i1fvGw5m6sc/maxres1",
+     "de": "Engineering Marvels"
+    },
+    {
+     "yt": "i1fvGw5m6sc/maxres2",
+     "de": "Engineering Marvels"
+    },
+    {
+     "yt": "oZn_50eLkhU/maxres2",
+     "de": "Bellhatria"
+    },
+    {
+     "yt": "oZn_50eLkhU/maxres3",
+     "de": "Bellhatria"
+    },
+    {
+     "yt": "oZn_50eLkhU/maxres1",
+     "de": "Bellhatria"
     }
    ]
   },
@@ -1708,6 +1748,18 @@ window.ATLAS = {
     {
      "yt": "ogHyDWjm95c/maxres3",
      "de": "Doc Travels"
+    },
+    {
+     "yt": "tKCwrvjHdus/maxres2",
+     "de": "Unscripted Luxury"
+    },
+    {
+     "yt": "mrArqnZg3S0/maxres2",
+     "de": "BunnellBeachClub"
+    },
+    {
+     "yt": "mrArqnZg3S0/maxres3",
+     "de": "BunnellBeachClub"
     }
    ]
   },
@@ -1798,6 +1850,26 @@ window.ATLAS = {
     {
      "yt": "wIMzl1J5yPA/maxres2",
      "de": "The Leading Traveler"
+    },
+    {
+     "yt": "Yr9rzahcF5k/maxres2",
+     "de": "Travel Ho Productions"
+    },
+    {
+     "yt": "s8z2P6-4QZ8/maxres2",
+     "de": "World dream trips"
+    },
+    {
+     "yt": "PtQHv_Uls6w/maxres1",
+     "de": "Captain Global"
+    },
+    {
+     "yt": "YpbTPDWi9ok/maxres2",
+     "de": "Living like the WIND"
+    },
+    {
+     "yt": "Yr9rzahcF5k/maxres3",
+     "de": "Travel Ho Productions"
     }
    ]
   },
@@ -3245,6 +3317,30 @@ window.ATLAS = {
     {
      "yt": "Fsws7y66P6M/maxres1",
      "de": "Laura & Nicolas"
+    },
+    {
+     "yt": "RjtHxE109zg/maxres1",
+     "de": "Rosewood Mayakoba"
+    },
+    {
+     "yt": "Uv_tCCvgq3w/maxres2",
+     "de": "Unscripted Luxury"
+    },
+    {
+     "yt": "Uv_tCCvgq3w/maxres1",
+     "de": "Unscripted Luxury"
+    },
+    {
+     "yt": "RjtHxE109zg/maxres2",
+     "de": "Rosewood Mayakoba"
+    },
+    {
+     "yt": "Y8m1OkmRpu0/maxres1",
+     "de": "Luxury Latin America"
+    },
+    {
+     "yt": "Y8m1OkmRpu0/maxres3",
+     "de": "Luxury Latin America"
     }
    ]
   },
