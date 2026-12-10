@@ -25,7 +25,7 @@ const novos = [
   { id: 'luskentyre', nome: 'Luskentyre', onde: 'Ilha de Harris, Escócia', clima: 'oceano', tipo: 'aposta',
     wiki: ['Luskentyre'], lat: 57.885, lng: -6.935,
     nota: 'Água turquesa e areia branca debaixo das montanhas de Harris, quase sem ninguém e sem barulho além do vento. A água é gelada.',
-    busca: ['Luskentyre', '"Seilebost"', '"Isle of Harris" beach'], evitar: 'cemetery|graveyard|church|Oystercatcher|tractor|Blackface|sheep|Washed Up|Salt marsh|Grassland' },
+    busca: ['Luskentyre', '"Seilebost"', '"Isle of Harris" beach'], evitar: 'cemetery|graveyard|church|Oystercatcher|tractor|Blackface|sheep|Washed Up|Salt marsh|Grassland|Welcome' },
   { id: 'bora-bora', nome: 'Laguna de Bora Bora', curto: 'Bora Bora', onde: 'Polinésia Francesa', clima: 'oceano', tipo: 'aposta',
     wiki: ['Bora Bora'], lat: -16.5004, lng: -151.7415,
     nota: 'A laguna em volta do Monte Otemanu, cheia de bangalôs sobre a água. Vista de cima, o azul muda de tom a cada banco de areia.',
@@ -50,7 +50,7 @@ const novos = [
     wiki: ['Lord Howe Island'], lat: -31.5553, lng: 159.0821,
     nota: 'Laguna calma com o recife de coral mais ao sul do mundo, debaixo dos montes Gower e Lidgbird. Só 400 turistas podem estar na ilha ao mesmo tempo.',
     busca: ['"Lord Howe Island"', '"Mount Gower"', '"Mount Lidgbird"', '"Ball\'s Pyramid"'],
-    evitar: 'LordHoweIsland MtGower|Sea grapes|Calcarenite|Cryptocarya|Ochrosia|Alyxia|Urchin|Halophila|Melaleuca|Howea|Shopping|breccia|Basalt|feldspar|Noddy|Anous|Barringtonia|Herring|crystals' }
+    evitar: 'LordHoweIsland MtGower|Sea grapes|Calcarenite|Cryptocarya|Ochrosia|Alyxia|Urchin|Halophila|Melaleuca|Howea|Shopping|breccia|Basalt|feldspar|Noddy|Anous|Barringtonia|Herring|crystals|Hymenophyllum|Grammitis|Asplenium|Dracophyllum|Pandanus' }
 ];
 
 const BICHOS = 'shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp'; // sem 'bird' solto, que pegaria as fotos aéreas (bird's-eye view)

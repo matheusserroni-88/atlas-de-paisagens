@@ -3975,7 +3975,7 @@ window.ATLAS = {
     "\"Seilebost\"",
     "\"Isle of Harris\" beach"
    ],
-   "evitar": "cemetery|graveyard|church|Oystercatcher|tractor|Blackface|sheep|Washed Up|Salt marsh|Grassland|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "cemetery|graveyard|church|Oystercatcher|tractor|Blackface|sheep|Washed Up|Salt marsh|Grassland|Welcome|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "bora-bora",
@@ -4096,7 +4096,7 @@ window.ATLAS = {
     "\"Mount Lidgbird\"",
     "\"Ball's Pyramid\""
    ],
-   "evitar": "LordHoweIsland MtGower|Sea grapes|Calcarenite|Cryptocarya|Ochrosia|Alyxia|Urchin|Halophila|Melaleuca|Howea|Shopping|breccia|Basalt|feldspar|Noddy|Anous|Barringtonia|Herring|crystals|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "LordHoweIsland MtGower|Sea grapes|Calcarenite|Cryptocarya|Ochrosia|Alyxia|Urchin|Halophila|Melaleuca|Howea|Shopping|breccia|Basalt|feldspar|Noddy|Anous|Barringtonia|Herring|crystals|Hymenophyllum|Grammitis|Asplenium|Dracophyllum|Pandanus|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "chevre-dor",
