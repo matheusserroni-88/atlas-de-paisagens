@@ -3916,7 +3916,7 @@ window.ATLAS = {
     "\"Anse Source d'Argent\"",
     "\"La Digue\" beach"
    ],
-   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "Bikini Bottom|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "sarakiniko",
@@ -3933,10 +3933,11 @@ window.ATLAS = {
    "lng": 24.4467,
    "nota": "Rocha vulcânica branca e lisa, parecendo a Lua, descendo direto num mar azul-claro. Do outro lado da ilha, Kleftiko tem arcos e grutas que só se alcançam de barco.",
    "busca": [
-    "Sarakiniko",
+    "Sarakiniko beach",
+    "intitle:Sarakiniko",
     "\"Kleftiko\" Milos"
    ],
-   "evitar": "lamb|dish|food|recipe|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "Gavdos|Mytakas|lamb|dish|food|recipe|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "whitehaven",
@@ -3955,7 +3956,7 @@ window.ATLAS = {
     "\"Hill Inlet\"",
     "\"Whitehaven Beach\""
    ],
-   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "Varanus|Tropical Depression|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "luskentyre",
@@ -3974,7 +3975,7 @@ window.ATLAS = {
     "\"Seilebost\"",
     "\"Isle of Harris\" beach"
    ],
-   "evitar": "cemetery|graveyard|church|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "cemetery|graveyard|church|Oystercatcher|tractor|Blackface|sheep|Washed Up|Salt marsh|Grassland|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "bora-bora",
@@ -3993,7 +3994,7 @@ window.ATLAS = {
     "\"Bora Bora\" lagoon",
     "Otemanu"
    ],
-   "evitar": "cruise|ship|ferry|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "cruise|ship|ferry|junk|Refugee|Evacuation|ISS0|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "aitutaki",
@@ -4013,7 +4014,7 @@ window.ATLAS = {
     "\"One Foot Island\"",
     "Aitutaki"
    ],
-   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "Hospital|Hauptstra|ISS0|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "el-nido",
@@ -4092,9 +4093,10 @@ window.ATLAS = {
    "busca": [
     "\"Lord Howe Island\"",
     "\"Mount Gower\"",
-    "\"Lord Howe\" lagoon"
+    "\"Mount Lidgbird\"",
+    "\"Ball's Pyramid\""
    ],
-   "evitar": "shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
+   "evitar": "LordHoweIsland MtGower|Sea grapes|Calcarenite|Cryptocarya|Ochrosia|Alyxia|Urchin|Halophila|Melaleuca|Howea|Shopping|breccia|Basalt|feldspar|Noddy|Anous|Barringtonia|Herring|crystals|shark|stingray|turtle|tortoise|petrel|shearwater|woodhen|booby|boobies|frigatebird|heron|seagull|crab|insect|phasmid|skink|gecko|fish\\b|stamp"
   },
   {
    "id": "chevre-dor",
