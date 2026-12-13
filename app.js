@@ -56,7 +56,7 @@
   A.climas.forEach((c) => { climaPor[c.id] = c; });
   A.listas.forEach((l) => { listaPor[l.id] = l; });
   A.lugares.forEach((p) => { lugarPor[p.id] = p; });
-  const lugaresDo = (id) => A.lugares.filter((p) => p.clima === id);
+  const lugaresDo = (id) => A.lugares.filter((p) => p.clima === id || (p.tambem || []).includes(id));
   const playlists = A.playlists || {};
   const ancorasDe = (l) => l.ancoras || (l.ancora ? [l.ancora] : []);
   const nomeForza = (id) => { const g = (A.forza || []).find((x) => x.id === id); return g ? g.nome : id; };
@@ -552,7 +552,7 @@
   const lugarCapa = (c) => lugarPor[c.capa] || lugaresDo(c.id).find((p) => p.tipo !== 'hotel') || lugaresDo(c.id)[0];
 
   /* ---------- rótulos ---------- */
-  const ROT_TIPO = { print: 'dos seus prints', voce: 'você pediu', musica: 'da sua música', procurar: 'sugestão minha', aposta: 'sugestão minha', forza: 'do Forza', mega: 'do Mega', hotel: 'hotel' };
+  const ROT_TIPO = { print: 'dos seus prints', reel: 'do seu reel', voce: 'você pediu', musica: 'da sua música', procurar: 'sugestão minha', aposta: 'sugestão minha', forza: 'do Forza', mega: 'do Mega', hotel: 'hotel' };
   function selos(p) {
     const s = status(p);
     return h('span', { class: 'selos' },
@@ -603,7 +603,8 @@
         h('span', { class: 'd' }, c.descricao),
         h('span', { class: 'rot' }, (doClima.length - nH) + ' lugares' + (nH ? ' · ' + nH + (nH === 1 ? ' hotel' : ' hotéis') : ''))));
   }
-  $('#climas-seus').append(...A.climas.filter((c) => c.grupo !== 'mega').map(cardClima));
+  $('#climas-seus').append(...A.climas.filter((c) => c.grupo !== 'mega' && c.grupo !== 'morar').map(cardClima));
+  $('#climas-morar').append(...A.climas.filter((c) => c.grupo === 'morar').map(cardClima));
   $('#climas-mega').append(...A.climas.filter((c) => c.grupo === 'mega').map(cardClima));
   function pintarJaFui() {
     const fui = A.lugares.filter((p) => status(p) === 'fui');
@@ -703,14 +704,16 @@
     const heroi = h('div', { class: 'heroi-foto luz-' + c.id });
     const lc = lugarCapa(c);
     if (lc) capaEm(heroi, lc);
-    const i = A.climas.indexOf(c);
-    const ant = A.climas[(i - 1 + A.climas.length) % A.climas.length];
-    const prox = A.climas[(i + 1) % A.climas.length];
+    // "Onde eu moraria" fica fora da roda dos climas (anterior/próximo)
+    const roda = A.climas.filter((x) => (x.grupo === 'morar') === (c.grupo === 'morar'));
+    const i = roda.indexOf(c);
+    const ant = roda[(i - 1 + roda.length) % roda.length];
+    const prox = roda[(i + 1) % roda.length];
     $('#v-clima').replaceChildren(
       h('header', { class: 'heroi', style: '--cor:' + c.cor }, heroi,
         h('div', { class: 'col larga heroi-tx' },
           h('a', { class: 'volta', href: '#/' }, ic('ant'), 'Todos os climas'),
-          h('p', { class: 'rot' }, c.grupo === 'mega' ? 'clima · do perfil do Mega' : 'clima'),
+          h('p', { class: 'rot' }, c.grupo === 'mega' ? 'clima · do perfil do Mega' : c.grupo === 'morar' ? 'lugares para morar' : 'clima'),
           h('h1', { tabindex: '-1' }, c.nome),
           h('p', { class: 'd' }, c.descricao),
           c.prints ? h('p', { class: 'origem' }, h('span', { class: 'rot' }, c.printsRot || 'dos seus prints'), ' ', c.prints) : null,
@@ -721,9 +724,9 @@
         h('section', { class: 'bloco-clima' }, h('h2', null, 'Trilha'), trilhaDoClima(c)),
         lugares.length ? h('section', { class: 'bloco-clima' }, h('h2', null, 'Lugares'), h('div', { class: 'grade-lugares' }, lugares.map(cardLugar))) : null,
         hoteis.length ? h('section', { class: 'bloco-clima' }, h('h2', null, 'Onde ficar'), h('div', { class: 'grade-lugares' }, hoteis.map(cardLugar))) : null,
-        h('nav', { class: 'vizinhos', 'aria-label': 'Outros climas' },
+        roda.length > 1 ? h('nav', { class: 'vizinhos', 'aria-label': 'Outros climas' },
           h('a', { href: '#/clima/' + ant.id }, ic('ant'), ant.nome),
-          h('a', { href: '#/clima/' + prox.id }, prox.nome, ic('prox')))));
+          h('a', { href: '#/clima/' + prox.id }, prox.nome, ic('prox'))) : null));
     pintarVotos();
     document.title = c.nome + ' · Atlas de Paisagens';
     return true;
@@ -1213,7 +1216,7 @@
     if (!ok) nome = 'inicio';
     if (nome !== 'lugar') lugarAtual = null;
     $$('.view').forEach((v) => { v.hidden = v.dataset.view !== nome; });
-    const aba = nome === 'clima' || nome === 'lugar' ? 'inicio' : nome;
+    const aba = nome === 'clima' && arg === 'morar' ? 'morar' : nome === 'clima' || nome === 'lugar' ? 'inicio' : nome;
     $$('.abas a').forEach((a) => { if (a.dataset.aba === aba) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     if (TITULOS[nome]) document.title = nome === 'inicio' ? TITULOS.inicio : TITULOS[nome] + ' · Atlas de Paisagens';
     if (nome === 'inicio') pintarJaFui();

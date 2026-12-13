@@ -49,6 +49,9 @@ img{max-width:100%}
 .luz-planeta{background:linear-gradient(180deg,#e7b08a 0%,#d9774b 40%,#a64a2f 58%,#efe4d6 59%,#cdbca8 100%)}
 .luz-fiordes{background:linear-gradient(180deg,#56677a 0%,#8296a8 34%,#2f3d4a 60%,#1b2630 61%,#0f171e 100%)}
 .luz-transparente{background:radial-gradient(circle at 30% 80%,#e86f4f 0 4px,transparent 5px),radial-gradient(circle at 60% 86%,#5f9e5a 0 4px,transparent 5px),radial-gradient(circle at 46% 74%,#d9b14a 0 4px,transparent 5px),linear-gradient(180deg,#9fd3e6 0%,#c9eef5 40%,#5fe0d0 41%,#2fa7a0 100%)}
+.luz-nostalgia{background:radial-gradient(circle at 30% 66%,rgba(232,206,96,.9) 0 10px,rgba(214,170,60,.35) 12px,transparent 40px),linear-gradient(180deg,#26384f 0%,#3f5a6e 40%,#6b8a8e 58%,#2b4a36 59%,#15261c 100%)}
+.luz-filme{background:radial-gradient(circle at 72% 40%,rgba(255,196,120,.9) 0 6px,rgba(255,160,80,.35) 8px,transparent 60px),linear-gradient(180deg,#4a3d5e 0%,#b06a58 42%,#eaa060 60%,#3a3040 61%,#1d1a22 100%)}
+.luz-morar{background:radial-gradient(circle at 40% 74%,rgba(255,214,150,.95) 0 3px,rgba(255,186,100,.3) 4px,transparent 26px),linear-gradient(180deg,#7d8c8a 0%,#4c5f55 40%,#2c3d33 70%,#162019 100%)}
 
 /* abas */
 .abas{position:sticky;top:0;z-index:30;background:rgba(10,20,29,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}

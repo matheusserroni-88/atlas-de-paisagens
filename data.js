@@ -91,6 +91,33 @@ window.ATLAS = {
    "playlist": "12HlvApURtwJcc0PO9W2G0"
   },
   {
+   "id": "nostalgia",
+   "nome": "Nostalgia de 2013",
+   "cor": "#c5c06a",
+   "descricao": "Árvore verde e amarela, água no fundo, amigos no fim de tarde e um drop de 2012 tocando.",
+   "prints": "a rua de Vancouver, o morro dourado de São Francisco, Big Sur e a quadra de Sausalito",
+   "printsRot": "dos seus reels",
+   "listas": [
+    "nostalgia",
+    "nostalgia-teste"
+   ],
+   "grupo": "seus",
+   "capa": "point-grey"
+  },
+  {
+   "id": "filme",
+   "nome": "Fim de tarde de filme",
+   "cor": "#e6a15c",
+   "descricao": "Luz laranja entrando pela janela, skyline do outro lado da água e uma conversa sem pressa, como cena de filme americano.",
+   "prints": "o reel da Turn Echo, o Spider-Man em Nova York e as suas viagens para Toronto",
+   "printsRot": "de onde veio",
+   "listas": [
+    "filme"
+   ],
+   "grupo": "seus",
+   "capa": "albert-park"
+  },
+  {
    "id": "parques",
    "nome": "Parques e água de geleira",
    "cor": "#2fb7b0",
@@ -185,6 +212,19 @@ window.ATLAS = {
     "mega"
    ],
    "playlist": "12HlvApURtwJcc0PO9W2G0"
+  },
+  {
+   "id": "morar",
+   "nome": "Onde eu moraria",
+   "cor": "#b9a28c",
+   "descricao": "Por enquanto: a casa de vidro no meio das coníferas, perto de Seattle, e o sul de Nova Jersey do David Laid. Falta a rua americana, com casas coladas, quintal, telhado inclinado e mata escura. Essa a gente acha pelas fotos.",
+   "prints": "o clima Floresta escura, a região do David Laid e o Eastside de Seattle",
+   "printsRot": "de onde veio",
+   "listas": [
+    "filme"
+   ],
+   "grupo": "morar",
+   "capa": "seattle"
   }
  ],
  "lugares": [
@@ -705,7 +745,10 @@ window.ATLAS = {
     "Bainbridge Island",
     "Puget Sound Olympic Mountains"
    ],
-   "evitar": "Electric fence|Houses"
+   "evitar": "Electric fence|Houses",
+   "tambem": [
+    "morar"
+   ]
   },
   {
    "id": "mercer",
@@ -727,7 +770,10 @@ window.ATLAS = {
     "File:Aerial photo of Mercer Island, Washington.jpg",
     "File:Mercer Island from Golf Club.JPG"
    ],
-   "evitar": "Metro|Police|cyclist|runner|1937|Crystal Lake|ca\\. 1910"
+   "evitar": "Metro|Police|cyclist|runner|1937|Crystal Lake|ca\\. 1910",
+   "tambem": [
+    "morar"
+   ]
   },
   {
    "id": "north-bend",
@@ -744,6 +790,9 @@ window.ATLAS = {
    "busca": [
     "Mount Si North Bend",
     "Snoqualmie Falls"
+   ],
+   "tambem": [
+    "morar"
    ]
   },
   {
@@ -814,7 +863,10 @@ window.ATLAS = {
     "File:Buntzen Lake Recreation Area, Anmore, Canada (Unsplash).jpg",
     "File:Garibaldi Lake BC.jpg"
    ],
-   "evitar": "owl"
+   "evitar": "owl",
+   "tambem": [
+    "morar"
+   ]
   },
   {
    "id": "sonora",
@@ -2521,6 +2573,9 @@ window.ATLAS = {
     "File:MV Puyallup and the Olympics at dusk 01.jpg",
     "File:Golden Gardens 2014-03-22 03 (13366176775).jpg",
     "File:Rainier over Seattle (17951463983).jpg"
+   ],
+   "tambem": [
+    "morar"
    ]
   },
   {
@@ -5088,6 +5143,228 @@ window.ATLAS = {
     }
    ],
    "evitar": "Ornö|Nikos Gallop"
+  },
+  {
+   "id": "point-grey",
+   "nome": "English Bay no outono",
+   "onde": "Vancouver, Canadá",
+   "clima": "nostalgia",
+   "tipo": "reel",
+   "wiki": [
+    "English Bay (Vancouver)"
+   ],
+   "lat": 49.28,
+   "lng": -123.17,
+   "curto": "English Bay",
+   "nota": "O penúltimo reel que você mandou (o da @gallendra) é uma rua descendo para essa água: pinheiro escuro, árvore amarela e montanha do outro lado. Um comentário chutou Tacoma, mas ela mora em Vancouver e grava as ruas de lá, então deve ser o lado de Point Grey.",
+   "busca": [
+    "English Bay autumn Vancouver",
+    "Stanley Park autumn"
+   ],
+   "fotos": [
+    "File:Vancouver Autumn English Bay (204822137).jpeg",
+    "File:Autumn, Stanley Park Oct, 2015 - 21332655044.jpg",
+    "File:Autumn, Stanley Park Oct, 2015 - 21767515668.jpg",
+    "File:Spanish Banks Sports.jpg",
+    "File:Autumn Scene in Stanley Park - Vancouver - BC - Canada - 04 (37920348496) (2).jpg",
+    "File:Autumn, Stanley Park Oct, 2015 - 21767296560.jpg",
+    "File:Jericho Beach.JPG",
+    "File:Autumn Scene in Stanley Park - Vancouver - BC - Canada - 14 (26198181889) (2).jpg"
+   ],
+   "evitar": "Cemetery|Sand textures|Victoria|21955376835|21965161551"
+  },
+  {
+   "id": "marin",
+   "nome": "Morros de Marin e a Golden Gate",
+   "onde": "Califórnia, EUA",
+   "clima": "nostalgia",
+   "tipo": "reel",
+   "wiki": [
+    "Marin Headlands"
+   ],
+   "lat": 37.83,
+   "lng": -122.5,
+   "curto": "Marin",
+   "nota": "Os morros dourados do reel da Runaway, com uma árvore sozinha no alto e a Golden Gate no fundo. Um comentário no vídeo: “How 2016 felt”.",
+   "busca": [
+    "Marin Headlands golden hills"
+   ],
+   "fotos": [
+    "File:San Francisco & the Golden Gate bridge from the Marin Headlands.jpg",
+    "File:Ring Mountain Preserve and Mt Tamalpais, 1 Nov 2025.jpg",
+    "File:The Bridge (August 2013).jpg",
+    "File:Coastal Trail in the Marin Headlands - 30134353604.jpg",
+    "File:Golden Gate Bridge and San Francisco skyline from Hawk Hill at Blue Hour dllu (cropped).jpg",
+    "File:Richardson Bay as seen from Ring Mountain.jpg",
+    "File:San Francisco from Hawk Hill.jpg",
+    "File:RingMountainTiburonCalifornia2.jpg",
+    "File:Golden Gate Bridge from Marin Headlands 1.jpg"
+   ],
+   "evitar": "tower detail|Yang Ming|Tank Hill|Turtle Hill|Mariposa|Calochortus|Allium|Monardella|Flax"
+  },
+  {
+   "id": "sausalito",
+   "nome": "Sausalito",
+   "onde": "Califórnia, EUA",
+   "clima": "nostalgia",
+   "tipo": "reel",
+   "wiki": [
+    "Sausalito, California"
+   ],
+   "lat": 37.859,
+   "lng": -122.485,
+   "nota": "A quadra de basquete pendurada no morro, olhando a baía e São Francisco. Embaixo, na água, ficam as casas flutuantes.",
+   "busca": [
+    "Sausalito houseboats"
+   ],
+   "fotos": [
+    "File:San Francisco City of Sausalito en2012 (18).jpg",
+    "File:San Francisco and Sausalito from Mount Tam, February 2026.JPG",
+    "File:Typical San Francisco Bay Area geography. Houses built on steep rolling hills.jpg",
+    "File:Sausalito houseboat community – 003.jpg",
+    "File:San Francisco seen from Sausalito - March 2023 - Sarah Stierch.jpg",
+    "File:Sausalito houseboat community – 002.jpg",
+    "File:Sausalito Waterfront with SF Background.jpg",
+    "File:DCP 1211 (45807496).jpg"
+   ],
+   "evitar": "Taj Mahal"
+  },
+  {
+   "id": "big-sur",
+   "nome": "Big Sur",
+   "onde": "Califórnia, EUA",
+   "clima": "nostalgia",
+   "tipo": "reel",
+   "wiki": [
+    "Big Sur",
+    "McWay Falls"
+   ],
+   "lat": 36.158,
+   "lng": -121.672,
+   "nota": "A cachoeira que cai direto na areia (McWay Falls) e a costa do reel da Sweet Nothing, que também passa por Point Reyes e Yosemite.",
+   "busca": [
+    "McWay Falls",
+    "Big Sur coast",
+    "Bixby Creek Bridge"
+   ],
+   "evitar": "Bixby Creek Bridge May 2011|Bixby Creek Bridge July 2024",
+   "capa": "File:McWay Falls Big Sur September 2012 001.jpg"
+  },
+  {
+   "id": "albert-park",
+   "nome": "Albert Park Lake",
+   "onde": "Melbourne, Austrália",
+   "clima": "filme",
+   "tipo": "reel",
+   "wiki": [
+    "Albert Park and Lake"
+   ],
+   "lat": -37.845,
+   "lng": 144.966,
+   "curto": "Melbourne",
+   "nota": "O lago do reel da Turn Echo: skyline refletido no fim de tarde, banco e galho pelado na frente. Não é nos EUA, mas tem a mesma cara de filme.",
+   "busca": [
+    "Albert Park Lake Melbourne skyline",
+    "Melbourne skyline dusk"
+   ],
+   "evitar": "Waskesiu|Prince Albert|Lake Albert|Maju Deval|Ampitheater|Shrine|Sultan Omar|Mosque",
+   "capa": "File:Skyline of Melbourne seen from Carousel venue, Albert Park, Melbourne 07.jpg"
+  },
+  {
+   "id": "toronto",
+   "nome": "Toronto vista das ilhas",
+   "onde": "Canadá",
+   "clima": "filme",
+   "tipo": "voce",
+   "fui": true,
+   "wiki": [
+    "Toronto Islands"
+   ],
+   "lat": 43.62,
+   "lng": -79.38,
+   "curto": "Toronto",
+   "nota": "A Turn Echo lembra as suas viagens para Toronto. Daqui, das Toronto Islands, a cidade inteira fica do outro lado da água.",
+   "busca": [
+    "Toronto skyline from Toronto Islands",
+    "Toronto skyline sunset"
+   ],
+   "evitar": "Galyonkin",
+   "capa": "File:Sunset Toronto Skyline Panorama Crop from Snake Island.jpg"
+  },
+  {
+   "id": "brooklyn-heights",
+   "nome": "Brooklyn Heights",
+   "onde": "Nova York, EUA",
+   "clima": "filme",
+   "tipo": "procurar",
+   "wiki": [
+    "Brooklyn Heights"
+   ],
+   "lat": 40.696,
+   "lng": -73.995,
+   "curto": "Brooklyn",
+   "nota": "Prédio de tijolo com escadinha na frente, árvore na calçada e o Promenade olhando Manhattan. É o apartamento de filme em Nova York.",
+   "busca": [
+    "Brooklyn Heights brownstones",
+    "Brooklyn Heights Promenade"
+   ],
+   "fotos": [
+    "File:Brooklyn Heights Townhouses.jpg",
+    "File:Brooklyn Bridge During Autumn.jpg",
+    "File:Park Place Brooklyn Jan 2010.jpg"
+   ],
+   "evitar": "Pier 2 Uplands|NYPL|Brownstone Battery|Minneapolis|Trench|Gun emplacement|QUARRIES|Hummelstone|Basin"
+  },
+  {
+   "id": "forest-hills",
+   "nome": "Forest Hills Gardens",
+   "onde": "Queens, Nova York, EUA",
+   "clima": "filme",
+   "tipo": "procurar",
+   "wiki": [
+    "Forest Hills Gardens"
+   ],
+   "lat": 40.716,
+   "lng": -73.845,
+   "curto": "Forest Hills",
+   "nota": "O bairro do Peter Parker: casa de tijolo com telhado inclinado embaixo de árvore enorme. Também é candidata à sua rua americana.",
+   "busca": [
+    "Forest Hills Gardens"
+   ],
+   "evitar": "Cooperative|Forest Hills Tower|Long Island Expwy|Apex Place|Union Tpke|Brenchley|geograph",
+   "capa": "File:Forest Hills Gardens, Queens, NY.jpg"
+  },
+  {
+   "id": "south-jersey",
+   "nome": "Sul de Nova Jersey",
+   "onde": "Nova Jersey, EUA",
+   "clima": "morar",
+   "tipo": "voce",
+   "wiki": [
+    "Somers Point, New Jersey",
+    "Pine Barrens (New Jersey)"
+   ],
+   "lat": 39.33,
+   "lng": -74.6,
+   "curto": "Sul de NJ",
+   "nota": "A região do David Laid, que cresceu em Atlantic City. A água rasa que reflete o pôr do sol é o salt marsh, o pântano salgado entre o continente (Linwood, Somers Point) e as ilhas de praia (Ocean City, Margate, Brigantine). Para dentro ficam os Pine Barrens, um pinheiral enorme.",
+   "busca": [
+    "Wharton State Forest"
+   ],
+   "fotos": [
+    "File:Ocean City sunset surfing (Unsplash).jpg",
+    "File:Great Egg Harbor Bay looking west from Roy Gillian Welcome Center.jpeg",
+    "File:Brigantine.jpg",
+    "File:Mullica River 7.jpg",
+    "File:Brigantine NJ from 47th floor of Revel Atlantic City.jpg",
+    "File:Trail in Wharton State Forest.jpg",
+    "File:Great Egg Harbor Bridge, January 2021.jpg",
+    "File:Deep Run in Wharton State Forest.jpg",
+    "File:Cranberry Bog Pine Barrens, NJ.jpg",
+    "File:Day 2 - Forsythe National Wildlife Refuge Flyover (16662938221).jpg",
+    "File:Ocean City, NJ beach.webp"
+   ],
+   "evitar": "Toad|Sandpiper|gull|tern|Mallard|Catbird|Crab|poles|Hurricane|View southeast along White Horse|Scrub Oak"
   }
  ],
  "listas": [
@@ -6350,6 +6627,256 @@ window.ATLAS = {
      "a": "Moon in Virgo",
      "sp": null,
      "de": "Mega"
+    }
+   ]
+  },
+  {
+   "id": "nostalgia",
+   "rot": "a partir de quatro suas",
+   "titulo": "I Could Be the One",
+   "subtitulo": "e mais três de 2012 a 2014",
+   "nota": "As quatro primeiras são as que você citou; Thinking About You é a que lembra Floripa. Depois vêm as versões que tocam nos reels: a instrumental de I Could Be the One (do surf e da villa), o remix do Kaskade de Runaway (São Francisco) e a Antent da rua de Vancouver.",
+   "climas": [
+    "nostalgia"
+   ],
+   "ancora": null,
+   "ancoras": [
+    {
+     "id": "nost-icbto",
+     "t": "I Could Be the One",
+     "a": "Avicii & Nicky Romero",
+     "sp": null,
+     "de": "sua",
+     "ap": [
+      "AudioPreview221/v4/fd/ef/ad/fdefad1d-175b-05d1-27cd-7afc909c759e/mzaf_8811650898082097773.plus.aac.p.m4a",
+      "Music125/v4/c2/d6/ef/c2d6ef4c-c928-f29d-61cd-4c18d75694b4/12UMGIM64887.rgb.jpg",
+      "1445300197"
+     ],
+     "g": 0.44
+    },
+    {
+     "id": "nost-sweet-nothing",
+     "t": "Sweet Nothing",
+     "a": "Calvin Harris, Florence Welch",
+     "sp": null,
+     "de": "sua · reel de Big Sur",
+     "ap": [
+      "AudioPreview211/v4/7c/4f/29/7c4f29d9-dd3d-a8d7-c94c-f539483af020/mzaf_10783552103505495188.plus.aac.p.m4a",
+      "Music126/v4/ab/af/22/abaf2296-ed4d-6da2-c24d-503cfdfa4c1f/0617465356858.jpg",
+      "1713469232"
+     ],
+     "g": 0.48
+    },
+    {
+     "id": "nost-thinking-about-you",
+     "t": "Thinking About You",
+     "a": "Calvin Harris, Ayah Marar",
+     "sp": null,
+     "de": "sua · lembra Floripa",
+     "ap": [
+      "AudioPreview211/v4/56/74/88/5674884f-9bfa-0137-4b34-47c16a757503/mzaf_11146971099311119243.plus.aac.p.m4a",
+      "Music126/v4/ab/af/22/abaf2296-ed4d-6da2-c24d-503cfdfa4c1f/0617465356858.jpg",
+      "1713469237"
+     ],
+     "g": 0.47
+    },
+    {
+     "id": "nost-runaway",
+     "t": "Runaway (U & I)",
+     "a": "Galantis",
+     "sp": null,
+     "de": "sua",
+     "ap": [
+      "AudioPreview221/v4/48/43/09/48430970-1f52-55cd-a748-7da0625786d5/mzaf_4014350496540136516.plus.aac.p.m4a",
+      "Music115/v4/25/82/82/25828228-7afd-026d-0778-340e1de3aec1/075679933652.jpg",
+      "984746629"
+     ],
+     "g": 0.47
+    }
+   ],
+   "faixas": [
+    {
+     "id": "nost-icbto-instr",
+     "t": "I Could Be the One (Nicktim Instrumental Mix)",
+     "a": "Avicii & Nicky Romero",
+     "sp": null,
+     "de": "reels do surf e da villa",
+     "ap": [
+      "AudioPreview211/v4/ad/96/67/ad96677a-1541-2bbc-b25f-662e89dccfe8/mzaf_10054382481155646063.plus.aac.p.m4a",
+      "Music125/v4/e5/3a/3e/e53a3e00-39d3-498d-5a8a-35ff4a0284e0/12UMGIM64887.rgb.jpg",
+      "1445141261"
+     ],
+     "g": 0.68
+    },
+    {
+     "id": "nost-runaway-kaskade",
+     "t": "Runaway (U & I) [Kaskade Remix]",
+     "a": "Galantis",
+     "sp": null,
+     "de": "reel de São Francisco",
+     "ap": [
+      "AudioPreview125/v4/4c/2f/23/4c2f23cf-2ba7-58aa-4eff-70d53db0bd2a/mzaf_4338854152088536114.plus.aac.p.m4a",
+      "Music1/v4/25/d4/47/25d4473e-4a00-960f-780d-f196a567b8d5/075679933478.jpg",
+      "930691427"
+     ],
+     "g": 0.42
+    },
+    {
+     "id": "nost-antent-reason",
+     "t": "i'll be your reason",
+     "a": "Antent",
+     "sp": null,
+     "de": "reel da rua de Vancouver",
+     "ap": [
+      "AudioPreview221/v4/00/29/5d/00295d7d-b68f-d259-e209-3d42824ab92a/mzaf_13850728313234838427.plus.aac.p.m4a",
+      "Music116/v4/c5/05/6c/c5056c60-9bbf-fe0e-d6e7-910037101576/1963621699208_cover.jpg",
+      "1712203806"
+     ],
+     "g": 0.92
+    }
+   ]
+  },
+  {
+   "id": "nostalgia-teste",
+   "rot": "o teste",
+   "titulo": "Mesma época, mesmo estilo",
+   "simples": true,
+   "nota": "Seis faixas de 2012 e 2013 no mesmo estilo das suas, que talvez você não tenha ouvido na época. Se baterem parecido, o que te pega é o estilo. Se só as suas baterem, a maior parte é memória.",
+   "climas": [
+    "nostalgia"
+   ],
+   "ancora": null,
+   "faixas": [
+    {
+     "id": "teste-language",
+     "t": "Language",
+     "a": "Porter Robinson",
+     "sp": null,
+     "de": "2012",
+     "ap": [
+      "AudioPreview211/v4/8b/a1/ac/8ba1ac8e-aa48-497f-0728-2afdc10f9b22/mzaf_9601556214281911515.plus.aac.p.m4a",
+      "Music124/v4/8d/39/c9/8d39c946-3c1c-dd7a-2060-167a3e9ceca4/886446738413_01_img001.jpg",
+      "1509360029"
+     ],
+     "g": 0.85
+    },
+    {
+     "id": "teste-easy",
+     "t": "Easy",
+     "a": "Mat Zo & Porter Robinson",
+     "sp": null,
+     "de": "2013",
+     "ap": [
+      "AudioPreview211/v4/28/29/f4/2829f403-2659-6161-1633-b9bc102b9a1e/mzaf_2536766331099268502.plus.aac.p.m4a",
+      "Music113/v4/a3/59/74/a3597407-622d-2bd6-7939-933debd7fd2e/5039060208090.png",
+      "627546160"
+     ],
+     "g": 0.73
+    },
+    {
+     "id": "teste-the-city",
+     "t": "The City",
+     "a": "Madeon",
+     "sp": null,
+     "de": "2012",
+     "ap": [
+      "AudioPreview211/v4/b4/d7/2d/b4d72d28-9223-751f-a002-a5407bbc8ef7/mzaf_12672348917328040001.plus.aac.p.m4a",
+      "Music/v4/38/ee/1e/38ee1ef2-1db4-e67c-771f-4ea266888e0e/886443631991.jpg",
+      "555765362"
+     ],
+     "g": 0.37
+    },
+    {
+     "id": "teste-years",
+     "t": "Years",
+     "a": "Alesso, Matthew Koma",
+     "sp": null,
+     "de": "2012",
+     "ap": [
+      "AudioPreview125/v4/e4/c6/74/e4c6749a-849f-6233-c091-6b4cd90ac3d0/mzaf_18312213373725106131.plus.aac.p.m4a",
+      "Music124/v4/8a/8b/6d/8a8b6da9-b4ed-6a20-36ca-9f4709276f9a/00602537316342.rgb.jpg",
+      "1445170865"
+     ],
+     "g": 0.57
+    },
+    {
+     "id": "teste-million-voices",
+     "t": "Million Voices",
+     "a": "Otto Knows",
+     "sp": null,
+     "de": "2012",
+     "ap": [
+      "AudioPreview211/v4/c3/00/44/c30044f7-99ed-1ef6-0581-d96bab0a71ae/mzaf_3823426383747757669.plus.aac.p.m4a",
+      "Music124/v4/c3/6f/7e/c36f7e19-9490-b568-8a9a-47e47902cf72/00602537206292.rgb.jpg",
+      "1444322033"
+     ],
+     "g": 0.49
+    },
+    {
+     "id": "teste-silhouettes",
+     "t": "Silhouettes",
+     "a": "Avicii",
+     "sp": null,
+     "de": "2012",
+     "ap": [
+      "AudioPreview221/v4/e8/30/f6/e830f6a2-ee6d-85e3-08eb-be0860a84756/mzaf_16801913702676372754.plus.aac.p.m4a",
+      "Music211/v4/57/61/65/5761655b-7d1c-1cbe-660e-9244eb233222/12UMGIM18403.rgb.jpg",
+      "1445311545"
+     ],
+     "g": 0.58
+    }
+   ]
+  },
+  {
+   "id": "filme",
+   "rot": "dos seus reels",
+   "titulo": "Fim de tarde de filme",
+   "simples": true,
+   "nota": "Turn Echo é a do reel do Albert Park e a que você vem ouvindo em vários vídeos. Marigold é a da chuva com sol na rua cheia de árvores. Shiny é a da villa do “we made it”.",
+   "climas": [
+    "filme",
+    "morar"
+   ],
+   "ancora": null,
+   "faixas": [
+    {
+     "id": "filme-turn-echo",
+     "t": "Turn Echo (Slowed Version)",
+     "a": "Kaikobad",
+     "sp": null,
+     "de": "reel do Albert Park",
+     "ap": [
+      "AudioPreview221/v4/03/ef/7a/03ef7a3a-2a8e-2510-ede9-dafca5375b2e/mzaf_245777491083143793.plus.aac.p.m4a",
+      "Music221/v4/5b/31/ab/5b31abad-b5f9-8e51-aaeb-640bcdbefd15/5034644991412.jpg",
+      "1838352775"
+     ],
+     "g": 0.6
+    },
+    {
+     "id": "filme-marigold",
+     "t": "Marigold",
+     "a": "Kevin McLellan",
+     "sp": null,
+     "de": "reel da chuva com sol",
+     "ap": [
+      "AudioPreview211/v4/47/b4/e8/47b4e8f2-c5b4-c6c9-c32f-8fe7fc03bda0/mzaf_1048354042006643236.plus.aac.p.m4a",
+      "Music221/v4/71/8f/64/718f641b-23b0-5583-d1e1-bc87413bffef/881900154143_cover.png",
+      "6803548969"
+     ],
+     "g": 1.91
+    },
+    {
+     "id": "filme-shiny",
+     "t": "Shiny",
+     "a": "stylaster",
+     "sp": null,
+     "de": "reel do “we made it”",
+     "ap": [
+      "AudioPreview114/v4/23/34/9b/23349bbc-624e-4135-2cba-ef51a58c4cab/mzaf_2497826341987987786.plus.aac.p.m4a",
+      "Music124/v4/a3/00/9d/a3009d42-41e6-9c14-fbb8-be7af204ade4/4062994502812_cover.jpg",
+      "1557660657"
+     ],
+     "g": 0.75
     }
    ]
   }
