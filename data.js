@@ -218,14 +218,14 @@ window.ATLAS = {
    "id": "morar",
    "nome": "Onde eu moraria",
    "cor": "#b9a28c",
-   "descricao": "Por enquanto: a casa de vidro no meio das coníferas, perto de Seattle, e o sul de Nova Jersey do David Laid. Falta a rua americana, com casas coladas, quintal, telhado inclinado e mata escura. Essa a gente acha pelas fotos.",
+   "descricao": "A rua americana, que pelo jogo das fotos é do Pacific Northwest, com casa de frente para a rua e mata escura; a casa de vidro no meio das coníferas, perto de Seattle; e o sul de Nova Jersey do David Laid.",
    "prints": "o clima Floresta escura, a região do David Laid e o Eastside de Seattle",
    "printsRot": "de onde veio",
    "listas": [
     "filme"
    ],
    "grupo": "morar",
-   "capa": "seattle"
+   "capa": "portland-ruas"
   }
  ],
  "lugares": [
@@ -5519,6 +5519,41 @@ window.ATLAS = {
    ],
    "evitar": "Fishermen|简介|自行车 02|20260223 Erhai Park in Dali, Yunnan NW\\.jpg|NW 02|Yunnan\\.jpg",
    "capa": "File:洱海生态廊道 07.jpg"
+  },
+  {
+   "id": "portland-ruas",
+   "nome": "Ruas de casas de Portland",
+   "onde": "Oregon, EUA",
+   "clima": "morar",
+   "tipo": "voce",
+   "wiki": [
+    "Irvington, Portland, Oregon",
+    "Laurelhurst, Portland, Oregon"
+   ],
+   "lat": 45.535,
+   "lng": -122.645,
+   "curto": "Portland",
+   "nota": "A que mais chegou perto da sua rua americana: casa de madeira com varanda virada para a calçada, sem gramado enorme na frente, e árvore gigante por cima. É assim em bairros como Irvington, Laurelhurst e Ladd's Addition. O telhado de \"trapézio\" deve ser o do foursquare: a casa quadrada de dois andares com telhado de quatro águas. Ainda falta escolher o bairro.",
+   "busca": [
+    "Irvington HD Portland Oregon"
+   ],
+   "fotos": [
+    "File:Houses on Belmont Street, SE Portland, Oregon.JPG",
+    "File:Ellison House - Irvington HD - Portland Oregon.jpg",
+    "File:North House, Ladd's Addition - Portland, Oregon.JPG",
+    "File:8005 SE 31 - Portland Oregon.jpg",
+    "File:Laurelhurst neighborhood, Portland - DPLA - d7e91d43a0bc7a4e5e3620a7e99986d3.jpg",
+    "File:Evans House, Ladd's Addition, Portland, Oregon.JPG",
+    "File:Menefee House - Portland Oregon.jpg",
+    "File:Ducey House street side - Portland Oregon.jpg",
+    "File:7427 SE 30 - Portland Oregon.jpg",
+    "File:Harmon House, Ladd's Addition, Portland, Oregon.JPG",
+    "File:Laurelhurst neighborhood, Portland - DPLA - ac9ff00e4554bdc93a0e0237a2828391.jpg",
+    "File:See House 1 - Irvington HD - Portland Oregon.jpg",
+    "File:Laurelhurst Park, Portland - Oregon, May 30, 2012.JPG"
+   ],
+   "evitar": "Pool house|Sportswear|coyote|Laurelwood|beer|menu|1301 NE Broadway|Apartments",
+   "capa": "File:Ellison House - Irvington HD - Portland Oregon.jpg"
   }
  ],
  "listas": [
