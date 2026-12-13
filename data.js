@@ -95,7 +95,7 @@ window.ATLAS = {
    "nome": "Nostalgia de 2013",
    "cor": "#c5c06a",
    "descricao": "Árvore verde e amarela, água no fundo, amigos no fim de tarde e um drop de 2012 tocando.",
-   "prints": "a rua de Vancouver, o morro dourado de São Francisco, Big Sur e a quadra de Sausalito",
+   "prints": "a rua de Vancouver, o morro dourado de São Francisco, Big Sur e a quadra de Sausalito; Oahu e Mallorca são a Floripa de fora",
    "printsRot": "dos seus reels",
    "listas": [
     "nostalgia",
@@ -5365,6 +5365,108 @@ window.ATLAS = {
     "File:Ocean City, NJ beach.webp"
    ],
    "evitar": "Toad|Sandpiper|gull|tern|Mallard|Catbird|Crab|poles|Hurricane|View southeast along White Horse|Scrub Oak"
+  },
+  {
+   "id": "oahu",
+   "nome": "Oahu",
+   "onde": "Havaí, EUA",
+   "clima": "nostalgia",
+   "tipo": "procurar",
+   "wiki": [
+    "Oahu"
+   ],
+   "lat": 21.47,
+   "lng": -157.98,
+   "nota": "A Floripa de lá: numa ilha só tem água turquesa (Lanikai), cidade com prédio na areia (Waikiki), onda grande (North Shore) e montanha de filme (Kualoa). E cada canto come uma cultura: havaiana, japonesa, filipina e até portuguesa, com as malasadas que os açorianos levaram, como em Floripa.",
+   "busca": [
+    "Lanikai Beach",
+    "Waikiki Diamond Head",
+    "North Shore Oahu",
+    "Kualoa"
+   ],
+   "evitar": "Shrimp farm|Romy|Lanikai Beach 14",
+   "capa": "File:Lanikai Beach 09.jpg"
+  },
+  {
+   "id": "mallorca",
+   "nome": "Mallorca",
+   "onde": "Espanha",
+   "clima": "nostalgia",
+   "tipo": "procurar",
+   "wiki": [
+    "Mallorca"
+   ],
+   "lat": 39.62,
+   "lng": 2.98,
+   "nota": "A outra Floripa: mais de duzentas praias e calas, uma diferente da outra, a Serra de Tramuntana caindo no mar em Sa Calobra, vilarejo de pedra em Deià e a cidade em Palma, com a catedral na beira da água.",
+   "busca": [
+    "Cala Mondrago Mallorca",
+    "Sa Calobra",
+    "Palma de Mallorca cathedral sea",
+    "Deia Mallorca"
+   ],
+   "evitar": "Matines|18552664123|1515822272",
+   "capa": "File:Mallorca Schönste Strände Cala Mondrago (181610261).jpeg"
+  },
+  {
+   "id": "joali",
+   "nome": "JOALI Maldives",
+   "curto": "JOALI",
+   "onde": "Atol de Raa, Maldivas",
+   "clima": "oceano",
+   "tipo": "hotel",
+   "marca": "JOALI",
+   "wiki": [
+    "Raa Atoll",
+    "Maldives"
+   ],
+   "lat": 5.58,
+   "lng": 72.98,
+   "nota": "A villa sobre a água com piscina de borda infinita do reel “You wake up in Paradise”. O vídeo não marca o lugar; a busca pela imagem bateu com fotos do JOALI em vários sites.",
+   "busca": [
+    "Maldives water villas",
+    "Raa Atoll"
+   ],
+   "evitar": "Radisson",
+   "video": "0VIhza1IyE0",
+   "videoDe": "CL Kung, tour completo",
+   "review": "z7mUOmsxXGE",
+   "reviewDe": "Adore Maldives, review em 4K",
+   "site": "https://www.joali.com/",
+   "fotosHotel": [
+    {
+     "yt": "0VIhza1IyE0/maxresdefault",
+     "de": "CL Kung"
+    },
+    {
+     "yt": "Faw3SAKbsqo/maxresdefault",
+     "de": "Luxury Resort Hopper"
+    },
+    {
+     "yt": "9uMMJVJXiIk/maxresdefault",
+     "de": "ST Travel"
+    },
+    {
+     "yt": "ttf5jW9HqCE/maxresdefault",
+     "de": "JOALI Maldives"
+    },
+    {
+     "yt": "ttf5jW9HqCE/maxres1",
+     "de": "JOALI Maldives"
+    },
+    {
+     "yt": "ttf5jW9HqCE/maxres2",
+     "de": "JOALI Maldives"
+    },
+    {
+     "yt": "Faw3SAKbsqo/maxres2",
+     "de": "Luxury Resort Hopper"
+    },
+    {
+     "yt": "0VIhza1IyE0/maxres2",
+     "de": "CL Kung"
+    }
+   ]
   }
  ],
  "listas": [
