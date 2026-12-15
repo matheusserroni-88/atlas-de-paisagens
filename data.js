@@ -5501,7 +5501,7 @@ window.ATLAS = {
    "lat": -8.75,
    "lng": 115.474,
    "curto": "Kelingking",
-   "nota": "O penhasco em forma de T-Rex do reel com o macaco, numa ilha a meia hora de barco de Bali. Água turquesa batendo na falésia e uma faixa de areia branca lá embaixo; a trilha até a areia é longa e íngreme.",
+   "nota": "O penhasco em forma de T-Rex dos seus dois reels, numa ilha a meia hora de barco de Bali. Lá de cima, água turquesa batendo na falésia e uma faixa de areia branca lá embaixo. O segundo reel desce até essa areia e mostra a praia vista de dentro, debaixo da rocha. A trilha até lá embaixo é longa e íngreme.",
    "busca": [
     "Kelingking Beach",
     "Nusa Penida cliffs",
@@ -7298,7 +7298,7 @@ window.ATLAS = {
    "rot": "dos seus reels",
    "titulo": "O que toca nos seus reels do mar",
    "simples": true,
-   "nota": "Chasing Tomorrow é a do reel de Kelingking. A versão instrumental de I Could Be the One é a da villa do JOALI, e a ambient acelerada é a das ilhas Banggai.",
+   "nota": "Chasing Tomorrow e Let Me Love You desacelerada são dos dois reels de Kelingking. A versão instrumental de I Could Be the One é a da villa do JOALI, e a ambient acelerada é a das ilhas Banggai.",
    "climas": [
     "oceano"
    ],
@@ -7339,6 +7339,16 @@ window.ATLAS = {
       "6766726368"
      ],
      "g": 1.33
+    },
+    {
+     "id": "mar-letmeloveyou-slowed",
+     "t": "Let Me Love You (Slowed + Reverb)",
+     "a": "DJ Snake & Justin Bieber",
+     "sp": null,
+     "de": "segundo reel de Kelingking, na versão desacelerada da Fantastique",
+     "dz": 4078012231,
+     "dzArt": "https://cdn-images.dzcdn.net/images/cover/d4dbdaa6b97984071413af5939201c24/1000x1000-000000-80-0-0.jpg",
+     "g": 0.99
     }
    ]
   },
