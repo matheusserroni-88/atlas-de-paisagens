@@ -5742,6 +5742,37 @@ window.ATLAS = {
    ],
    "evitar": "Hilltop Cemetery|Corvallis|geograph|Fire House|Portland Loo|Commercial Street",
    "capa": "File:Astoria from Astoria Column, Dec. 2011.JPG"
+  },
+  {
+   "id": "banggai",
+   "nome": "Ilhas Banggai",
+   "onde": "Sulawesi, Indonésia",
+   "clima": "oceano",
+   "tambem": [
+    "transparente"
+   ],
+   "tipo": "reel",
+   "wiki": [
+    "Banggai Islands"
+   ],
+   "lat": -1.45,
+   "lng": 123.25,
+   "curto": "Banggai",
+   "nota": "O arquipélago remoto do reel, que tocava de novo a I Could Be the One ambient: praia de areia branca, recife de coral, as vilas de palafita do povo Bajau e o lago Paisupok, de água tão limpa que os galhos lá no fundo parecem flutuar. Também é o habitat natural do peixe-cardeal-de-Banggai, que está ameaçado.",
+   "fotos": [
+    "File:Tanjung Gundul.jpg",
+    "File:Pulau Bang.jpg",
+    "File:Banggai cardinal fish at chester zoo.jpg",
+    "File:6-00 am.jpg",
+    "File:Muara Minahaki.jpg",
+    "File:Hutan Mangrove in the Bokan Kepulauan (Minanga).jpg",
+    "File:Letarikan Hutan Mangrove.jpg"
+   ],
+   "capa": "File:Tanjung Gundul.jpg",
+   "video": "E7XtWH37ayg",
+   "videoDe": "The Souls of Travel, drone em 4K",
+   "review": "5v4b2TGEHCU",
+   "reviewDe": "Joel and Emilia, no lago Paisupok"
   }
  ],
  "listas": [
@@ -7262,7 +7293,7 @@ window.ATLAS = {
    "rot": "dos seus reels",
    "titulo": "O que toca nos seus reels do mar",
    "simples": true,
-   "nota": "Chasing Tomorrow é a do reel de Kelingking. A versão instrumental de I Could Be the One é a da villa do JOALI.",
+   "nota": "Chasing Tomorrow é a do reel de Kelingking. A versão instrumental de I Could Be the One é a da villa do JOALI, e a ambient acelerada é a das ilhas Banggai.",
    "climas": [
     "oceano"
    ],
@@ -7290,6 +7321,19 @@ window.ATLAS = {
       "1445141261"
      ],
      "g": 0.68
+    },
+    {
+     "id": "mar-inan-sped",
+     "t": "i could be the one (Ambient) [sped up]",
+     "a": "Inan & Pandora",
+     "sp": null,
+     "de": "reel das ilhas Banggai",
+     "ap": [
+      "AudioPreview221/v4/50/84/7a/50847aab-17e9-97ed-8427-f28e4517eaee/mzaf_4117109126792468435.plus.aac.p.m4a",
+      "Music211/v4/6e/e5/d5/6ee5d587-0418-5044-9f23-06c7cef7c92d/4483265.jpg",
+      "6766726368"
+     ],
+     "g": 1.33
     }
    ]
   },
