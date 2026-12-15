@@ -119,6 +119,19 @@ window.ATLAS = {
    "capa": "albert-park"
   },
   {
+   "id": "expediente",
+   "nome": "Expediente com vista",
+   "cor": "#d9c3a0",
+   "descricao": "Trabalhar de casa, ou do alto de um prédio, num lugar onde a pausa do café e o fim do expediente têm vista: trem passando na beira do mar, pôr do sol e a cafeteria do lado.",
+   "prints": "o vídeo do home office em Melbourne, o “View from the office” em Dubai e a série “How X must feel like”, que está em Para assistir",
+   "printsRot": "de onde veio",
+   "listas": [
+    "expediente"
+   ],
+   "grupo": "seus",
+   "capa": "kamakura"
+  },
+  {
    "id": "parques",
    "nome": "Parques e água de geleira",
    "cor": "#2fb7b0",
@@ -5554,6 +5567,123 @@ window.ATLAS = {
    ],
    "evitar": "Pool house|Sportswear|coyote|Laurelwood|beer|menu|1301 NE Broadway|Apartments",
    "capa": "File:Ellison House - Irvington HD - Portland Oregon.jpg"
+  },
+  {
+   "id": "kamakura",
+   "nome": "Kamakura e Enoshima",
+   "onde": "Japão",
+   "clima": "expediente",
+   "tipo": "procurar",
+   "wiki": [
+    "Enoshima Electric Railway",
+    "Kamakura"
+   ],
+   "lat": 35.3066,
+   "lng": 139.5016,
+   "curto": "Kamakura",
+   "nota": "O trenzinho verde do Enoden passa entre as casas e colado no mar. No fim da tarde o sol desce atrás de Enoshima e, nos dias limpos de inverno, atrás do Monte Fuji. Cidade de café pequeno e surfista: dá para trabalhar de manhã e ver o pôr do sol em Shichirigahama.",
+   "fotos": [
+    "File:Enoden Hase Series300.jpg",
+    "File:鎌倉高校前駅20190626-P1030485.jpg",
+    "File:Mt.Fuji @Shitirigahama (4236422973).jpg",
+    "File:鎌倉高校前1号踏切20190626-P1030450.jpg",
+    "File:Shichirigahama beach and Enoshima 2022-05.jpg",
+    "File:Sunset from Enoshima (5500601617).jpg",
+    "File:鎌倉高校前駅20190626-P1030495.jpg",
+    "File:View of Mount Fuji from Hiroyama Park - 02.jpg",
+    "File:Kamakura koukou mae Fumikiri - 02.jpg",
+    "File:Fujisanfromenoshima.jpg",
+    "File:Shichirigahama from Inamuragasaki.jpg",
+    "File:I saw the sunset from the southern tip of Enoshima - panoramio.jpg",
+    "File:Sunset Fuji.JPG",
+    "File:Level crossing near the Kamakura-Kōkō-Mae Station 01.jpg"
+   ],
+   "capa": "File:Enoden Hase Series300.jpg"
+  },
+  {
+   "id": "del-mar",
+   "nome": "Del Mar",
+   "onde": "Califórnia, EUA",
+   "clima": "expediente",
+   "tipo": "procurar",
+   "wiki": [
+    "Del Mar, California"
+   ],
+   "lat": 32.96,
+   "lng": -117.27,
+   "nota": "O trem passa em cima da falésia, colado no mar, na hora do pôr do sol. Cidade pequena de café e surf, entre San Diego e Los Angeles, com as falésias de Torrey Pines logo ao sul.",
+   "fotos": [
+    "File:Sunset over the Pacific above the coastal railway, Del Mar Bluffs, California.jpg",
+    "File:Coaster crossing at powerhouse park.jpg",
+    "File:Coaster at Coast Blvd.jpg",
+    "File:Sun touching the Pacific horizon above dry grass and shrubs, Del Mar Bluffs, California.jpg",
+    "File:Rainbow del mar coaster.jpg",
+    "File:Overlooking the steep Torrey Sandstone cliffs of Torrey Pines State Natural Resever and Black's Beach below.jpg",
+    "File:Torrey Pines State Beach Sunset 6D2B3675.jpg",
+    "File:Sunset over the Pacific behind coastal shrubs, Del Mar Bluffs, California.jpg",
+    "File:Wind-shaped Torrey pine on a bluff above the beach, Torrey Pines State Natural Reserve, California.jpg",
+    "File:San Dieguito River lagoon and Del Mar Racetrack from James Scripps Bluff Preserve.jpg",
+    "File:Flatrock Point Torrey Pines State Beach La Jolla, CA.JPG",
+    "File:Torrey Pines State Beach Daytime.jpg"
+   ],
+   "capa": "File:Sunset over the Pacific above the coastal railway, Del Mar Bluffs, California.jpg"
+  },
+  {
+   "id": "brighton-mel",
+   "nome": "Brighton e St Kilda",
+   "onde": "Melbourne, Austrália",
+   "clima": "expediente",
+   "tipo": "reel",
+   "wiki": [
+    "Brighton, Victoria",
+    "St Kilda, Victoria"
+   ],
+   "lat": -37.92,
+   "lng": 144.985,
+   "curto": "Brighton",
+   "nota": "As casinhas coloridas de praia do vídeo do home office, com a estação de trem pertinho da areia. Melbourne é a cidade do café: a pausa de 15 minutos na cafeteria do lado é a cara de lá. Em St Kilda, o pôr do sol tem o skyline atrás.",
+   "fotos": [
+    "File:Brighton Beach Huts Melbourne.jpg",
+    "File:Melbourne skyline at sunset from St Kilda Beach with kitesurfer.jpg",
+    "File:Bathing Boxes Brighton 1 (9544970800).jpg",
+    "File:Summer sunset at St Kilda Beach, Melbourne.jpg",
+    "File:Melbourne Brighton Beach Huts-40 (8542743871).jpg",
+    "File:St Kilda Beach (146936977).jpeg",
+    "File:Bathing Boxes Brighton 8 (8110487684).jpg",
+    "File:Brighton Beach Station b.jpg",
+    "File:Bathing Boxes Brighton 14 (8110486377).jpg",
+    "File:AUS Melbourne, Port Phillip, St Kilda Beach 013.jpg",
+    "File:Brighton beach Victoria 2021.jpg",
+    "File:PXL 20241005 051947474.MP Middle Brighton Pier and Beach Bay Trail, Brighton VIC 3186, Australia 04.jpg"
+   ],
+   "capa": "File:Brighton Beach Huts Melbourne.jpg"
+  },
+  {
+   "id": "dubai-escritorio",
+   "nome": "Sheikh Zayed Road, a vista do escritório",
+   "onde": "Dubai, Emirados Árabes",
+   "clima": "expediente",
+   "tipo": "reel",
+   "wiki": [
+    "Sheikh Zayed Road",
+    "Dubai International Financial Centre"
+   ],
+   "lat": 25.213,
+   "lng": 55.279,
+   "curto": "Dubai",
+   "nota": "O reel “View from the office”: mesa com planilha num andar alto, a avenida lá embaixo e o Burj Khalifa no horizonte no nascer do sol. É o lado escritório do clima; o centro financeiro de Dubai (DIFC) fica nessa avenida.",
+   "fotos": [
+    "File:View of DIFC from At The Top Burj Khalifa.jpg",
+    "File:Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892).jpg",
+    "File:Dubai Sunset (5614220391).jpg",
+    "File:Dubai Skyline from Dubai Metro.jpg",
+    "File:Sheikh Zayed Road on 27 November 2007 Pict 1 2.jpg",
+    "File:DIFC - Dubai - United Arab Emirates - panoramio (1).jpg",
+    "File:Lightning Storm, DIFC, UAE.jpg",
+    "File:Emirates Towers (4128598985).jpg",
+    "File:Dubai 2010.JPG"
+   ],
+   "capa": "File:View of DIFC from At The Top Burj Khalifa.jpg"
   }
  ],
  "listas": [
@@ -7104,6 +7234,45 @@ window.ATLAS = {
      "g": 0.68
     }
    ]
+  },
+  {
+   "id": "expediente",
+   "rot": "dos seus reels",
+   "titulo": "Expediente com vista",
+   "simples": true,
+   "nota": "A versão ambient acelerada de I Could Be the One é a dos vídeos de home office feitos com IA (e do de Vancouver). Missing, no remix do Todd Terry, é a do reel do escritório em Dubai.",
+   "climas": [
+    "expediente"
+   ],
+   "ancora": null,
+   "faixas": [
+    {
+     "id": "exp-inan-sped",
+     "t": "i could be the one (Ambient) [sped up]",
+     "a": "Inan & Pandora",
+     "sp": null,
+     "de": "vídeos de home office",
+     "ap": [
+      "AudioPreview221/v4/50/84/7a/50847aab-17e9-97ed-8427-f28e4517eaee/mzaf_4117109126792468435.plus.aac.p.m4a",
+      "Music211/v4/6e/e5/d5/6ee5d587-0418-5044-9f23-06c7cef7c92d/4483265.jpg",
+      "6766726368"
+     ],
+     "g": 1.33
+    },
+    {
+     "id": "exp-missing",
+     "t": "Missing (Todd Terry Club Mix)",
+     "a": "Everything But the Girl & Todd Terry",
+     "sp": null,
+     "de": "reel “View from the office”",
+     "ap": [
+      "AudioPreview211/v4/07/e0/5d/07e05dc9-8f2c-e70e-a028-2d3feb9da669/mzaf_6521018896898626173.plus.aac.p.m4a",
+      "Music211/v4/7e/af/4b/7eaf4b8e-baaf-ccbc-cfc5-b1bfcc51343f/5060516090938.png",
+      "1630235115"
+     ],
+     "g": 0.79
+    }
+   ]
   }
  ],
  "assistir": [
@@ -7267,6 +7436,95 @@ window.ATLAS = {
       [
        "USA Sunset Tour",
        "https://www.tiktok.com/@megaamerican/playlist/USA%20Sunset%20Tour-7560395616489097997"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "como deve ser a sensação",
+   "itens": [
+    {
+     "onde": "Instagram",
+     "nome": "@alex_animate",
+     "url": "https://www.instagram.com/alex_animate/",
+     "texto": "A série “How [lugar] must feel like...”: cidades recriadas com IA, no visual de jogo de PS2. Não é como o lugar é, é como deveria ser a sensação: luz de fim de tarde, gente andando devagar e a música por cima. O de Vancouver que você mandou é dele.",
+     "comece": [
+      [
+       "Vancouver",
+       "https://www.instagram.com/reel/DgtCNPFBLWz/"
+      ],
+      [
+       "Califórnia",
+       "https://www.instagram.com/reel/Dgvmz7uhufw/"
+      ],
+      [
+       "Colorado",
+       "https://www.instagram.com/reel/Dgw5Wevty3Z/"
+      ],
+      [
+       "Londres",
+       "https://www.instagram.com/reel/DgkBgBxuIvs/"
+      ],
+      [
+       "Madri",
+       "https://www.instagram.com/reel/DgqAObeB3D3/"
+      ],
+      [
+       "Roma",
+       "https://www.instagram.com/reel/DgsvK2-P5q4/"
+      ],
+      [
+       "Malta",
+       "https://www.instagram.com/reel/DgqAKAFIsxT/"
+      ],
+      [
+       "Phuket",
+       "https://www.instagram.com/reel/DgcdZkLP5hp/"
+      ],
+      [
+       "Gotemburgo",
+       "https://www.instagram.com/reel/DguwImpuqPS/"
+      ],
+      [
+       "Cracóvia",
+       "https://www.instagram.com/reel/Dgsm700BHxG/"
+      ],
+      [
+       "um subúrbio do Leste Europeu",
+       "https://www.instagram.com/reel/DgdyIPZhVjJ/"
+      ]
+     ]
+    },
+    {
+     "onde": "Instagram",
+     "nome": "@byhato_",
+     "url": "https://www.instagram.com/byhato_/",
+     "texto": "A mesma ideia, “what [cidade] must feel like...”, também feita com IA. É a série que o vídeo do home office em Melbourne cita como inspiração.",
+     "comece": [
+      [
+       "São Francisco",
+       "https://www.instagram.com/reel/DgssZtlx5kO/"
+      ],
+      [
+       "Los Angeles",
+       "https://www.instagram.com/reel/Dgz0TC9oWfc/"
+      ],
+      [
+       "Miami",
+       "https://www.instagram.com/reel/Dg1ADq7ITbc/"
+      ],
+      [
+       "Porto",
+       "https://www.instagram.com/reel/Dg7-t6CIrNw/"
+      ],
+      [
+       "Estocolmo",
+       "https://www.instagram.com/reel/Dg2XBYTIw7Q/"
+      ],
+      [
+       "Veneza",
+       "https://www.instagram.com/reel/Dguqk26N3QX/"
       ]
      ]
     }
