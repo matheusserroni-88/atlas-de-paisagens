@@ -818,15 +818,18 @@
         h('p', { class: 'rot' }, p.onde),
         h('h1', { tabindex: '-1' }, p.nome),
         selos(p)),
-      p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube')) : null,
+      p.tipo === 'hotel' && p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube')) : null,
       temFotosHotel ? h('section', { class: 'fotos-hotel' },
         h('p', { class: 'rot galeria-rot' }, 'fotos do hotel'),
         h('div', { class: 'alvo-hotel' }, galeria(p, doHotel, 'hotel')),
         h('p', { class: 'credito-hotel' }, 'Quadros dos vídeos de tour e fotos de hóspedes com licença livre. Toque numa foto para ver quem fez.')) : null,
-      p.review ? videoYT(p.review, 'Review de ' + p.nome, 'Review: ' + (p.reviewDe || 'YouTube')) : null,
+      p.tipo === 'hotel' && p.review ? videoYT(p.review, 'Review de ' + p.nome, 'Review: ' + (p.reviewDe || 'YouTube')) : null,
       p.tipo === 'hotel' && (p.video || p.review || temFotosHotel)
         ? h('details', { class: 'fotos-regiao' }, h('summary', { class: 'rot' }, 'fotos livres da região, não do hotel'), alvoFotos)
         : [p.tipo === 'hotel' ? h('p', { class: 'rot galeria-rot' }, 'fotos livres da região, não do hotel') : null, alvoFotos],
+      // num lugar que não é hotel, as fotos vêm primeiro e o vídeo fica logo abaixo delas
+      p.tipo !== 'hotel' && p.video ? videoYT(p.video, 'Vídeo de ' + p.nome, 'Vídeo: ' + (p.videoDe || 'YouTube')) : null,
+      p.tipo !== 'hotel' && p.review ? videoYT(p.review, 'Outro vídeo de ' + p.nome, 'Vídeo: ' + (p.reviewDe || 'YouTube')) : null,
       h('div', { class: 'lugar-corpo' },
         h('div', { class: 'lugar-texto' },
           p.veredito ? h('section', { class: 'veredito' },

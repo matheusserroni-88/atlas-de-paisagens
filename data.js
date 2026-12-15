@@ -5760,19 +5760,24 @@ window.ATLAS = {
    "curto": "Banggai",
    "nota": "O arquipélago remoto do reel, que tocava de novo a I Could Be the One ambient: praia de areia branca, recife de coral, as vilas de palafita do povo Bajau e o lago Paisupok, de água tão limpa que os galhos lá no fundo parecem flutuar. Também é o habitat natural do peixe-cardeal-de-Banggai, que está ameaçado.",
    "fotos": [
+    "File:Pantai Pasir Panjang - Banggai Laut.jpg",
+    "File:Stand-up paddler above sunken palm tree at Paisu Pok, Indonesia (cropped).jpg",
     "File:Tanjung Gundul.jpg",
-    "File:Pulau Bang.jpg",
-    "File:Banggai cardinal fish at chester zoo.jpg",
-    "File:6-00 am.jpg",
-    "File:Muara Minahaki.jpg",
+    "File:Settlement Infrastructure District Kalumbatang, Bangka Kepulauan - panoramio (3).jpg",
+    "File:Beach at Palam, Banggai Islands Regency, Indonesia.jpg",
+    "File:Stand-up paddler at Paisu Pok, Indonesia.jpg",
+    "File:PERMOHONAN TERUMBU KARANG.jpg",
+    "File:Settlement Infrastructure District Lolantang, Bangka Kepulauan - panoramio (1).jpg",
+    "File:Pantai Desa Palam.jpg",
     "File:Hutan Mangrove in the Bokan Kepulauan (Minanga).jpg",
-    "File:Letarikan Hutan Mangrove.jpg"
+    "File:Settlement Infrastructure District Patukuki, Bangka Kepulauan - panoramio (3).jpg",
+    "File:Letarikan Hutan Mangrove.jpg",
+    "File:Settlement Infrastructure District Lumbi Lumbia, Bangka Kepulauan - panoramio (1).jpg"
    ],
-   "capa": "File:Tanjung Gundul.jpg",
+   "capa": "File:Pantai Pasir Panjang - Banggai Laut.jpg",
    "video": "E7XtWH37ayg",
-   "videoDe": "The Souls of Travel, drone em 4K",
-   "review": "5v4b2TGEHCU",
-   "reviewDe": "Joel and Emilia, no lago Paisupok"
+   "videoDe": "The Souls of Travel, filme de drone em 4K que passa pelo lago Paisupok e por Mbuang-Mbuang",
+   "capaFoto": true
   }
  ],
  "listas": [
