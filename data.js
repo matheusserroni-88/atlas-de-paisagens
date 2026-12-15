@@ -231,7 +231,7 @@ window.ATLAS = {
    "id": "morar",
    "nome": "Onde eu moraria",
    "cor": "#b9a28c",
-   "descricao": "A rua americana, que pelo jogo das fotos é do Pacific Northwest, com casa de frente para a rua e mata escura; a casa de vidro no meio das coníferas, perto de Seattle; e o sul de Nova Jersey do David Laid.",
+   "descricao": "A rua americana, que pelas duas rodadas de fotos é do Pacific Northwest: casa de frente para a rua em Portland e Seattle, e Astoria na encosta. Também a casa envolvida na mata, perto de Seattle, e o sul de Nova Jersey do David Laid.",
    "prints": "o clima Floresta escura, a região do David Laid e o Eastside de Seattle",
    "printsRot": "de onde veio",
    "listas": [
@@ -5553,7 +5553,7 @@ window.ATLAS = {
    "lat": 45.535,
    "lng": -122.645,
    "curto": "Portland",
-   "nota": "A que mais chegou perto da sua rua americana: casa de madeira com varanda virada para a calçada, sem gramado enorme na frente, e árvore gigante por cima. É assim em bairros como Irvington, Laurelhurst e Ladd's Addition. O telhado de \"trapézio\" deve ser o do foursquare: a casa quadrada de dois andares com telhado de quatro águas. Ainda falta escolher o bairro.",
+   "nota": "A primeira que chegou perto da sua rua americana: casa de madeira com varanda virada para a calçada, sem gramado enorme na frente, e árvore gigante por cima. É assim em bairros como Irvington, Laurelhurst e Ladd's Addition. O telhado de \"trapézio\" deve ser o do foursquare: a casa quadrada de dois andares com telhado de quatro águas.",
    "busca": [
     "Irvington HD Portland Oregon"
    ],
@@ -5691,6 +5691,57 @@ window.ATLAS = {
     "File:Dubai 2010.JPG"
    ],
    "capa": "File:View of DIFC from At The Top Burj Khalifa.jpg"
+  },
+  {
+   "id": "seattle-ruas",
+   "nome": "Ruas de casas de Seattle",
+   "onde": "Washington, EUA",
+   "clima": "morar",
+   "tipo": "voce",
+   "curto": "Seattle (ruas)",
+   "wiki": [
+    "Wallingford, Seattle",
+    "Phinney Ridge, Seattle"
+   ],
+   "lat": 47.665,
+   "lng": -122.345,
+   "nota": "O primeiro tipo de casa de Seattle, o que você achou muito parecido: dentro da cidade, em bairros como Wallingford, Phinney Ridge e Queen Anne. Casa de madeira de frente para a rua, muitas vezes pintada de escuro, escada na frente, conífera do lado e café de bairro na esquina. O outro tipo, a casa envolvida na mata com terreno grande, é o de Bainbridge, Mercer Island e North Bend, que também estão aqui.",
+   "fotos": [
+    "File:Seattle - 6511 23rd NW 01.jpg",
+    "File:Craftsman house, Wallingford - Flickr - brewbooks.jpg",
+    "File:210 Summit Ave East - Seattle, WA.jpg",
+    "File:Seattle - 4746 2nd Ave NE 01.jpg",
+    "File:Seattle - houses on southwest Queen Anne Hill 01.jpg",
+    "File:Seattle - Lakeview Blvd E - houses 01.jpg",
+    "File:Seattle - 4401 Phinney N 03.jpg",
+    "File:Seattle - 4401 Phinney N 02.jpg",
+    "File:Seattle - Wallingford - A Muddy Cup and Djan's.jpg",
+    "File:Looking west from Phinney Ridge, Seattle.jpg",
+    "File:Seattle - 1139 23rd Avenue E.jpg",
+    "File:Seattle - treehouse on Queen Anne Hill.jpg"
+   ],
+   "capa": "File:Seattle - 6511 23rd NW 01.jpg"
+  },
+  {
+   "id": "astoria",
+   "nome": "Astoria",
+   "onde": "Oregon, EUA",
+   "clima": "morar",
+   "tipo": "voce",
+   "curto": "Astoria",
+   "wiki": [
+    "Astoria, Oregon"
+   ],
+   "lat": 46.188,
+   "lng": -123.83,
+   "nota": "A cidade na encosta que “faz bastante sentido”: casas de madeira empilhadas no morro, com mata densa e neblina, olhando o rio Columbia chegando no Pacífico. É onde gravaram Os Goonies.",
+   "busca": [
+    "Astoria Oregon houses",
+    "Astoria Column view",
+    "Astoria Oregon street"
+   ],
+   "evitar": "Hilltop Cemetery|Corvallis|geograph|Fire House|Portland Loo|Commercial Street",
+   "capa": "File:Astoria from Astoria Column, Dec. 2011.JPG"
   }
  ],
  "listas": [
