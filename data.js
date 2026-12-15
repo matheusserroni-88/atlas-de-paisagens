@@ -298,12 +298,15 @@ window.ATLAS = {
    "id": "milos",
    "nome": "Milos",
    "onde": "Cíclades, Grécia",
-   "clima": "nostalgia",
+   "clima": "amarela",
+   "tambem": [
+    "nostalgia"
+   ],
    "tipo": "reel",
    "wiki": [
     "Milos"
    ],
-   "lat": 36.735,
+   "lat": 36.69,
    "lng": 24.42,
    "nota": "A ilha do reel que toca Thinking About You: no Instagram a música aparece como “keep dreaming”, mas é uma edição dela. É mais uma Floripa de fora: umas setenta praias diferentes numa ilha só, vilarejos de pescadores com as casas-garagem coloridas na beira da água (Klima, Mandrakia, Firopotamos) e o pôr do sol de Plaka. O Sarakiniko, que já está no Oceano tranquilo, fica aqui.",
    "busca": [
