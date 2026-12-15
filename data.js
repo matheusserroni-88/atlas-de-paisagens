@@ -96,7 +96,7 @@ window.ATLAS = {
    "nome": "Nostalgia de 2013",
    "cor": "#c5c06a",
    "descricao": "Árvore verde e amarela, água no fundo, amigos no fim de tarde e um drop de 2012 tocando.",
-   "prints": "a rua de Vancouver, o morro dourado de São Francisco, Big Sur, a quadra de Sausalito e a curva do lago Erhai; Oahu e Mallorca são a Floripa de fora",
+   "prints": "a rua de Vancouver, o morro dourado de São Francisco, Big Sur, a quadra de Sausalito e a curva do lago Erhai; Oahu, Mallorca e Milos são a Floripa de fora",
    "printsRot": "dos seus reels",
    "listas": [
     "nostalgia",
@@ -297,19 +297,23 @@ window.ATLAS = {
   {
    "id": "milos",
    "nome": "Milos",
-   "onde": "Grécia",
-   "clima": "amarela",
-   "tipo": "procurar",
+   "onde": "Cíclades, Grécia",
+   "clima": "nostalgia",
+   "tipo": "reel",
    "wiki": [
     "Milos"
    ],
-   "lat": 36.69,
+   "lat": 36.735,
    "lng": 24.42,
-   "nota": null,
+   "nota": "A ilha do reel que toca Thinking About You: no Instagram a música aparece como “keep dreaming”, mas é uma edição dela. É mais uma Floripa de fora: umas setenta praias diferentes numa ilha só, vilarejos de pescadores com as casas-garagem coloridas na beira da água (Klima, Mandrakia, Firopotamos) e o pôr do sol de Plaka. O Sarakiniko, que já está no Oceano tranquilo, fica aqui.",
    "busca": [
     "Klima Milos",
-    "Sarakiniko Milos"
-   ]
+    "Mandrakia Milos",
+    "Firopotamos",
+    "Milos sunset"
+   ],
+   "evitar": "Iconostase|Zoodokos|Iconostasis|57074866|Romantic Sunset",
+   "capa": "File:Klima on Milos, syrmata, 152734.jpg"
   },
   {
    "id": "folegandros",
