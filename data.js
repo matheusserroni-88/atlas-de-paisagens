@@ -161,7 +161,9 @@ window.ATLAS = {
    "descricao": "Montanha com névoa, bambu, água parada e o Fuji no fundo.",
    "prints": "Hakone e o Fuji, do Forza Horizon 6, que você quis numa categoria oriental",
    "printsRot": "de onde veio",
-   "listas": [],
+   "listas": [
+    "reels-natureza"
+   ],
    "playlist": "12HlvApURtwJcc0PO9W2G0"
   },
   {
@@ -5501,13 +5503,12 @@ window.ATLAS = {
    "lat": -8.75,
    "lng": 115.474,
    "curto": "Kelingking",
-   "nota": "O penhasco em forma de T-Rex dos seus dois reels, numa ilha a meia hora de barco de Bali. Lá de cima, água turquesa batendo na falésia e uma faixa de areia branca lá embaixo. O segundo reel desce até essa areia e mostra a praia vista de dentro, debaixo da rocha. A trilha até lá embaixo é longa e íngreme.",
+   "nota": "O penhasco em forma de T-Rex, o lugar que mais aparece nos seus reels: já são cinco. Fica numa ilha a meia hora de barco de Bali. Lá de cima, a água turquesa bate na falésia e há uma faixa de areia branca lá embaixo. Dois reels descem a trilha (longa e íngreme) até essa areia e mostram a praia por dentro, debaixo da rocha, um deles no pôr do sol.",
    "busca": [
     "Kelingking Beach",
-    "Nusa Penida cliffs",
-    "Diamond Beach Nusa Penida"
+    "Nusa Penida cliffs"
    ],
-   "evitar": "Iceland|Jökulsárlón|Diamond On The Beach|Angels Billabong|Diamond Beach Nusa Penida\\.jpg",
+   "evitar": "Iceland|Jökulsárlón|Diamond|Angels Billabong|Atuh",
    "capa": "File:Kelingking Beach (T-Rex Bay) of Nusa Penida, Bali (2025) - img 08.jpg"
   },
   {
@@ -5778,6 +5779,219 @@ window.ATLAS = {
    "video": "E7XtWH37ayg",
    "videoDe": "The Souls of Travel, filme de drone em 4K que passa pelo lago Paisupok e por Mbuang-Mbuang",
    "capaFoto": true
+  },
+  {
+   "id": "moorea",
+   "nome": "Mo'orea",
+   "onde": "Polinésia Francesa",
+   "clima": "tropical",
+   "tambem": [
+    "oceano"
+   ],
+   "tipo": "reel",
+   "wiki": [
+    "Moorea"
+   ],
+   "lat": -17.535,
+   "lng": -149.835,
+   "curto": "Mo'orea",
+   "nota": "A ilha do reel \"60 segundos de Mo'orea\", do @jonanthonyjames. Tem picos verdes que seguram as nuvens, uma laguna turquesa, baleias jubarte, arraias no raso e bangalôs sobre a água no pôr do sol. Fica a uns 17 km de Taiti.",
+   "busca": [
+    "Moorea",
+    "Opunohu Bay",
+    "Moorea lagoon"
+   ],
+   "evitar": "NASA|ISS0|journal|map|chart|stamp"
+  },
+  {
+   "id": "napali",
+   "nome": "Costa Nāpali",
+   "onde": "Kauaʻi, Havaí, EUA",
+   "clima": "tropical",
+   "tambem": [
+    "oceano"
+   ],
+   "tipo": "reel",
+   "wiki": [
+    "Nā Pali Coast State Wilderness Park"
+   ],
+   "lat": 22.17,
+   "lng": -159.64,
+   "curto": "Nāpali",
+   "nota": "Os paredões verdes e pontudos do reel do @holoholocharters, vistos do barco. O texto do reel dizia que o litoral mais bonito que ele já viu não foi Big Sur nem a costa do Oregon, e sim este. Nenhuma estrada chega a esses penhascos: dá para ver de barco, de helicóptero ou pela trilha Kalalau.",
+   "busca": [
+    "Na Pali Coast",
+    "Kalalau Valley"
+   ],
+   "evitar": "map|chart"
+  },
+  {
+   "id": "khao-sok",
+   "nome": "Lago Cheow Lan",
+   "onde": "Khao Sok, Tailândia",
+   "clima": "oriente-natureza",
+   "tipo": "reel",
+   "wiki": [
+    "Khao Sok National Park"
+   ],
+   "lat": 8.9767,
+   "lng": 98.8044,
+   "curto": "Khao Sok",
+   "nota": "O barco cortando a água verde-esmeralda entre paredões de calcário, do reel do @virtusiojames, com a I Could Be the One instrumental de novo. O lago é uma represa no meio do parque nacional de Khao Sok, cercado de floresta tropical, e dá para dormir em bangalôs flutuantes.",
+   "busca": [
+    "Cheow Lan Lake",
+    "Khao Sok National Park"
+   ],
+   "evitar": "sign|Rhacophorus|frog|gecko|snake|spider|insect|butterfly|Rafflesia|moth|lizard"
+  },
+  {
+   "id": "diamond-beach",
+   "nome": "Diamond Beach",
+   "onde": "Nusa Penida, Bali, Indonésia",
+   "clima": "oceano",
+   "tipo": "reel",
+   "wiki": [
+    "Nusa Penida"
+   ],
+   "lat": -8.7753,
+   "lng": 115.6195,
+   "curto": "Diamond Beach",
+   "nota": "A praia da escada esculpida na falésia, com corda de corrimão, pináculos de pedra no mar e areia branca. Apareceu em dois reels seus, do @zhetpisbaybjj e do @kiwikiam, e o do @dian.explorer parece ser da mesma costa. Fica no leste de Nusa Penida, a mesma ilha de Kelingking, ao lado da praia de Atuh.",
+   "busca": [
+    "Diamond Beach Nusa Penida",
+    "Atuh beach"
+   ],
+   "evitar": "Iceland|Jökulsárlón|Diamond On The Beach|Kelingking"
+  },
+  {
+   "id": "cape-flattery",
+   "nome": "Cape Flattery",
+   "onde": "Washington, EUA",
+   "clima": "floresta",
+   "tipo": "reel",
+   "wiki": [
+    "Cape Flattery (Washington)"
+   ],
+   "lat": 48.386,
+   "lng": -124.7269,
+   "curto": "Cape Flattery",
+   "nota": "Onde a floresta encontra o oceano: uma passarela de madeira molhada atravessa a floresta escura e termina num mirante sobre o mar, com ilhotas na neblina azul. É o ponto mais a noroeste dos Estados Unidos continentais, dentro da reserva Makah. O reel do @_tyler_travel tinha só barulho de chuva.",
+   "busca": [
+    "Cape Flattery",
+    "Tatoosh Island"
+   ],
+   "evitar": "Cape York|Queensland|Australia|chart|map|1853"
+  },
+  {
+   "id": "gexian",
+   "nome": "Gexian Village",
+   "onde": "Shangrao, Jiangxi, China",
+   "clima": "cidade",
+   "tambem": [
+    "conto"
+   ],
+   "tipo": "reel",
+   "wiki": [
+    "Mount Gexian"
+   ],
+   "lat": 28.08,
+   "lng": 117.69,
+   "curto": "Gexian",
+   "nota": "A vila das lanternas, com neblina subindo do lago, do reel do @faizanarran. É um resort novo, construído no estilo da China antiga ao pé do monte Gexian, uma montanha taoista. A neblina e as luzes acendem no fim da tarde, e à noite há shows de projeção e um desfile de lanternas. Quase não há foto livre de lá, então a página leva dois vídeos.",
+   "video": "KfFqlzQKmh0",
+   "videoDe": "ChinaVista, um dia na vila",
+   "review": "qbh468waQ70",
+   "reviewDe": "Discover Jiangxi, a noite das lanternas",
+   "capaYT": "KfFqlzQKmh0/maxres3"
+  },
+  {
+   "id": "kawaguchiko",
+   "nome": "Fujikawaguchiko de bicicleta",
+   "onde": "Yamanashi, Japão",
+   "clima": "oriente-natureza",
+   "tipo": "reel",
+   "wiki": [
+    "Lake Kawaguchi"
+   ],
+   "lat": 35.4973,
+   "lng": 138.7549,
+   "curto": "Kawaguchiko",
+   "nota": "O reel \"peace of mind\", do @florianywhere: pedalando numa estrada vazia no outono, entre folhas vermelhas e amarelas e uma casa antiga, com o Monte Fuji inteiro no fim da rua. Fica no lado norte do Fuji, na beira do lago Kawaguchi. Hakone, que já está no Atlas, fica do outro lado da montanha.",
+   "busca": [
+    "Lake Kawaguchi Fuji",
+    "Fujikawaguchiko autumn"
+   ],
+   "evitar": "map|chart"
+  },
+  {
+   "id": "dinarobin",
+   "nome": "Dinarobin Beachcomber Golf Resort & Spa",
+   "curto": "Dinarobin",
+   "onde": "Le Morne, Maurício",
+   "clima": "tropical",
+   "tipo": "hotel",
+   "marca": "Beachcomber",
+   "wiki": [
+    "Le Morne Brabant"
+   ],
+   "lat": -20.463,
+   "lng": 57.317,
+   "nota": "O hotel do reel \"POV: você acorda no melhor hotel de Maurício\". Tem suítes com teto de palha entre coqueiros, uma piscina atrás da outra e o morro Le Morne Brabant, patrimônio da UNESCO, logo atrás. O reel não marca o hotel; a busca pela imagem bateu com o Dinarobin em vários sites.",
+   "busca": [
+    "Le Morne Brabant",
+    "Le Morne Mauritius"
+   ],
+   "evitar": "map|chart",
+   "video": "HE65VSSGjMs",
+   "videoDe": "POV Mauritius, caminhada pelo hotel",
+   "review": "9i17hq-V5wY",
+   "reviewDe": "ADonde Next, review em 4K",
+   "fotosHotel": [
+    {
+     "cm": "File:MAURITIUS DINAROBIN HOTEL 10 - panoramio.jpg"
+    },
+    {
+     "yt": "smhqtbG8Xuk/maxres1",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "yt": "HE65VSSGjMs/maxres3",
+     "de": "POV Mauritius"
+    },
+    {
+     "cm": "File:Dinarobin Hotel - panoramio.jpg"
+    },
+    {
+     "yt": "smhqtbG8Xuk/maxres2",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "cm": "File:MAURITIUS DINAROBIN HOTEL 5 - panoramio.jpg"
+    },
+    {
+     "cm": "File:MAURITIUS DINAROBIN HOTEL 9 - panoramio.jpg"
+    },
+    {
+     "yt": "smhqtbG8Xuk/maxres3",
+     "de": "Hotels & Resorts All Around the World"
+    },
+    {
+     "cm": "File:MAURITIUS DINAROBIN HOTEL 3 - panoramio.jpg"
+    },
+    {
+     "cm": "File:DINAROBIN HOTEL IN MAURITIUS ISLAND 10 - panoramio.jpg"
+    },
+    {
+     "yt": "HE65VSSGjMs/maxres1",
+     "de": "POV Mauritius"
+    },
+    {
+     "cm": "File:Dinarobin Hotel - panoramio (1).jpg"
+    },
+    {
+     "cm": "File:MAURITIUS DINAROBIN HOTEL 1 - panoramio.jpg"
+    }
+   ]
   }
  ],
  "listas": [
@@ -7298,7 +7512,7 @@ window.ATLAS = {
    "rot": "dos seus reels",
    "titulo": "O que toca nos seus reels do mar",
    "simples": true,
-   "nota": "Chasing Tomorrow e Let Me Love You desacelerada são dos dois reels de Kelingking. A versão instrumental de I Could Be the One é a da villa do JOALI, e a ambient acelerada é a das ilhas Banggai.",
+   "nota": "As músicas dos reels de mar que você mandou. Cada faixa diz de qual reel veio.",
    "climas": [
     "oceano"
    ],
@@ -7349,6 +7563,97 @@ window.ATLAS = {
      "dz": 4078012231,
      "dzArt": "https://cdn-images.dzcdn.net/images/cover/d4dbdaa6b97984071413af5939201c24/1000x1000-000000-80-0-0.jpg",
      "g": 0.99
+    },
+    {
+     "id": "mar-gods-promise",
+     "t": "God's promise (Speed Up)",
+     "a": "daniel.mp3",
+     "sp": null,
+     "de": "reel de Mo'orea",
+     "ap": [
+      "AudioPreview221/v4/18/6f/16/186f165d-bf14-ba13-9de4-a28d6c5768cc/mzaf_9362266129936708057.plus.aac.p.m4a",
+      "Music126/v4/f3/0a/0d/f30a0d26-235f-7383-cb76-ac9d78dfec0a/bb1c8084-c2c0-40e2-8baf-8a6a86cb7cc5.jpg",
+      "1707017150"
+     ],
+     "g": 0.89
+    },
+    {
+     "id": "mar-innerbloom",
+     "t": "Innerbloom (Radio Edit)",
+     "a": "RÜFÜS DU SOL",
+     "sp": null,
+     "de": "reel da costa Nāpali (no reel, um pouco acelerada)",
+     "ap": [
+      "AudioPreview211/v4/82/5b/26/825b264a-0b9c-4532-44ad-f0acd4697843/mzaf_15064690781150456228.plus.aac.p.m4a",
+      "Music71/v4/54/5b/1a/545b1a04-bb8b-1dc3-66e7-a53bd8299fdf/SWEATDS240.jpg",
+      "1154834556"
+     ],
+     "g": 0.99
+    },
+    {
+     "id": "mar-dontletmedown",
+     "t": "Don't Let Me Down (Slowed + Reverb)",
+     "a": "The Chainsmokers & Daya",
+     "sp": null,
+     "de": "reel de Kelingking na luz dourada, na versão desacelerada de Slo, Twilight & Tazzy",
+     "ap": [
+      "AudioPreview116/v4/6f/16/e7/6f16e7f6-956c-8175-1cce-f6433f69687f/mzaf_1833125931102026476.plus.aac.p.m4a",
+      "Music126/v4/4c/eb/a6/4ceba656-7a5e-c961-f0ef-502f2818a003/5059962339272_cover.jpg",
+      "1615383282"
+     ],
+     "g": 1.27
+    },
+    {
+     "id": "mar-wedonttalk",
+     "t": "We Don't Talk Anymore",
+     "a": "Charlie Puth & Selena Gomez",
+     "sp": null,
+     "de": "reels de Kelingking e de Diamond Beach, que usavam uma versão em espanhol e uma paródia dela",
+     "ap": [
+      "AudioPreview221/v4/35/39/03/353903dd-82fa-a391-6956-e1a79f684a7f/mzaf_9621428383511195472.plus.aac.p.m4a",
+      "Music115/v4/4f/ad/3b/4fad3b49-55b8-47bd-7d12-f94fef62d16a/075679902863.jpg",
+      "1172539103"
+     ],
+     "g": 0.6
+    },
+    {
+     "id": "mar-dutchie",
+     "t": "Pass The Dutchie (12\" Version)",
+     "a": "Musical Youth",
+     "sp": null,
+     "de": "reel de Diamond Beach",
+     "ap": [
+      "AudioPreview221/v4/cf/66/3e/cf663e1c-5343-3a35-7ee2-18cb417088da/mzaf_9152470832906518796.plus.aac.p.m4a",
+      "Music112/v4/6e/b9/10/6eb9107a-f051-fc63-f223-7b449104e986/22UMGIM90808.rgb.jpg",
+      "1643890629"
+     ],
+     "g": 1.45
+    },
+    {
+     "id": "mar-wicked",
+     "t": "Wicked Game",
+     "a": "Martin Winch",
+     "sp": null,
+     "de": "reel de Nusa Penida do @dian.explorer (versão instrumental da música do Chris Isaak)",
+     "ap": [
+      "AudioPreview211/v4/22/a8/af/22a8af05-0e23-d298-d6a2-b767294d8a45/mzaf_1327426780249568841.plus.aac.p.m4a",
+      "Music221/v4/d2/aa/af/d2aaafc2-017f-6cf3-d1a1-703c62c8afa2/9420076423038.jpg",
+      "1776300133"
+     ],
+     "g": 1.46
+    },
+    {
+     "id": "mar-ichiko",
+     "t": "Parfum d'étoiles",
+     "a": "Ichiko Aoba",
+     "sp": null,
+     "de": "reel da lagoa transparente na Polinésia, provavelmente Bora Bora",
+     "ap": [
+      "AudioPreview221/v4/da/61/78/da6178b3-b8fe-720a-5c2b-e173d0c6c679/mzaf_7477253947554564876.plus.aac.p.m4a",
+      "Music126/v4/fa/fa/0d/fafa0dd1-dda3-0b1d-077e-8ed879031092/143997.jpg",
+      "1714304939"
+     ],
+     "g": 2
     }
    ]
   },
@@ -7388,6 +7693,32 @@ window.ATLAS = {
       "1630235115"
      ],
      "g": 0.79
+    }
+   ]
+  },
+  {
+   "id": "reels-natureza",
+   "rot": "dos seus reels",
+   "titulo": "Oriente, natureza",
+   "simples": true,
+   "nota": "A instrumental de I Could Be the One é a do reel do lago Cheow Lan, em Khao Sok (e de novo a de um reel de praia na Flórida).",
+   "climas": [
+    "oriente-natureza"
+   ],
+   "ancora": null,
+   "faixas": [
+    {
+     "id": "nat-icbto-instr",
+     "t": "I Could Be the One (Nicktim Instrumental Mix)",
+     "a": "Avicii & Nicky Romero",
+     "sp": null,
+     "de": "reel do lago Cheow Lan, em Khao Sok",
+     "ap": [
+      "AudioPreview211/v4/ad/96/67/ad96677a-1541-2bbc-b25f-662e89dccfe8/mzaf_10054382481155646063.plus.aac.p.m4a",
+      "Music125/v4/e5/3a/3e/e53a3e00-39d3-498d-5a8a-35ff4a0284e0/12UMGIM64887.rgb.jpg",
+      "1445141261"
+     ],
+     "g": 0.68
     }
    ]
   }
