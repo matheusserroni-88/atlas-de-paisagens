@@ -5801,7 +5801,7 @@ window.ATLAS = {
     "Opunohu Bay",
     "Moorea lagoon"
    ],
-   "evitar": "NASA|ISS0|journal|map|chart|stamp"
+   "evitar": "NASA|ISS0|journal|map|chart|stamp|Sentinel|Tara_Pacific|Tara Pacific"
   },
   {
    "id": "napali",
@@ -5842,7 +5842,7 @@ window.ATLAS = {
     "Cheow Lan Lake",
     "Khao Sok National Park"
    ],
-   "evitar": "sign|Rhacophorus|frog|gecko|snake|spider|insect|butterfly|Rafflesia|moth|lizard"
+   "evitar": "sign|Rhacophorus|frog|gecko|snake|spider|insect|butterfly|Rafflesia|moth|lizard|Dendrelaphis"
   },
   {
    "id": "diamond-beach",
@@ -5941,7 +5941,7 @@ window.ATLAS = {
     "Le Morne Brabant",
     "Le Morne Mauritius"
    ],
-   "evitar": "map|chart",
+   "evitar": "map|chart|Car Park|Car_Park",
    "video": "HE65VSSGjMs",
    "videoDe": "POV Mauritius, caminhada pelo hotel",
    "review": "9i17hq-V5wY",
