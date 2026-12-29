@@ -6011,7 +6011,7 @@ window.ATLAS = {
     "Chongqing night",
     "Jiefangbei"
    ],
-   "evitar": "map|chart|metro|station",
+   "evitar": "map|chart|metro|station|Shenzhen|campus|1988",
    "video": "RehlduY6Ynw",
    "videoInicio": 655,
    "videoDe": "Ben Morris, já no trecho do SEYA",
