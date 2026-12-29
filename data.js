@@ -5992,6 +5992,41 @@ window.ATLAS = {
      "cm": "File:MAURITIUS DINAROBIN HOTEL 1 - panoramio.jpg"
     }
    ]
+  },
+  {
+   "id": "seya-chongqing",
+   "nome": "SEYA Panoramic Hotel",
+   "curto": "SEYA",
+   "onde": "Jiefangbei, Chongqing, China",
+   "clima": "cidade",
+   "tipo": "hotel",
+   "marca": "SEYA",
+   "wiki": [
+    "Chongqing"
+   ],
+   "lat": 29.557,
+   "lng": 106.574,
+   "nota": "O segundo hotel do vídeo do Ben Morris: no 58º andar, com uma banheira do tamanho de uma piscina dentro do quarto, colada na janela, e a cidade acesa lá embaixo. A suíte dele é a Baroque Tower, com vista de 270°. O hotel também tem o Storm Spa, uma sala que simula uma tempestade, com chuva e raios. Escolha a unidade Jiefangbei: a rede tem outras na cidade.",
+   "busca": [
+    "Chongqing night",
+    "Jiefangbei"
+   ],
+   "evitar": "map|chart|metro|station",
+   "video": "RehlduY6Ynw",
+   "videoInicio": 655,
+   "videoDe": "Ben Morris, já no trecho do SEYA",
+   "review": "m-C6kFKQ9Xo",
+   "reviewDe": "CantoBaiana, review do quarto",
+   "fotosHotel": [
+    {
+     "yt": "m-C6kFKQ9Xo/maxresdefault",
+     "de": "CantoBaiana"
+    },
+    {
+     "yt": "m-C6kFKQ9Xo/maxres1",
+     "de": "CantoBaiana"
+    }
+   ]
   }
  ],
  "listas": [

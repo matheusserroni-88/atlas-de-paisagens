@@ -788,9 +788,9 @@
       if (lugarAtual === p) alvo.replaceChildren(h('p', { class: 'aviso' }, 'Não deu para carregar as fotos agora. Tente de novo mais tarde.'));
     }
   }
-  function videoYT(id, titulo, legenda) {
+  function videoYT(id, titulo, legenda, inicio) {
     return h('figure', { class: 'video-fig' },
-      h('div', { class: 'video' }, h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0', title: titulo, loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin' })),
+      h('div', { class: 'video' }, h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0' + (inicio ? '&start=' + inicio : ''), title: titulo, loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin' })),
       h('figcaption', { class: 'legenda-video' }, legenda));
   }
   function verLugar(id) {
@@ -818,7 +818,7 @@
         h('p', { class: 'rot' }, p.onde),
         h('h1', { tabindex: '-1' }, p.nome),
         selos(p)),
-      p.tipo === 'hotel' && p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube')) : null,
+      p.tipo === 'hotel' && p.video ? videoYT(p.video, 'Tour de ' + p.nome, 'Tour: ' + (p.videoDe || 'YouTube'), p.videoInicio) : null,
       temFotosHotel ? h('section', { class: 'fotos-hotel' },
         h('p', { class: 'rot galeria-rot' }, 'fotos do hotel'),
         h('div', { class: 'alvo-hotel' }, galeria(p, doHotel, 'hotel')),
